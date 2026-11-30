@@ -10,6 +10,7 @@ on:
       - 'tools/publish_deal_feed.py'
       - 'tools/verify_live_feed.py'
       - 'tools/check_feed_health.py'
+      - 'tests/test_held_public_surface.py'
       - 'tests/test_feed_health.py'
       - 'tests/test_feed_publication.py'
       - 'tools/publish_startup_benefits.py'
@@ -84,7 +85,7 @@ jobs:
       - name: Verify live collection timestamp
         run: python tools/verify_live_feed.py --expected published/feeds/status.json
       - name: Report partial collection failure after publishing healthy sources
-        if: ${{ always() }}
+        if: ${{ always() && steps.collect.outcome != '' && steps.collect.outcome != 'skipped' }}
         env:
           COLLECT_OUTCOME: ${{ steps.collect.outcome }}
           THATPROMO_OUTCOME: ${{ steps.thatpromo.outcome }}
