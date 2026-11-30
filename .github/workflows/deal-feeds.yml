@@ -85,12 +85,13 @@ jobs:
       - name: Verify live collection timestamp
         run: python tools/verify_live_feed.py --expected published/feeds/status.json
       - name: Report partial collection failure after publishing healthy sources
-        if: ${{ always() && steps.collect.outcome != '' && steps.collect.outcome != 'skipped' }}
+        if: ${{ always() }}
         env:
           COLLECT_OUTCOME: ${{ steps.collect.outcome }}
           THATPROMO_OUTCOME: ${{ steps.thatpromo.outcome }}
           SAASOFFERS_OUTCOME: ${{ steps.saasoffers.outcome }}
         run: |
+          if [ -z "$COLLECT_OUTCOME" ] || [ "$COLLECT_OUTCOME" = "skipped" ]; then exit 0; fi
           # The publisher may hold invalid new XML while keeping the last-good feed.
           # Inspect its final status as well as the collector process outcome.
           python tools/check_feed_health.py published/feeds/status.json
