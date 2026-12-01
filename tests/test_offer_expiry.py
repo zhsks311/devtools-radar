@@ -58,7 +58,6 @@ class OfferExpiryTests(unittest.TestCase):
             self.assertEqual('store.steampowered.com' in content, seconds < 0)
             self.assertEqual('1 ended offers are omitted' in content, seconds >= 0)
 
-    @unittest.skipUnless(shutil.which('node'), 'node unavailable')
     def test_date_only_campaign_retires_in_six_locales_and_export(self):
         offer = next(d for d in json.loads(Path('data/deals.json').read_text())['feed']
                      if d['id'] == 'things-3-mac-kr-bf2026')
@@ -76,6 +75,7 @@ class OfferExpiryTests(unittest.TestCase):
             exported = build.generate_llms_full_txt([], {'feed': [offer]}, {}, now=when)
             self.assertEqual('904280696' in exported, when < cutoff)
 
+    @unittest.skipUnless(shutil.which('node'), 'node unavailable')
     def test_runtime_reregisters_expiry_under_archive_and_hash(self):
         script = r"""
 const assert = require('node:assert/strict');
