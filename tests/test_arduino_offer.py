@@ -1,3 +1,4 @@
+from datetime import datetime, timezone
 import hashlib
 import json
 from pathlib import Path
@@ -38,10 +39,11 @@ class ArduinoOfferTests(unittest.TestCase):
         self.assertEqual(media['license'], 'CC BY-SA 3.0')
         self.assertTrue(media['unmodified'])
 
+        before_expiry = datetime(2026, 12, 1, 11, 59, 59, tzinfo=timezone.utc)
         loc = json.loads(Path('data/deal_localizations.json').read_text())
         for lang in LANGS:
             with self.subTest(lang=lang):
-                page = catalogue(lang, [item], loc)
+                page = catalogue(lang, [item], loc, now=before_expiry)
                 self.assertIn('data-market="US" data-countries="US" data-delivery-confirmed=""', page)
                 self.assertIn('USD 14', page)
                 self.assertIn(URL, page)
@@ -49,4 +51,4 @@ class ArduinoOfferTests(unittest.TestCase):
                 self.assertIn(media['credit_url'], page)
                 self.assertIn('rel="license noopener">CC BY-SA 3.0', page)
                 self.assertNotIn('notice current-savings', page)
-        self.assertIn('Product photo · original', catalogue('en', [item], loc))
+        self.assertIn('Product photo · original', catalogue('en', [item], loc, now=before_expiry))

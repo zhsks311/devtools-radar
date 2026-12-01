@@ -30,6 +30,8 @@ class ProductLinkTests(unittest.TestCase):
         root=Path(__file__).resolve().parents[1]
         d=copy.deepcopy(json.loads((root/'data/deals.json').read_text())['feed'][0])
         d['link_review']={'status':'held','reason':'Access denied; exact product cannot be verified'}
+        d.pop('campaign_end_date', None)
+        d.pop('expires_at', None)
         for lang in site_i18n.LANGS:
             page=site_i18n.catalogue(lang,[d],{})
             self.assertNotIn('class="cta"',page)

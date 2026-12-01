@@ -6,7 +6,7 @@ A quantity limit is a buyer restriction, not an inventory signal. A purchase CTA
 is a page observation, not proof that checkout or an unselected variant works.
 """
 import re
-from datetime import datetime, timezone
+from datetime import date, datetime, time, timedelta, timezone
 
 def classify_visible_offer(text, *, product_matched=False, purchase_cta=False,
                            price_observed=False, option_matched=False,
@@ -46,5 +46,23 @@ def explicit_offer_expiry(value):
         return None
     try:
         return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(timezone.utc)
+    except (ValueError, OverflowError):
+        return None
+
+
+def publication_deadline(deal):
+    """Prefer the seller timestamp; otherwise retire a date-only campaign after UTC−12.
+
+    The fallback is a display policy, not a seller timezone or promised cutoff.
+    """
+    deadline = explicit_offer_expiry(deal.get("expires_at"))
+    if deadline is not None:
+        return deadline
+    day = deal.get("campaign_end_date")
+    if not isinstance(day, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", day):
+        return None
+    try:
+        return datetime.combine(date.fromisoformat(day) + timedelta(days=1),
+                                time(12), tzinfo=timezone.utc)
     except (ValueError, OverflowError):
         return None

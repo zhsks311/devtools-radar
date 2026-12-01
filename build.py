@@ -316,7 +316,7 @@ def generate_llms_full_txt(items, ko_deals, en_deals, *, now=None) -> str:
     """Optional evidence export using the same publication gates as visible pages."""
     from tools.product_links import publishable_link
     from tools.deal_prices import checked_price
-    from tools.deal_availability import explicit_offer_expiry
+    from tools.deal_availability import publication_deadline
     from datetime import datetime, timezone
     now = now or datetime.now(timezone.utc)
     from tools.deal_countries import confirmed_countries
@@ -349,7 +349,7 @@ def generate_llms_full_txt(items, ko_deals, en_deals, *, now=None) -> str:
     feeds = ko_deals.get("feed", []) + en_deals.get("feed", [])
     ended = 0
     for d in feeds:
-        deadline = explicit_offer_expiry(d.get("expires_at"))
+        deadline = publication_deadline(d)
         if deadline is not None and now >= deadline:
             ended += 1
             continue

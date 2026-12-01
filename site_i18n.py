@@ -3,7 +3,7 @@ from product_visuals import illustration, product_media
 import html, json, re, datetime
 from pathlib import Path
 from tools.product_links import publishable_link
-from tools.deal_availability import explicit_offer_expiry
+from tools.deal_availability import publication_deadline
 from tools.deal_candidates import candidate_cards
 from tools.affiliate_links import verified_aliexpress_url
 from tools.deal_prices import checked_price, official_srp_comparison, current_price_state, validated_price_options, number, seller_price_reference
@@ -355,7 +355,7 @@ def catalogue(lang,feeds,translations,discoveries=False,*,now=None):
   # Held records are internal audit inputs, not publication evidence. Never serialize
   # their source/briefing/price_review objects (including rejected search URLs).
   # Keep only catalogue identity and explicitly historical price in public output.
-  deadline=explicit_offer_expiry(d.get('expires_at'))
+  deadline=publication_deadline(d)
   if (deadline is not None and now >= deadline) or (d.get('availability_review') or {}).get('status')=='expired':
    held_cards.append(f'<article class="card" id="product-{e(d["id"])}" data-id="{e(d["id"])}" data-search="{e(search_text)}" data-market="{market}" data-countries="{e(" ".join(targets))}" data-category="{e(cat)}" data-offer-expired="true">{product_media(d,lang,title)}<div class="meta offer-category">{e(t[CATS.get(cat,29)])} · {e(d.get("store",""))}</div><h2>{e(title)}</h2><p class="notice offer-ended">{e(OFFER_ENDED[lang])}</p></article>')
    continue

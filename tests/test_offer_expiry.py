@@ -9,7 +9,7 @@ import unittest
 
 import build
 import site_i18n
-from tools.deal_availability import explicit_offer_expiry
+from tools.deal_availability import explicit_offer_expiry, publication_deadline
 
 
 class OfferExpiryTests(unittest.TestCase):
@@ -28,11 +28,11 @@ class OfferExpiryTests(unittest.TestCase):
                       '2026-11-31T17:00:00Z', '2026-11-23T24:00:00Z', 0):
             with self.subTest(value=value):
                 self.assertIsNone(explicit_offer_expiry(value))
-                if value != 0:  # Includes missing and date-only seller observations.
+                if value != 0:  # Earlier than the conservative date-only cutoff.
                     row = dict(self.offer, expires_at=value, campaign_end_date='2026-11-23')
                     page = site_i18n.catalogue('en', [row], self.translations, now=self.end)
                     self.assertIn('class="cta"', page)
-                    self.assertNotIn('data-expires-at=', page)
+                    self.assertIn('data-expires-at="2026-11-24T12:00:00+00:00"', page)
 
     def test_server_before_exact_after_in_six_locales(self):
         for language in site_i18n.LANGS:
@@ -59,6 +59,23 @@ class OfferExpiryTests(unittest.TestCase):
             self.assertEqual('1 ended offers are omitted' in content, seconds >= 0)
 
     @unittest.skipUnless(shutil.which('node'), 'node unavailable')
+    def test_date_only_campaign_retires_in_six_locales_and_export(self):
+        offer = next(d for d in json.loads(Path('data/deals.json').read_text())['feed']
+                     if d['id'] == 'things-3-mac-kr-bf2026')
+        cutoff = datetime(2026, 12, 1, 12, tzinfo=timezone.utc)
+        self.assertEqual(publication_deadline(offer), cutoff)
+        self.assertEqual(publication_deadline(dict(offer, expires_at='2026-11-30T18:00:00Z')),
+                         datetime(2026, 11, 30, 18, tzinfo=timezone.utc))
+        for value in ('2026-11-31', '2026-11-30T00:00:00', '9999-12-31', None):
+            self.assertIsNone(publication_deadline(dict(offer, campaign_end_date=value)))
+        for when in (cutoff - timedelta(seconds=1), cutoff, cutoff + timedelta(seconds=1)):
+            for language in site_i18n.LANGS:
+                page = site_i18n.catalogue(language, [offer], self.translations, now=when)
+                self.assertEqual('class="cta"' in page, when < cutoff)
+                self.assertEqual('53,900' in page, when < cutoff)
+            exported = build.generate_llms_full_txt([], {'feed': [offer]}, {}, now=when)
+            self.assertEqual('904280696' in exported, when < cutoff)
+
     def test_runtime_reregisters_expiry_under_archive_and_hash(self):
         script = r"""
 const assert = require('node:assert/strict');

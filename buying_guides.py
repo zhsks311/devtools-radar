@@ -2,7 +2,7 @@
 from html import escape as e
 import datetime
 from tools.deal_prices import current_price_state, number
-from tools.deal_availability import explicit_offer_expiry
+from tools.deal_availability import publication_deadline
 from tools.product_links import publishable_link
 from pathlib import Path
 
@@ -16,7 +16,7 @@ OFFICIAL='https://mirillis.com/store-action-paysafecard'
 def current_reseller_offer(deal, now):
     if not deal or deal.get('currency') != 'USD' or not publishable_link(deal):
         return None
-    expiry = explicit_offer_expiry(deal.get('expires_at'))
+    expiry = publication_deadline(deal)
     if (expiry is not None and now >= expiry) or (deal.get('availability_review') or {}).get('status') in {'expired', 'sold_out'}:
         return None
     if current_price_state(deal, now=now) != 'observed':
