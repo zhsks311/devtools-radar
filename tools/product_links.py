@@ -74,7 +74,10 @@ def direct_product_url(url):
     if u.hostname == 'kream.co.kr':
         return path == '/products/558472' and not query and not u.fragment
     if u.hostname == 'www.bhphotovideo.com':
-        return path == '/c/product/1832561-reg/insta360_cinsaata_go3s13_go_3s_standard_editionmidnight.html' and not query and not u.fragment
+        return path in {
+            '/c/product/1832561-reg/insta360_cinsaata_go3s13_go_3s_standard_editionmidnight.html',
+            '/c/product/1778213-reg/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html',
+        } and not query and not u.fragment
     if u.hostname == 'www.logitech-gamingstore.com':
         # Exact reviewed G304 product ID, never the catalogue, campaign, or search route.
         return path == '/shop/list/item/index' and query_values == {'no': ['20']} and not u.fragment

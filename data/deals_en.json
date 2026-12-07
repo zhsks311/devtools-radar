@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:07:56Z",
+  "generated_at": "2026-12-07T16:07:00Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
@@ -133,6 +133,128 @@
           "es": "Solo cámara y Action Pod; no todos los accesorios",
           "fr": "Caméra et Action Pod uniquement, pas tous les accessoires"
         }
+      }
+    },
+    {
+      "id": "focusrite-scarlett-2i2-4th-gen-us-bh",
+      "region": "global",
+      "target": "en",
+      "category": "hardware",
+      "category_label": "Hardware",
+      "title_raw": "Focusrite Scarlett 2i2 (4th Gen) · interface only",
+      "product": "Focusrite Scarlett 2i2 (4th Gen) · interface only",
+      "store": "B&H",
+      "storefront_country": "US",
+      "price": 189.99,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-07",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "SCARLETT-2I2-4G · B&H 1778213 · no kit",
+      "shipping": "B&H showed free delivery to its sample location in Ashburn, Virginia. Other addresses and international shipping were not checked.",
+      "briefing": [
+        "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+      ],
+      "source": {
+        "url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+        "label": "B&H · Scarlett 2i2 4th Gen #1778213"
+      },
+      "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+      "link": {
+        "url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+        "tracked": false,
+        "label": "View exact product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-07T16:07:00Z",
+        "url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+        "product_match": true,
+        "evidence": "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+      },
+      "price_review": {
+        "id": "focusrite-scarlett-2i2-4th-gen-us-bh",
+        "product": "Focusrite Scarlett 2i2 (4th Gen) · interface only",
+        "seller_url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+        "recorded_price": 189.99,
+        "verified_price": 189.99,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-07T16:07:00Z",
+        "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+            "observed_at": "2026-12-07T16:07:00Z",
+            "result": "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+          }
+        ],
+        "limitations": [
+          "Seller comparison is not an independently tracked prior price. Offer cutoff, final tax and address-specific delivery unverified."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "focusrite-scarlett-2i2-4th-gen-us-bh",
+          "variant": "SCARLETT-2I2-4G · B&H 1778213 · no kit",
+          "currency": "USD",
+          "source_url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 189.99,
+          "reference_price": 224.99,
+          "current_checked_at": "2026-12-07T16:07:00Z",
+          "reference_observed_at": "2026-12-07T16:07:00Z",
+          "evidence": "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-07T16:07:00Z",
+        "price": 189.99,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+        "evidence": "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+      },
+      "country_targeting": {
+        "countries": [
+          "US"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-07T16:07:00Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "B&H showed free delivery to its sample location in Ashburn, Virginia. Other addresses and international shipping were not checked.",
+        "activation": "USB audio interface. Software bundle redemption not tested.",
+        "payment": "No coupon required for the advertised price. Checkout not tested.",
+        "tax": "Final tax not tested.",
+        "returns": "The retailer lists extended returns through February 1, 2027, subject to its policy.",
+        "evidence_url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+        "checked_at": "2026-12-07"
+      },
+      "image": {
+        "kind": "official_product_photo",
+        "path": "/assets/deals/focusrite-scarlett-2i2-4th-gen.webp",
+        "alt": "Official front view of the red Focusrite Scarlett 2i2 4th Gen audio interface.",
+        "credit": "Focusrite / Clyne Media press release",
+        "credit_url": "https://clynemedia.com/Focusrite/Scarlett4thGen/Focusrite_Scarlett_4thGen_Announcement.html",
+        "source_page": "https://clynemedia.com/Focusrite/Scarlett4thGen/Focusrite_Scarlett_4thGen_Announcement.html",
+        "source_url": "https://clynemedia.com/Focusrite/Scarlett4thGen/Focusrite_Scarlett4thGen_Photo4_2i2.jpg",
+        "rights_basis": "Focusrite release issued by its public relations agency specifically supplies high-resolution Photo 4 for editorial coverage of the exact Scarlett 2i2 4th Gen. Not a general open license.",
+        "processing": "Resized proportionally to 1050×385 and encoded as WebP, no cropping or visual additions.",
+        "source_sha256": "d5a44511504755a6ffb2f0a1e9333564af2cb8fed2f770cd44faa5bde1f9772e",
+        "sha256": "95d0e2318b04bcd97dd07c0895a33be005e70519bd0dc217f939e557e1414b98",
+        "width": 1050,
+        "height": 385,
+        "checked_at": "2026-12-07T16:07:00Z"
       }
     },
     {
@@ -8936,6 +9058,128 @@
           }
         },
         {
+          "id": "focusrite-scarlett-2i2-4th-gen-us-bh",
+          "region": "global",
+          "target": "en",
+          "category": "hardware",
+          "category_label": "Hardware",
+          "title_raw": "Focusrite Scarlett 2i2 (4th Gen) · interface only",
+          "product": "Focusrite Scarlett 2i2 (4th Gen) · interface only",
+          "store": "B&H",
+          "storefront_country": "US",
+          "price": 189.99,
+          "currency": "USD",
+          "original_price": null,
+          "discount_pct": null,
+          "checked_date": "2026-12-07",
+          "published_at": null,
+          "expires_at": null,
+          "price_source": "retailer_product_page",
+          "price_variant": "SCARLETT-2I2-4G · B&H 1778213 · no kit",
+          "shipping": "B&H showed free delivery to its sample location in Ashburn, Virginia. Other addresses and international shipping were not checked.",
+          "briefing": [
+            "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+          ],
+          "source": {
+            "url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+            "label": "B&H · Scarlett 2i2 4th Gen #1778213"
+          },
+          "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+          "link": {
+            "url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+            "tracked": false,
+            "label": "View exact product",
+            "label_kind": "retailer"
+          },
+          "link_review": {
+            "status": "verified_detail",
+            "checked_at": "2026-12-07T16:07:00Z",
+            "url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+            "product_match": true,
+            "evidence": "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+          },
+          "price_review": {
+            "id": "focusrite-scarlett-2i2-4th-gen-us-bh",
+            "product": "Focusrite Scarlett 2i2 (4th Gen) · interface only",
+            "seller_url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+            "recorded_price": 189.99,
+            "verified_price": 189.99,
+            "currency": "USD",
+            "price_status": "seller_page_display_confirmed",
+            "deal_status": "comparison_unverified",
+            "review_completed_at": "2026-12-07T16:07:00Z",
+            "evidence": [
+              {
+                "url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+                "observed_at": "2026-12-07T16:07:00Z",
+                "result": "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+              }
+            ],
+            "limitations": [
+              "Seller comparison is not an independently tracked prior price. Offer cutoff, final tax and address-specific delivery unverified."
+            ],
+            "seller_reference": {
+              "kind": "seller_displayed_compare",
+              "product_id": "focusrite-scarlett-2i2-4th-gen-us-bh",
+              "variant": "SCARLETT-2I2-4G · B&H 1778213 · no kit",
+              "currency": "USD",
+              "source_url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+              "same_terms": true,
+              "unconditional": true,
+              "current_price": 189.99,
+              "reference_price": 224.99,
+              "current_checked_at": "2026-12-07T16:07:00Z",
+              "reference_observed_at": "2026-12-07T16:07:00Z",
+              "evidence": "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+            }
+          },
+          "latest_offer_check": {
+            "status": "purchase_ui_observed",
+            "observed_at": "2026-12-07T16:07:00Z",
+            "price": 189.99,
+            "currency": "USD",
+            "source_url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+            "evidence": "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+          },
+          "country_targeting": {
+            "countries": [
+              "US"
+            ],
+            "basis": "reviewed_seller_audience",
+            "fulfilment": "physical",
+            "reviewed_at": "2026-12-07T16:07:00Z"
+          },
+          "purchase_eligibility": {
+            "countries_confirmed": [
+              "US"
+            ],
+            "status": "retailer_delivery_statement",
+            "delivery": "B&H showed free delivery to its sample location in Ashburn, Virginia. Other addresses and international shipping were not checked.",
+            "activation": "USB audio interface. Software bundle redemption not tested.",
+            "payment": "No coupon required for the advertised price. Checkout not tested.",
+            "tax": "Final tax not tested.",
+            "returns": "The retailer lists extended returns through February 1, 2027, subject to its policy.",
+            "evidence_url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+            "checked_at": "2026-12-07"
+          },
+          "image": {
+            "kind": "official_product_photo",
+            "path": "/assets/deals/focusrite-scarlett-2i2-4th-gen.webp",
+            "alt": "Official front view of the red Focusrite Scarlett 2i2 4th Gen audio interface.",
+            "credit": "Focusrite / Clyne Media press release",
+            "credit_url": "https://clynemedia.com/Focusrite/Scarlett4thGen/Focusrite_Scarlett_4thGen_Announcement.html",
+            "source_page": "https://clynemedia.com/Focusrite/Scarlett4thGen/Focusrite_Scarlett_4thGen_Announcement.html",
+            "source_url": "https://clynemedia.com/Focusrite/Scarlett4thGen/Focusrite_Scarlett4thGen_Photo4_2i2.jpg",
+            "rights_basis": "Focusrite release issued by its public relations agency specifically supplies high-resolution Photo 4 for editorial coverage of the exact Scarlett 2i2 4th Gen. Not a general open license.",
+            "processing": "Resized proportionally to 1050×385 and encoded as WebP, no cropping or visual additions.",
+            "source_sha256": "d5a44511504755a6ffb2f0a1e9333564af2cb8fed2f770cd44faa5bde1f9772e",
+            "sha256": "95d0e2318b04bcd97dd07c0895a33be005e70519bd0dc217f939e557e1414b98",
+            "width": 1050,
+            "height": 385,
+            "checked_at": "2026-12-07T16:07:00Z"
+          }
+        },
+        {
           "id": "insta360-go-3s-us-128gb-midnight-bh",
           "region": "global",
           "target": "en",
@@ -9068,7 +9312,7 @@
     }
   },
   "stats": {
-    "feed": 44,
+    "feed": 45,
     "sources": 13
   }
 }

@@ -16,7 +16,7 @@ class EveryProductVisualTest(unittest.TestCase):
     self.assertNotIn('<pre',card)
    for card in candidate_cards(lang):
     self.assertIn('<svg',card); self.assertRegex(card,r'class="product-summary">[^<]+</p>')
-  self.assertEqual(len(rows)+len(load_candidates()),92)
+  self.assertEqual(len(rows)+len(load_candidates()),93)
 
  def test_steam_kr_deep_rock_uses_verified_base_game_price_and_media(self):
   rows=json.loads(Path('data/deals.json').read_text())['feed']
@@ -43,3 +43,15 @@ class EveryProductVisualTest(unittest.TestCase):
    page=site_i18n.catalogue(lang,[d],loc)
    self.assertIn('/assets/deals/queens-domain-press.webp',page)
   self.assertIn('한국어는 지원하지 않아요',site_i18n.catalogue('ko',[d],loc))
+
+ def test_scarlett_2i2_exact_us_offer_and_product_photo(self):
+  from tools.product_links import direct_product_url
+  d=next(x for x in json.loads(Path('data/deals_en.json').read_text())['feed'] if x['id']=='focusrite-scarlett-2i2-4th-gen-us-bh')
+  self.assertTrue(publishable_link(d))
+  self.assertFalse(direct_product_url('https://www.bhphotovideo.com/c/product/1823536-REG/focusrite_scarlett_2i2_usb_c_audio.html'))
+  self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['US'])
+  self.assertEqual(d['price'],189.99)
+  self.assertEqual(d['price_review']['seller_reference']['reference_price'],224.99)
+  loc=json.loads(Path('data/deal_localizations.json').read_text())
+  for lang in site_i18n.LANGS:
+   self.assertIn('/assets/deals/focusrite-scarlett-2i2-4th-gen.webp',site_i18n.catalogue(lang,[d],loc))

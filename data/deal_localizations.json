@@ -3351,5 +3351,49 @@
       "conditions": "Solo sous Windows, sans coréen. Prix du jeu de base sur Steam Corée, hors DLC et packs. Date affichée : 17 décembre 2026, sans heure ; paiement non testé.",
       "shipping_summary": "Téléchargement sur Steam."
     }
+  },
+  "focusrite-scarlett-2i2-4th-gen-us-bh": {
+    "en": {
+      "product": "Focusrite Scarlett 2i2 (4th Gen) · interface only",
+      "summary": "A USB-C audio interface for two mics or instruments. Auto Gain sets levels, Clip Safe helps prevent clipping, and loopback captures computer audio alongside your inputs.",
+      "purpose": "A USB-C audio interface for two mics or instruments. Auto Gain sets levels, Clip Safe helps prevent clipping, and loopback captures computer audio alongside your inputs.",
+      "conditions": "New 4th Gen interface only, not a Studio or microphone kit. Seller comparison, not price history. End time, tax and checkout unverified.",
+      "shipping_summary": "Free delivery shown for Ashburn, Virginia. Other addresses and international delivery unverified."
+    },
+    "ko": {
+      "product": "포커스라이트 스칼렛 2i2 4세대 · 본체",
+      "summary": "마이크나 악기 두 개를 컴퓨터에 연결해 녹음하는 USB-C 오디오 인터페이스예요. 자동으로 입력 음량을 맞추고, 루프백으로 컴퓨터 소리도 함께 녹음할 수 있어요.",
+      "purpose": "마이크나 악기 두 개를 컴퓨터에 연결해 녹음하는 USB-C 오디오 인터페이스예요. 자동으로 입력 음량을 맞추고, 루프백으로 컴퓨터 소리도 함께 녹음할 수 있어요.",
+      "conditions": "미국 B&H의 4세대 새 제품 본체 기준이에요. 마이크나 헤드폰이 포함된 스튜디오 세트는 별도예요. 삭선은 판매처 비교가이며 종료 시각과 최종 결제가는 확인하지 않았어요.",
+      "shipping_summary": "미국 버지니아주 애슈번 기준 무료배송으로 표시됐어요. 한국 직배송은 미확인이에요."
+    },
+    "zh": {
+      "product": "Focusrite Scarlett 2i2 第四代 · 单机",
+      "summary": "USB-C 音频接口，可连接两支麦克风或乐器。支持自动增益、防削波和电脑音频回录。",
+      "purpose": "USB-C 音频接口，可连接两支麦克风或乐器。支持自动增益、防削波和电脑音频回录。",
+      "conditions": "美国 B&H 第四代全新单机，不含麦克风套装。划线价为商家对比价；截止时间、税费和结账未核实。",
+      "shipping_summary": "页面显示美国弗吉尼亚州阿什本免运费；其他地址及跨境配送未核实。"
+    },
+    "ja": {
+      "product": "Focusrite Scarlett 2i2 第4世代・本体",
+      "summary": "マイクや楽器を2台接続できるUSB-Cオーディオインターフェイス。オートゲイン、クリップ防止、PC音声のループバックに対応。",
+      "purpose": "マイクや楽器を2台接続できるUSB-Cオーディオインターフェイス。オートゲイン、クリップ防止、PC音声のループバックに対応。",
+      "conditions": "米国B&Hの新品本体価格で、マイク付きセットは別。取り消し線は販売店の比較価格。終了時刻、税金、決済は未確認。",
+      "shipping_summary": "米バージニア州アッシュバーンへの送料無料表示。他の住所や海外発送は未確認。"
+    },
+    "es": {
+      "product": "Focusrite Scarlett 2i2 de 4.ª generación · unidad sola",
+      "summary": "Interfaz USB-C para dos micrófonos o instrumentos. Ajusta la ganancia y permite grabar el audio del ordenador junto a las entradas.",
+      "purpose": "Interfaz USB-C para dos micrófonos o instrumentos. Ajusta la ganancia y permite grabar el audio del ordenador junto a las entradas.",
+      "conditions": "Unidad nueva de B&H EE. UU., sin kit de micrófono. El precio tachado es la referencia del vendedor. Sin confirmar hora de fin, impuestos ni pago.",
+      "shipping_summary": "Envío gratis mostrado para Ashburn, Virginia. Otros destinos y envíos internacionales no comprobados."
+    },
+    "fr": {
+      "product": "Focusrite Scarlett 2i2 4e génération · boîtier seul",
+      "summary": "Interface USB-C pour deux micros ou instruments, avec gain automatique, protection contre la saturation et capture du son de l’ordinateur.",
+      "purpose": "Interface USB-C pour deux micros ou instruments, avec gain automatique, protection contre la saturation et capture du son de l’ordinateur.",
+      "conditions": "Modèle neuf vendu par B&H aux États-Unis, hors kit micro. Prix barré de référence du vendeur. Heure de fin, taxes et paiement non vérifiés.",
+      "shipping_summary": "Livraison gratuite affichée pour Ashburn, en Virginie. Autres adresses et livraison hors États-Unis non vérifiées."
+    }
   }
 }
