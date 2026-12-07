@@ -1472,6 +1472,14 @@ Recorded price: 7700 KRW. Seller price observation dated 2026-11-18T02:28:37.655
 Delivery / activation countries with evidence: JP, KR.
 Discounts and historical-low claims are not established by this export.
 
+### Sony MDR-7506 wired studio headphones
+Seller: B&H
+Product URL: https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html
+Product-link review: 2026-12-07T21:15:59Z (not a stock check)
+Recorded price: 98 USD. Seller price observation dated 2026-12-07T21:15:59Z.
+Delivery / activation countries with evidence: US.
+Discounts and historical-low claims are not established by this export.
+
 ### Insta360 GO 3S · Midnight Black 128GB Standard Bundle
 Seller: B&H
 Product URL: https://www.bhphotovideo.com/c/product/1832561-REG/insta360_cinsaata_go3s13_go_3s_standard_editionmidnight.html
