@@ -280,20 +280,20 @@
       "product": "Logitech G304 LIGHTSPEED · Black",
       "store": "Logitech G Gaming Store Korea",
       "storefront_country": "KR",
-      "price": 34900,
+      "price": 35900,
       "currency": "KRW",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-11-24",
+      "checked_date": "2026-12-07",
       "published_at": null,
       "expires_at": null,
-      "campaign_end_date": "2026-12-01",
+      "previous_campaign_end_date": "2026-12-01",
       "price_source": "retailer_product_page",
       "price_variant": "G304 LIGHTSPEED · Black · seller item 20",
       "shipping": "Free domestic delivery per Logitech G Korea storefront. Exact address not tested.",
       "briefing": [
-        "Official Korean Logitech G gaming store item 20 displays KRW 34,900 with a KRW 59,900 seller reference, free domestic shipping, Black option with no sold-out marker, and Add to Cart / Buy controls. No code, card, or membership price condition is displayed. Exact checkout, inventory and delivery address not tested.",
-        "This exact item is linked from the official G FESTA category; seller lists Nov 11–Dec 1, 2026 without exact cutoff or timezone."
+        "Official Korean store item 20: selecting the exact Black option displayed one unit and an order preview total of KRW 35,900, with free standard domestic shipping advertised and a KRW 59,900 seller comparison. No cart or checkout was opened, and address and real-time stock were not confirmed.",
+        "The earlier G FESTA offer (KRW 34,900 observed November 24) ended December 1. The new seller display is not an extension of that promotion."
       ],
       "source": {
         "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
@@ -308,22 +308,27 @@
       },
       "link_review": {
         "status": "verified_detail",
-        "checked_at": "2026-11-24T09:50:55Z",
+        "checked_at": "2026-12-07T07:16:54Z",
         "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
         "product_match": true,
-        "evidence": "Official Korean Logitech G gaming store item 20 displays KRW 34,900 with a KRW 59,900 seller reference, free domestic shipping, Black option with no sold-out marker, and Add to Cart / Buy controls. No code, card, or membership price condition is displayed. Exact checkout, inventory and delivery address not tested."
+        "evidence": "Official Korean store item 20: selecting the exact Black option displayed one unit and an order preview total of KRW 35,900, with free standard domestic shipping advertised and a KRW 59,900 seller comparison. No cart or checkout was opened, and address and real-time stock were not confirmed."
       },
       "price_review": {
         "id": "logitech-g304-lightspeed-black-kr-gfesta",
         "product": "Logitech G304 LIGHTSPEED · Black",
         "seller_url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
-        "recorded_price": 34900,
-        "verified_price": 34900,
+        "recorded_price": 35900,
+        "verified_price": 35900,
         "currency": "KRW",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-11-24T09:50:55Z",
+        "review_completed_at": "2026-12-07T07:16:54Z",
         "evidence": [
+          {
+            "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
+            "observed_at": "2026-12-07T07:16:54Z",
+            "result": "Official Korean store item 20: selecting the exact Black option displayed one unit and an order preview total of KRW 35,900, with free standard domestic shipping advertised and a KRW 59,900 seller comparison. No cart or checkout was opened, and address and real-time stock were not confirmed."
+          },
           {
             "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
             "observed_at": "2026-11-24T09:50:55Z",
@@ -341,8 +346,8 @@
           }
         ],
         "limitations": [
-          "Retailer comparison is not an independent historical selling price, or the best current market price.",
-          "Actual stock, payment, delivery address and exact campaign cutoff unverified."
+          "Seller comparison is not independent price history.",
+          "Exact address, inventory and checkout not tested. Current display has no confirmed end date."
         ],
         "seller_reference": {
           "kind": "seller_displayed_compare",
@@ -352,20 +357,20 @@
           "source_url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
           "same_terms": true,
           "unconditional": true,
-          "current_price": 34900,
+          "current_price": 35900,
           "reference_price": 59900,
-          "current_checked_at": "2026-11-24T09:50:55Z",
-          "reference_observed_at": "2026-11-24T09:50:55Z",
-          "evidence": "Official Korean Logitech G gaming store item 20 displays KRW 34,900 with a KRW 59,900 seller reference, free domestic shipping, Black option with no sold-out marker, and Add to Cart / Buy controls. No code, card, or membership price condition is displayed. Exact checkout, inventory and delivery address not tested."
+          "current_checked_at": "2026-12-07T07:16:54Z",
+          "reference_observed_at": "2026-12-07T07:16:54Z",
+          "evidence": "Official Korean store item 20: selecting the exact Black option displayed one unit and an order preview total of KRW 35,900, with free standard domestic shipping advertised and a KRW 59,900 seller comparison. No cart or checkout was opened, and address and real-time stock were not confirmed."
         }
       },
       "latest_offer_check": {
         "status": "seller_text_observed",
-        "checked_at": "2026-11-24T09:50:55Z",
-        "price": 34900,
+        "checked_at": "2026-12-07T07:16:54Z",
+        "price": 35900,
         "currency": "KRW",
         "source_url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
-        "evidence": "Official Korean Logitech G gaming store item 20 displays KRW 34,900 with a KRW 59,900 seller reference, free domestic shipping, Black option with no sold-out marker, and Add to Cart / Buy controls. No code, card, or membership price condition is displayed. Exact checkout, inventory and delivery address not tested."
+        "evidence": "Official Korean store item 20: selecting the exact Black option displayed one unit and an order preview total of KRW 35,900, with free standard domestic shipping advertised and a KRW 59,900 seller comparison. No cart or checkout was opened, and address and real-time stock were not confirmed."
       },
       "country_targeting": {
         "countries": [
@@ -373,7 +378,7 @@
         ],
         "basis": "reviewed_seller_audience",
         "fulfilment": "physical",
-        "reviewed_at": "2026-11-24T09:50:55Z"
+        "reviewed_at": "2026-12-07T07:16:54Z"
       },
       "purchase_eligibility": {
         "countries_confirmed": [
@@ -386,7 +391,7 @@
         "tax": "Final checkout total not verified.",
         "returns": "See the official seller’s purchase terms.",
         "evidence_url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
-        "checked_at": "2026-11-24"
+        "checked_at": "2026-12-07"
       },
       "alternative_review": {
         "checked_at": "2026-11-24T09:50:55Z",

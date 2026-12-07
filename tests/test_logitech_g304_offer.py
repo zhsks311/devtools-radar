@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import unittest
 
+from tools.deal_availability import publication_deadline
 from tools.deal_prices import seller_price_reference
 from tools.product_links import direct_product_url, publishable_link
 
@@ -32,7 +33,10 @@ class LogitechG304OfferTests(unittest.TestCase):
         other['price_variant'] = 'G304 LIGHTSPEED · White'
         self.assertIsNone(seller_price_reference(other, now=when + timedelta(minutes=1)))
         self.assertIsNone(self.deal['expires_at'])
-        self.assertEqual(self.deal['campaign_end_date'], '2026-12-01')
+        self.assertIsNone(publication_deadline(self.deal))
+        self.assertEqual(self.deal['previous_campaign_end_date'], '2026-12-01')
+        self.assertEqual(self.deal['price'], 35900)
+        self.assertEqual(self.deal['price_review']['seller_reference']['reference_price'], 59900)
 
     def test_real_image_attributed_and_captioned(self):
         visual = self.deal['image']
