@@ -14,7 +14,7 @@ class BillingUnitsTest(unittest.TestCase):
     card=site_i18n.catalogue(lang,[row],tr,now=CATALOG_AS_OF)
     self.assertRegex(card,r'<div class="price">[^<]+<span class="billing-unit">[^<]+</span></div>')
     self.assertLess(card.index('billing-unit">'),card.index('class="cta"'))
-  self.assertEqual(len(found),10)
+  self.assertEqual(len(found),11)
  def test_no_inferred_units_for_other_products(self):
   self.assertEqual(site_i18n.billing_label({'id':'unknown'},'en'),'')
   self.assertEqual(site_i18n.billing_label({'id':'proton-unknown'},'ko'),'')
@@ -24,3 +24,22 @@ class BillingUnitsTest(unittest.TestCase):
   self.assertEqual(site_i18n.BILLING_KIND[deal['id']],'first_year')
   for lang in site_i18n.LANGS:
    self.assertIn(site_i18n.BILLING_LABELS[lang]['first_year'],site_i18n.billing_label(deal,lang))
+
+ def test_mailerlite_coupon_is_separate_and_campaign_expires(self):
+  from datetime import datetime,timedelta
+  row=next(r for r in json.loads(Path('data/deals_en.json').read_text())['feed'] if r['id']=='mailerlite-power-500-bf2026')
+  tr=json.loads(Path('data/deal_localizations.json').read_text())
+  stamp=datetime.fromisoformat(row['price_review']['review_completed_at'])
+  expiry=datetime.fromisoformat(row['expires_at'])
+  for lang in site_i18n.LANGS:
+   active=site_i18n.catalogue(lang,[row],tr,now=stamp+timedelta(minutes=1))
+   self.assertIn('USD 270',active)
+   self.assertIn('class="conditional-price">USD 222',active)
+   self.assertIn('class="billing-unit"',active)
+   self.assertIn('mailerlite-official-automations.png',active)
+   self.assertIn('https://www.mailerlite.com/black-friday-deal',active)
+   self.assertNotIn('class="seller-price-reference',active)
+   ended=site_i18n.catalogue(lang,[row],tr,now=expiry)
+   self.assertIn('data-offer-expired',ended)
+   self.assertNotIn('class="conditional-price"',ended)
+   self.assertNotIn('https://www.mailerlite.com/black-friday-deal',ended)

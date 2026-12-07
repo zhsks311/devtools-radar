@@ -3181,5 +3181,43 @@
       "purpose": "Planifiez vos tâches quotidiennes et découpez vos projets en petites étapes. Il s’agit de la version Mac.",
       "conditions": "La réduction est déjà appliquée sur le Mac App Store coréen. Jusqu’au 30 novembre, sans heure de fin annoncée. Achat unique ; autres versions vendues séparément."
     }
+  },
+  "mailerlite-power-500-bf2026": {
+    "en": {
+      "product": "MailerLite Power · up to 500 subscribers",
+      "summary": "Send newsletters and set up automated welcome emails. Power includes unlimited email sends and user seats; the entry price covers up to 500 subscribers.",
+      "purpose": "Send newsletters and set up automated welcome emails. Power includes unlimited email sends and user seats; the entry price covers up to 500 subscribers.",
+      "conditions": "USD 270 is the listed standard annual price. The seller advertises a first-year price from USD 222 with LITEFRIDAY26. Billed annually upfront; renews automatically at the then-current applicable rate. Subscriber tier, tax and Korean checkout can affect what you pay."
+    },
+    "ko": {
+      "product": "MailerLite Power · 구독자 500명까지",
+      "summary": "뉴스레터를 보내고 가입 직후 환영 이메일을 자동으로 보낼 수 있어요. Power는 이메일 발송량과 팀원 계정 수에 제한이 없고, 표시 가격은 구독자 500명까지 기준입니다.",
+      "purpose": "뉴스레터를 보내고 가입 직후 환영 이메일을 자동으로 보낼 수 있어요. Power는 이메일 발송량과 팀원 계정 수에 제한이 없고, 표시 가격은 구독자 500명까지 기준입니다.",
+      "conditions": "일반 연간 표시가는 270달러입니다. 판매처는 LITEFRIDAY26 적용 시 첫해 222달러부터로 안내합니다. 1년치 선결제이며 이후 당시 적용 요금으로 자동 갱신됩니다. 구독자 수·세금에 따라 달라지며 한국 결제 최종 금액은 미확인입니다."
+    },
+    "zh": {
+      "product": "MailerLite Power · 最多500名订阅者",
+      "summary": "发送电子简报并设置自动欢迎邮件。Power 不限发送量和团队账号数；入门价格适用于最多500名订阅者。",
+      "purpose": "发送电子简报并设置自动欢迎邮件。Power 不限发送量和团队账号数；入门价格适用于最多500名订阅者。",
+      "conditions": "常规年付标价270美元；官网称使用 LITEFRIDAY26 首年222美元起。按年预付，随后按届时适用价自动续订。人数档位、税费和地区可能影响总额；未测试结账。"
+    },
+    "ja": {
+      "product": "MailerLite Power · 登録者500人まで",
+      "summary": "ニュースレターの配信やウェルカムメールの自動化に。Power はメール送信数とチーム席数が無制限で、表示価格は読者500人まで。",
+      "purpose": "ニュースレターの配信やウェルカムメールの自動化に。Power はメール送信数とチーム席数が無制限で、表示価格は読者500人まで。",
+      "conditions": "通常の年払い表示は270米ドル。LITEFRIDAY26 適用で初年度222米ドルからと案内されています。年額前払い、以降はその時点の適用料金で自動更新。税と地域別の決済総額は未確認です。"
+    },
+    "es": {
+      "product": "MailerLite Power · hasta 500 suscriptores",
+      "summary": "Envía boletines y automatiza los mensajes de bienvenida. Power incluye envíos y usuarios ilimitados; el precio de entrada cubre hasta 500 suscriptores.",
+      "purpose": "Envía boletines y automatiza los mensajes de bienvenida. Power incluye envíos y usuarios ilimitados; el precio de entrada cubre hasta 500 suscriptores.",
+      "conditions": "Tarifa anual anunciada: USD 270. Con LITEFRIDAY26, desde USD 222 el primer año, según el proveedor. Pago anual por adelantado y renovación automática a la tarifa vigente. El total por país e impuestos no se comprobó."
+    },
+    "fr": {
+      "product": "MailerLite Power · jusqu’à 500 abonnés",
+      "summary": "Envoyez des newsletters et automatisez vos e-mails de bienvenue. Power inclut les envois et les utilisateurs illimités ; le tarif de départ couvre 500 abonnés.",
+      "purpose": "Envoyez des newsletters et automatisez vos e-mails de bienvenue. Power inclut les envois et les utilisateurs illimités ; le tarif de départ couvre 500 abonnés.",
+      "conditions": "Tarif annuel affiché : 270 USD. Avec LITEFRIDAY26, première année dès 222 USD selon le vendeur. Paiement annuel d’avance, puis renouvellement automatique au tarif applicable. Total par pays et taxes non vérifiés."
+    }
   }
 }

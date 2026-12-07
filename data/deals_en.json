@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T18:56:40+00:00",
+  "generated_at": "2026-12-07T11:07:56Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
@@ -5435,6 +5435,134 @@
         "sha256": "fa292dc18dfb61b52099e0387882b9795d9e8209dfb9c212231021a3730bc5dc",
         "processing": "Original PNG unchanged."
       }
+    },
+    {
+      "id": "mailerlite-power-500-bf2026",
+      "region": "global",
+      "target": "en",
+      "category": "cloud",
+      "category_label": "SaaS & cloud",
+      "title_raw": "MailerLite Power · up to 500 subscribers",
+      "product": "MailerLite Power · up to 500 subscribers",
+      "store": "MailerLite",
+      "storefront_country": null,
+      "price": 270,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "Power · up to 500 subscribers · annual billing in USD",
+      "shipping": "Digital subscription",
+      "briefing": [
+        "Send newsletters and set up automated welcome emails. Power includes unlimited email sends and user seats; the entry price covers up to 500 subscribers.",
+        "USD 270 is the listed standard annual price. The seller advertises a first-year price from USD 222 with LITEFRIDAY26. Billed annually upfront; renews automatically at the then-current applicable rate. Subscriber tier, tax and Korean checkout can affect what you pay."
+      ],
+      "source": {
+        "url": "https://www.mailerlite.com/black-friday-deal",
+        "label": "MailerLite official Power campaign"
+      },
+      "published_at": null,
+      "checked_date": "2026-12-07",
+      "expires_at": "2026-12-18T16:00:00Z",
+      "disclosure": "Independent editorial listing. No affiliate tracking. Checkout and tax not tested.",
+      "link": {
+        "url": "https://www.mailerlite.com/black-friday-deal",
+        "tracked": false,
+        "label": "View official offer",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-07T11:07:56Z",
+        "url": "https://www.mailerlite.com/black-friday-deal",
+        "product_match": true,
+        "evidence": "The official campaign lists Power from USD 222 for the first year with LITEFRIDAY26 before applicable taxes. The official USD pricing table shows Power for up to 500 subscribers at USD 270 billed yearly (ordinary annual rate, not the campaign’s USD 300 reference). No account or checkout used."
+      },
+      "price_review": {
+        "id": "mailerlite-power-500-bf2026",
+        "product": "MailerLite Power · up to 500 subscribers",
+        "seller_url": "https://www.mailerlite.com/black-friday-deal",
+        "recorded_price": 270,
+        "verified_price": 270,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-07T11:07:56Z",
+        "evidence": [
+          {
+            "url": "https://www.mailerlite.com/black-friday-deal",
+            "observed_at": "2026-12-07T11:07:56Z",
+            "result": "The official campaign lists Power from USD 222 for the first year with LITEFRIDAY26 before applicable taxes. The official USD pricing table shows Power for up to 500 subscribers at USD 270 billed yearly (ordinary annual rate, not the campaign’s USD 300 reference). No account or checkout used."
+          },
+          {
+            "url": "https://www.mailerlite.com/pricing/a/ageq7lfcm3ve",
+            "observed_at": "2026-12-07T11:07:56Z",
+            "result": "MailerLite’s published USD annual Power rate is $270 for up to 500 subscribers, before applicable taxes."
+          },
+          {
+            "url": "https://www.mailerlite.com/legal/bfcm-terms",
+            "observed_at": "2026-12-07T11:07:56Z",
+            "result": "One-year promotion, eligible upgrades only; 16:00 UTC December 18, no stacking with standard annual discount."
+          }
+        ]
+      },
+      "latest_offer_check": {
+        "status": "seller_page_price_and_purchase_link_observed",
+        "observed_at": "2026-12-07T11:07:56Z",
+        "price": 270,
+        "currency": "USD",
+        "source_url": "https://www.mailerlite.com/black-friday-deal",
+        "evidence": "The official campaign lists Power from USD 222 for the first year with LITEFRIDAY26 before applicable taxes. The official USD pricing table shows Power for up to 500 subscribers at USD 270 billed yearly (ordinary annual rate, not the campaign’s USD 300 reference). No account or checkout used."
+      },
+      "price_options": [
+        {
+          "kind": "coupon",
+          "product_id": "mailerlite-power-500-bf2026",
+          "expires_at": "2026-12-18T16:00:00Z",
+          "variant": "Power · up to 500 subscribers · annual billing in USD",
+          "price": 222,
+          "currency": "USD",
+          "source_url": "https://www.mailerlite.com/black-friday-deal",
+          "checked_at": "2026-12-07T11:07:56Z",
+          "evidence": "The official campaign lists Power from USD 222 for the first year with LITEFRIDAY26 before applicable taxes. The official USD pricing table shows Power for up to 500 subscribers at USD 270 billed yearly (ordinary annual rate, not the campaign’s USD 300 reference). No account or checkout used.",
+          "conditions": {
+            "en": "First year from USD 222, prepaid, with LITEFRIDAY26. New approved accounts, eligible annual upgrades or users switching from free/monthly. No stacking. Ends December 18 at 16:00 UTC.",
+            "ko": "LITEFRIDAY26 입력 시 첫해 연간 선결제 222달러부터. 승인된 신규 계정, 무료·월간에서 연간으로 전환하거나 상위 연간 플랜으로 올리는 경우 대상. 중복 할인 불가. 12월 19일 오전 1시(한국시간) 종료.",
+            "zh": "输入 LITEFRIDAY26，首年预付222美元起。适用于获批的新账号、从免费或月付升级至年付或升级年付档位的合资格用户。不可叠加；12月19日北京时间零时结束。",
+            "ja": "LITEFRIDAY26 で初年度の年払い222米ドルから。承認済みの新規、無料・月払いから年払いへの変更、または対象の年払い上位プラン。併用不可。日本時間12月19日午前1時まで。",
+            "es": "Primer año desde USD 222 por adelantado con LITEFRIDAY26. Nuevas cuentas aprobadas y mejoras anuales elegibles desde otros planes. No acumulable. Hasta el 18 de diciembre a las 16:00 UTC.",
+            "fr": "Première année dès 222 USD prépayés avec LITEFRIDAY26. Nouveaux comptes approuvés et passages annuels éligibles. Non cumulable. Fin le 18 décembre à 16 h UTC."
+          }
+        }
+      ],
+      "purchase_eligibility": {
+        "countries_confirmed": [],
+        "status": "activation_unverified",
+        "delivery": "Digital subscription.",
+        "activation": "Official terms offer worldwide participation except where legally restricted. New accounts require MailerLite approval. Shopify-billed and legacy accounts excluded.",
+        "payment": "Annual prepayment; country-specific checkout not tested.",
+        "tax": "Taxes may apply; final country-specific total unverified.",
+        "returns": "Check vendor terms; no refund promised.",
+        "evidence_url": "https://www.mailerlite.com/legal/bfcm-terms",
+        "checked_at": "2026-12-07T11:07:56Z"
+      },
+      "service_terms": {
+        "url": "https://www.mailerlite.com/legal/bfcm-terms",
+        "checked_at": "2026-12-07",
+        "license": "Annual prepaid Power plan with renewal at the applicable rate; tier can increase with active subscribers."
+      },
+      "image": {
+        "kind": "official_product_ui",
+        "path": "/assets/deals/mailerlite-official-automations.png",
+        "alt": "Official MailerLite sample workflow showing a welcome email and branching conditions",
+        "credit": "MailerLite brand assets",
+        "credit_url": "https://www.mailerlite.com/brand-assets",
+        "source_page": "https://www.mailerlite.com/brand-assets",
+        "source_url": "https://storage.googleapis.com/mailerlite-website-bucket/download/brand-assets/mailerlite-application-screenshots-en.zip",
+        "rights_basis": "MailerLite Intellectual Property Guidelines section 2.1 permits downloadable assets under its conditions. Unaltered screenshot from official Application kit; independent untracked editorial coverage.",
+        "sha256": "2df7722b518aa88ff92c81f1c5010b99876440b3b9c0077c452cce7d995bf51e",
+        "unmodified": true
+      }
     }
   ],
   "picks": [
@@ -7485,6 +7613,134 @@
       "audience": "Digital licenses; check terms before redeeming.",
       "items": [
         {
+          "id": "mailerlite-power-500-bf2026",
+          "region": "global",
+          "target": "en",
+          "category": "cloud",
+          "category_label": "SaaS & cloud",
+          "title_raw": "MailerLite Power · up to 500 subscribers",
+          "product": "MailerLite Power · up to 500 subscribers",
+          "store": "MailerLite",
+          "storefront_country": null,
+          "price": 270,
+          "currency": "USD",
+          "original_price": null,
+          "discount_pct": null,
+          "price_source": "retailer_product_page",
+          "price_variant": "Power · up to 500 subscribers · annual billing in USD",
+          "shipping": "Digital subscription",
+          "briefing": [
+            "Send newsletters and set up automated welcome emails. Power includes unlimited email sends and user seats; the entry price covers up to 500 subscribers.",
+            "USD 270 is the listed standard annual price. The seller advertises a first-year price from USD 222 with LITEFRIDAY26. Billed annually upfront; renews automatically at the then-current applicable rate. Subscriber tier, tax and Korean checkout can affect what you pay."
+          ],
+          "source": {
+            "url": "https://www.mailerlite.com/black-friday-deal",
+            "label": "MailerLite official Power campaign"
+          },
+          "published_at": null,
+          "checked_date": "2026-12-07",
+          "expires_at": "2026-12-18T16:00:00Z",
+          "disclosure": "Independent editorial listing. No affiliate tracking. Checkout and tax not tested.",
+          "link": {
+            "url": "https://www.mailerlite.com/black-friday-deal",
+            "tracked": false,
+            "label": "View official offer",
+            "label_kind": "retailer"
+          },
+          "link_review": {
+            "status": "verified_detail",
+            "checked_at": "2026-12-07T11:07:56Z",
+            "url": "https://www.mailerlite.com/black-friday-deal",
+            "product_match": true,
+            "evidence": "The official campaign lists Power from USD 222 for the first year with LITEFRIDAY26 before applicable taxes. The official USD pricing table shows Power for up to 500 subscribers at USD 270 billed yearly (ordinary annual rate, not the campaign’s USD 300 reference). No account or checkout used."
+          },
+          "price_review": {
+            "id": "mailerlite-power-500-bf2026",
+            "product": "MailerLite Power · up to 500 subscribers",
+            "seller_url": "https://www.mailerlite.com/black-friday-deal",
+            "recorded_price": 270,
+            "verified_price": 270,
+            "currency": "USD",
+            "price_status": "seller_page_display_confirmed",
+            "deal_status": "comparison_unverified",
+            "review_completed_at": "2026-12-07T11:07:56Z",
+            "evidence": [
+              {
+                "url": "https://www.mailerlite.com/black-friday-deal",
+                "observed_at": "2026-12-07T11:07:56Z",
+                "result": "The official campaign lists Power from USD 222 for the first year with LITEFRIDAY26 before applicable taxes. The official USD pricing table shows Power for up to 500 subscribers at USD 270 billed yearly (ordinary annual rate, not the campaign’s USD 300 reference). No account or checkout used."
+              },
+              {
+                "url": "https://www.mailerlite.com/pricing/a/ageq7lfcm3ve",
+                "observed_at": "2026-12-07T11:07:56Z",
+                "result": "MailerLite’s published USD annual Power rate is $270 for up to 500 subscribers, before applicable taxes."
+              },
+              {
+                "url": "https://www.mailerlite.com/legal/bfcm-terms",
+                "observed_at": "2026-12-07T11:07:56Z",
+                "result": "One-year promotion, eligible upgrades only; 16:00 UTC December 18, no stacking with standard annual discount."
+              }
+            ]
+          },
+          "latest_offer_check": {
+            "status": "seller_page_price_and_purchase_link_observed",
+            "observed_at": "2026-12-07T11:07:56Z",
+            "price": 270,
+            "currency": "USD",
+            "source_url": "https://www.mailerlite.com/black-friday-deal",
+            "evidence": "The official campaign lists Power from USD 222 for the first year with LITEFRIDAY26 before applicable taxes. The official USD pricing table shows Power for up to 500 subscribers at USD 270 billed yearly (ordinary annual rate, not the campaign’s USD 300 reference). No account or checkout used."
+          },
+          "price_options": [
+            {
+              "kind": "coupon",
+              "product_id": "mailerlite-power-500-bf2026",
+              "expires_at": "2026-12-18T16:00:00Z",
+              "variant": "Power · up to 500 subscribers · annual billing in USD",
+              "price": 222,
+              "currency": "USD",
+              "source_url": "https://www.mailerlite.com/black-friday-deal",
+              "checked_at": "2026-12-07T11:07:56Z",
+              "evidence": "The official campaign lists Power from USD 222 for the first year with LITEFRIDAY26 before applicable taxes. The official USD pricing table shows Power for up to 500 subscribers at USD 270 billed yearly (ordinary annual rate, not the campaign’s USD 300 reference). No account or checkout used.",
+              "conditions": {
+                "en": "First year from USD 222, prepaid, with LITEFRIDAY26. New approved accounts, eligible annual upgrades or users switching from free/monthly. No stacking. Ends December 18 at 16:00 UTC.",
+                "ko": "LITEFRIDAY26 입력 시 첫해 연간 선결제 222달러부터. 승인된 신규 계정, 무료·월간에서 연간으로 전환하거나 상위 연간 플랜으로 올리는 경우 대상. 중복 할인 불가. 12월 19일 오전 1시(한국시간) 종료.",
+                "zh": "输入 LITEFRIDAY26，首年预付222美元起。适用于获批的新账号、从免费或月付升级至年付或升级年付档位的合资格用户。不可叠加；12月19日北京时间零时结束。",
+                "ja": "LITEFRIDAY26 で初年度の年払い222米ドルから。承認済みの新規、無料・月払いから年払いへの変更、または対象の年払い上位プラン。併用不可。日本時間12月19日午前1時まで。",
+                "es": "Primer año desde USD 222 por adelantado con LITEFRIDAY26. Nuevas cuentas aprobadas y mejoras anuales elegibles desde otros planes. No acumulable. Hasta el 18 de diciembre a las 16:00 UTC.",
+                "fr": "Première année dès 222 USD prépayés avec LITEFRIDAY26. Nouveaux comptes approuvés et passages annuels éligibles. Non cumulable. Fin le 18 décembre à 16 h UTC."
+              }
+            }
+          ],
+          "purchase_eligibility": {
+            "countries_confirmed": [],
+            "status": "activation_unverified",
+            "delivery": "Digital subscription.",
+            "activation": "Official terms offer worldwide participation except where legally restricted. New accounts require MailerLite approval. Shopify-billed and legacy accounts excluded.",
+            "payment": "Annual prepayment; country-specific checkout not tested.",
+            "tax": "Taxes may apply; final country-specific total unverified.",
+            "returns": "Check vendor terms; no refund promised.",
+            "evidence_url": "https://www.mailerlite.com/legal/bfcm-terms",
+            "checked_at": "2026-12-07T11:07:56Z"
+          },
+          "service_terms": {
+            "url": "https://www.mailerlite.com/legal/bfcm-terms",
+            "checked_at": "2026-12-07",
+            "license": "Annual prepaid Power plan with renewal at the applicable rate; tier can increase with active subscribers."
+          },
+          "image": {
+            "kind": "official_product_ui",
+            "path": "/assets/deals/mailerlite-official-automations.png",
+            "alt": "Official MailerLite sample workflow showing a welcome email and branching conditions",
+            "credit": "MailerLite brand assets",
+            "credit_url": "https://www.mailerlite.com/brand-assets",
+            "source_page": "https://www.mailerlite.com/brand-assets",
+            "source_url": "https://storage.googleapis.com/mailerlite-website-bucket/download/brand-assets/mailerlite-application-screenshots-en.zip",
+            "rights_basis": "MailerLite Intellectual Property Guidelines section 2.1 permits downloadable assets under its conditions. Unaltered screenshot from official Application kit; independent untracked editorial coverage.",
+            "sha256": "2df7722b518aa88ff92c81f1c5010b99876440b3b9c0077c452cce7d995bf51e",
+            "unmodified": true
+          }
+        },
+        {
           "id": "e30c9a510928",
           "region": "global",
           "target": "en",
@@ -8812,7 +9068,7 @@
     }
   },
   "stats": {
-    "feed": 43,
+    "feed": 44,
     "sources": 13
   }
 }
