@@ -3219,5 +3219,49 @@
       "purpose": "Envoyez des newsletters et automatisez vos e-mails de bienvenue. Power inclut les envois et les utilisateurs illimités ; le tarif de départ couvre 500 abonnés.",
       "conditions": "Tarif annuel affiché : 270 USD. Avec LITEFRIDAY26, première année dès 222 USD selon le vendeur. Paiement annuel d’avance, puis renouvellement automatique au tarif applicable. Total par pays et taxes non vérifiés."
     }
+  },
+  "logitech-c920-pro-hd-kr-compuzone": {
+    "en": {
+      "product": "Logitech C920 PRO HD · Korean retail unit",
+      "summary": "USB webcam for video calls, with 1080p video, autofocus and stereo microphones.",
+      "purpose": "USB webcam for video calls, with 1080p video, autofocus and stereo microphones.",
+      "conditions": "One webcam, Korean retail stock-keeping unit; no coupon required for the displayed price. The crossed-out amount is the seller’s comparison, not a past low. Stock, final checkout and expiry not verified.",
+      "shipping_summary": "Free standard delivery within South Korea; remote addresses may differ."
+    },
+    "ko": {
+      "product": "로지텍 C920 PRO HD 웹캠 · 국내 정품",
+      "summary": "화상회의나 수업에 쓰는 USB 웹캠이에요. 1080p 영상, 자동 초점, 스테레오 마이크를 지원해요.",
+      "purpose": "화상회의나 수업에 쓰는 USB 웹캠이에요. 1080p 영상, 자동 초점, 스테레오 마이크를 지원해요.",
+      "conditions": "국내 정품 1대 기준. 쿠폰이나 카드 할인 없이 총액 79,000원으로 표시돼요. 삭선은 판매처 비교가이며 최저가를 뜻하지 않아요. 실제 재고·최종 결제·종료일은 미확인입니다.",
+      "shipping_summary": "국내 기본 무료배송. 제주·도서산간 등 주소별 추가 비용은 확인이 필요해요."
+    },
+    "zh": {
+      "product": "罗技 C920 PRO HD 摄像头 · 韩国行货",
+      "summary": "USB 视频会议摄像头，支持1080p、自动对焦和立体声麦克风。",
+      "purpose": "USB 视频会议摄像头，支持1080p、自动对焦和立体声麦克风。",
+      "conditions": "该韩国行货单台报价无需优惠券。划线价为商家对比价，不代表历史低价；未核实库存、结账与截止日。",
+      "shipping_summary": "韩国境内标准配送免费；偏远地区可能不同。"
+    },
+    "ja": {
+      "product": "ロジクール C920 PRO HD ウェブカメラ · 韓国正規品",
+      "summary": "会議や授業向けのUSBウェブカメラ。1080p、オートフォーカス、ステレオマイク搭載。",
+      "purpose": "会議や授業向けのUSBウェブカメラ。1080p、オートフォーカス、ステレオマイク搭載。",
+      "conditions": "韓国正規品1台の表示価格で、クーポンは不要です。取り消し線は販売店の比較価格で、過去の最安値ではありません。在庫・決済・終了日は未確認。",
+      "shipping_summary": "韓国国内の通常配送は無料。遠隔地は条件が異なる場合があります。"
+    },
+    "es": {
+      "product": "Logitech C920 PRO HD · unidad oficial de Corea",
+      "summary": "Cámara web USB para videollamadas, con vídeo 1080p, enfoque automático y micrófonos estéreo.",
+      "purpose": "Cámara web USB para videollamadas, con vídeo 1080p, enfoque automático y micrófonos estéreo.",
+      "conditions": "Precio mostrado sin cupón para una unidad oficial coreana. El tachado es una referencia del vendedor, no un mínimo histórico. No se comprobó el stock, el pago ni la fecha límite.",
+      "shipping_summary": "Envío estándar gratis en Corea del Sur; las zonas remotas pueden variar."
+    },
+    "fr": {
+      "product": "Logitech C920 PRO HD · modèle officiel coréen",
+      "summary": "Webcam USB pour les appels vidéo : 1080p, mise au point automatique et micros stéréo.",
+      "purpose": "Webcam USB pour les appels vidéo : 1080p, mise au point automatique et micros stéréo.",
+      "conditions": "Prix affiché sans coupon pour une unité vendue en Corée. Le prix barré est la référence du vendeur, pas un record historique. Stock, paiement et durée non vérifiés.",
+      "shipping_summary": "Livraison standard gratuite en Corée du Sud ; conditions variables en zone isolée."
+    }
   }
 }

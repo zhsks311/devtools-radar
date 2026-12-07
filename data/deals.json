@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:38:47+00:00",
+  "generated_at": "2026-12-07T11:26:56Z",
   "site": {
     "name": "DevTeardown KR",
     "url": "https://devteardown.com/ko/",
@@ -7,6 +7,130 @@
   },
   "disclosure": "제휴 여부는 각 상품 기록을 확인하세요. 복구한 한국 상품 3건은 제휴 추적 없는 판매자 직접 링크이며, 보류 기록은 현재 판매 조건을 검증하지 못했습니다.",
   "feed": [
+    {
+      "id": "logitech-c920-pro-hd-kr-compuzone",
+      "region": "kr",
+      "target": "ko",
+      "category": "monitor-desk",
+      "category_label": "Monitors & desk",
+      "title_raw": "Logitech C920 PRO HD · Korean retail unit",
+      "product": "Logitech C920 PRO HD · Korean retail unit",
+      "store": "Compuzone",
+      "storefront_country": "KR",
+      "price": 79000,
+      "currency": "KRW",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-07",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "C920 PRO HD · Korean retail unit · 1 webcam · Compuzone #520160",
+      "shipping": "Free standard delivery within South Korea is shown; remote-area charges, address coverage and final checkout were not tested.",
+      "briefing": [
+        "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+      ],
+      "source": {
+        "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+        "label": "Compuzone exact product detail #520160"
+      },
+      "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+      "link": {
+        "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+        "tracked": false,
+        "label": "View actual product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-07T11:26:56Z",
+        "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+        "product_match": true,
+        "evidence": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+      },
+      "price_review": {
+        "id": "logitech-c920-pro-hd-kr-compuzone",
+        "product": "Logitech C920 PRO HD · Korean retail unit",
+        "seller_url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+        "recorded_price": 79000,
+        "verified_price": 79000,
+        "currency": "KRW",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-07T11:26:56Z",
+        "evidence": [
+          {
+            "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+            "observed_at": "2026-12-07T11:26:56Z",
+            "result": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+          }
+        ],
+        "limitations": [
+          "Seller comparison is not an independent prior price. No discount inferred from payment offers that require a larger order."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "logitech-c920-pro-hd-kr-compuzone",
+          "variant": "C920 PRO HD · Korean retail unit · 1 webcam · Compuzone #520160",
+          "currency": "KRW",
+          "source_url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 79000,
+          "reference_price": 139000,
+          "current_checked_at": "2026-12-07T11:26:56Z",
+          "reference_observed_at": "2026-12-07T11:26:56Z",
+          "evidence": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+        }
+      },
+      "latest_offer_check": {
+        "status": "seller_page_price_and_purchase_link_observed",
+        "observed_at": "2026-12-07T11:26:56Z",
+        "price": 79000,
+        "currency": "KRW",
+        "source_url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+        "evidence": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+      },
+      "country_targeting": {
+        "countries": [
+          "KR"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-07T11:26:56Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "KR"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "Free standard delivery within South Korea is shown; remote-area charges, address coverage and final checkout were not tested.",
+        "activation": "Wired USB webcam; Logitech Korea retail listing.",
+        "payment": "Displayed price for one unit without applying a coupon or payment offer. Specific checkout not tested.",
+        "tax": "Final checkout total not tested.",
+        "returns": "Retailer lists returns within 7 days of receipt, subject to its condition and return shipping policy.",
+        "evidence_url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+        "checked_at": "2026-12-07"
+      },
+      "image": {
+        "path": "/assets/deals/logitech-c920-commons.webp",
+        "kind": "licensed_product_photo",
+        "alt": "Black Logitech C920 webcam in a real photograph. Korean packaging is not shown.",
+        "credit": "Pmwiki1 / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Webcam_01.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Webcam_01.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Webcam_01.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "rights_basis": "Photographer’s own work, dedicated to the public domain under CC0 1.0; no seller affiliation. Photo of the C920 model, not the Korean packaging or contents.",
+        "processing": "Resized proportionally to 920×613 and encoded as WebP. EXIF removed. No crop.",
+        "source_sha256": "711dae5bec30b8eeafb61d9f23013659350bf0bf2b34d72950ba3464c8e203ab",
+        "sha256": "60920c6b68777b1018e2cf4f33f64fc1a48710c3650fc663f6acf103db4be48b",
+        "width": 920,
+        "height": 613,
+        "checked_at": "2026-12-07T11:26:56Z"
+      }
+    },
     {
       "id": "things-3-mac-kr-bf2026",
       "region": "kr",
@@ -6231,6 +6355,130 @@
       "audience": "코드·로그·대시보드를 한 화면에 띄우려는 백엔드·데브옵스",
       "items": [
         {
+          "id": "logitech-c920-pro-hd-kr-compuzone",
+          "region": "kr",
+          "target": "ko",
+          "category": "monitor-desk",
+          "category_label": "Monitors & desk",
+          "title_raw": "Logitech C920 PRO HD · Korean retail unit",
+          "product": "Logitech C920 PRO HD · Korean retail unit",
+          "store": "Compuzone",
+          "storefront_country": "KR",
+          "price": 79000,
+          "currency": "KRW",
+          "original_price": null,
+          "discount_pct": null,
+          "checked_date": "2026-12-07",
+          "published_at": null,
+          "expires_at": null,
+          "price_source": "retailer_product_page",
+          "price_variant": "C920 PRO HD · Korean retail unit · 1 webcam · Compuzone #520160",
+          "shipping": "Free standard delivery within South Korea is shown; remote-area charges, address coverage and final checkout were not tested.",
+          "briefing": [
+            "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+          ],
+          "source": {
+            "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+            "label": "Compuzone exact product detail #520160"
+          },
+          "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+          "link": {
+            "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+            "tracked": false,
+            "label": "View actual product",
+            "label_kind": "retailer"
+          },
+          "link_review": {
+            "status": "verified_detail",
+            "checked_at": "2026-12-07T11:26:56Z",
+            "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+            "product_match": true,
+            "evidence": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+          },
+          "price_review": {
+            "id": "logitech-c920-pro-hd-kr-compuzone",
+            "product": "Logitech C920 PRO HD · Korean retail unit",
+            "seller_url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+            "recorded_price": 79000,
+            "verified_price": 79000,
+            "currency": "KRW",
+            "price_status": "seller_page_display_confirmed",
+            "deal_status": "comparison_unverified",
+            "review_completed_at": "2026-12-07T11:26:56Z",
+            "evidence": [
+              {
+                "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+                "observed_at": "2026-12-07T11:26:56Z",
+                "result": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+              }
+            ],
+            "limitations": [
+              "Seller comparison is not an independent prior price. No discount inferred from payment offers that require a larger order."
+            ],
+            "seller_reference": {
+              "kind": "seller_displayed_compare",
+              "product_id": "logitech-c920-pro-hd-kr-compuzone",
+              "variant": "C920 PRO HD · Korean retail unit · 1 webcam · Compuzone #520160",
+              "currency": "KRW",
+              "source_url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+              "same_terms": true,
+              "unconditional": true,
+              "current_price": 79000,
+              "reference_price": 139000,
+              "current_checked_at": "2026-12-07T11:26:56Z",
+              "reference_observed_at": "2026-12-07T11:26:56Z",
+              "evidence": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+            }
+          },
+          "latest_offer_check": {
+            "status": "seller_page_price_and_purchase_link_observed",
+            "observed_at": "2026-12-07T11:26:56Z",
+            "price": 79000,
+            "currency": "KRW",
+            "source_url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+            "evidence": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+          },
+          "country_targeting": {
+            "countries": [
+              "KR"
+            ],
+            "basis": "reviewed_seller_audience",
+            "fulfilment": "physical",
+            "reviewed_at": "2026-12-07T11:26:56Z"
+          },
+          "purchase_eligibility": {
+            "countries_confirmed": [
+              "KR"
+            ],
+            "status": "retailer_delivery_statement",
+            "delivery": "Free standard delivery within South Korea is shown; remote-area charges, address coverage and final checkout were not tested.",
+            "activation": "Wired USB webcam; Logitech Korea retail listing.",
+            "payment": "Displayed price for one unit without applying a coupon or payment offer. Specific checkout not tested.",
+            "tax": "Final checkout total not tested.",
+            "returns": "Retailer lists returns within 7 days of receipt, subject to its condition and return shipping policy.",
+            "evidence_url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+            "checked_at": "2026-12-07"
+          },
+          "image": {
+            "path": "/assets/deals/logitech-c920-commons.webp",
+            "kind": "licensed_product_photo",
+            "alt": "Black Logitech C920 webcam in a real photograph. Korean packaging is not shown.",
+            "credit": "Pmwiki1 / Wikimedia Commons",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:Webcam_01.jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Webcam_01.jpg",
+            "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Webcam_01.jpg",
+            "license": "CC0 1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "rights_basis": "Photographer’s own work, dedicated to the public domain under CC0 1.0; no seller affiliation. Photo of the C920 model, not the Korean packaging or contents.",
+            "processing": "Resized proportionally to 920×613 and encoded as WebP. EXIF removed. No crop.",
+            "source_sha256": "711dae5bec30b8eeafb61d9f23013659350bf0bf2b34d72950ba3464c8e203ab",
+            "sha256": "60920c6b68777b1018e2cf4f33f64fc1a48710c3650fc663f6acf103db4be48b",
+            "width": 920,
+            "height": 613,
+            "checked_at": "2026-12-07T11:26:56Z"
+          }
+        },
+        {
           "id": "deal-lg-ultragear-27",
           "region": "kr",
           "target": "ko",
@@ -7672,10 +7920,10 @@
     "label": "쿠팡 골드박스 — 매일 오전 7시 특가"
   },
   "stats": {
-    "feed": 40,
+    "feed": 41,
     "tracked_links": 0,
     "search_fallback": 0,
-    "verified_product_links": 22,
+    "verified_product_links": 23,
     "held_product_links": 18,
     "historical_tracked_links": 14
   }

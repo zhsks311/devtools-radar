@@ -51,6 +51,9 @@ def direct_product_url(url):
         query_values.setdefault(key.lower(), []).extend(values)
     query = set(query_values)
     if query & {'q','query','keyword','keywords','search','searchtext','searchquery','redirect','url','target'}: return False
+    if u.hostname == 'www.compuzone.co.kr':
+        # Reviewed C920 product ID, not search, category or promo pages.
+        return path == '/product/product_detail.htm' and query_values == {'productno': ['520160']} and not u.fragment
     if u.hostname == 'www.mailerlite.com':
         # Reviewed Power plan on the official campaign, not a generic pricing or signup page.
         return url == 'https://www.mailerlite.com/black-friday-deal'
