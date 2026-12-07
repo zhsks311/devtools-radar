@@ -3439,5 +3439,49 @@
       "conditions": "Modèle Blackout avec pied de bureau, hors kit. Le prix barré est celui de référence de B&H. Sans coupon ; taxes finales et échéance non vérifiées.",
       "shipping_summary": "Livraison gratuite affichée pour Ashburn, en Virginie. Autres destinations non vérifiées."
     }
+  },
+  "logitech-g515-lightspeed-kr-kakao": {
+    "en": {
+      "product": "Logitech G515 LIGHTSPEED TKL wireless keyboard",
+      "summary": "A thin wireless mechanical keyboard without a number pad, leaving more room to move your mouse.",
+      "purpose": "A thin wireless mechanical keyboard without a number pad, leaving more room to move your mouse.",
+      "conditions": "The base price is for the Kakao Gift listing. The crossed-out price is the seller’s reference, not a historical low. Option stock, end time and checkout not verified.",
+      "shipping_summary": "Free domestic shipping excluding Jeju and remote islands or mountain areas, per the seller."
+    },
+    "ko": {
+      "product": "로지텍 G515 LIGHTSPEED 무선 키보드",
+      "summary": "숫자패드가 없는 얇은 무선 기계식 키보드예요. 책상에서 마우스를 움직일 공간을 더 확보할 수 있어요.",
+      "purpose": "숫자패드가 없는 얇은 무선 기계식 키보드예요. 책상에서 마우스를 움직일 공간을 더 확보할 수 있어요.",
+      "conditions": "삭선은 카카오 선물하기에 표시된 비교가예요. 색상별 재고, 행사 종료 시각, 최종 결제가는 확인하지 않았어요.",
+      "shipping_summary": "국내 무료배송. 제주·도서산간은 배송 불가예요."
+    },
+    "zh": {
+      "product": "罗技 G515 LIGHTSPEED TKL 无线键盘",
+      "summary": "薄款无线机械键盘，省去数字键区，为鼠标留出更多空间。",
+      "purpose": "薄款无线机械键盘，省去数字键区，为鼠标留出更多空间。",
+      "conditions": "划线价为商家对比价，不代表历史低价。未核实各选项库存、结束时间和最终结账。",
+      "shipping_summary": "韩国境内免运费；济州及偏远地区不配送。"
+    },
+    "ja": {
+      "product": "ロジクール G515 LIGHTSPEED TKL ワイヤレスキーボード",
+      "summary": "テンキーを省いた薄型の無線メカニカルキーボード。マウスを動かすスペースを広く取れます。",
+      "purpose": "テンキーを省いた薄型の無線メカニカルキーボード。マウスを動かすスペースを広く取れます。",
+      "conditions": "取り消し線は販売店の比較価格です。各オプションの在庫、終了時刻や決済は未確認。",
+      "shipping_summary": "韓国内は送料無料。済州や離島など一部地域は配送不可。"
+    },
+    "es": {
+      "product": "Teclado inalámbrico Logitech G515 LIGHTSPEED TKL",
+      "summary": "Teclado mecánico fino sin bloque numérico, para dejar más espacio al ratón.",
+      "purpose": "Teclado mecánico fino sin bloque numérico, para dejar más espacio al ratón.",
+      "conditions": "El precio tachado es la referencia del vendedor. No se verificaron las existencias de cada opción, el cierre ni el importe final.",
+      "shipping_summary": "Envío gratis en Corea del Sur, salvo Jeju y zonas remotas excluidas."
+    },
+    "fr": {
+      "product": "Clavier sans fil Logitech G515 LIGHTSPEED TKL",
+      "summary": "Clavier mécanique fin sans pavé numérique, pour laisser plus de place à la souris.",
+      "purpose": "Clavier mécanique fin sans pavé numérique, pour laisser plus de place à la souris.",
+      "conditions": "Le prix barré est la référence du vendeur. Stock par option, heure de fin et paiement non vérifiés.",
+      "shipping_summary": "Livraison gratuite en Corée du Sud, hors Jeju et zones isolées exclues."
+    }
   }
 }

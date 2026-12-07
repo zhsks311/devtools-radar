@@ -16,7 +16,7 @@ class EveryProductVisualTest(unittest.TestCase):
     self.assertNotIn('<pre',card)
    for card in candidate_cards(lang):
     self.assertIn('<svg',card); self.assertRegex(card,r'class="product-summary">[^<]+</p>')
-  self.assertEqual(len(rows)+len(load_candidates()),94)
+  self.assertEqual(len(rows)+len(load_candidates()),95)
 
  def test_steam_kr_deep_rock_uses_verified_base_game_price_and_media(self):
   rows=json.loads(Path('data/deals.json').read_text())['feed']
@@ -66,3 +66,17 @@ class EveryProductVisualTest(unittest.TestCase):
   loc=json.loads(Path('data/deal_localizations.json').read_text())
   for lang in site_i18n.LANGS:
    self.assertIn('/assets/deals/blue-yeti-blackout-commons.webp',site_i18n.catalogue(lang,[d],loc))
+
+ def test_g515_kakao_base_price_and_limited_payment_price_are_distinct(self):
+  from tools.product_links import direct_product_url
+  from tools.deal_prices import validated_price_options
+  d=next(x for x in json.loads(Path('data/deals.json').read_text())['feed'] if x['id']=='logitech-g515-lightspeed-kr-kakao')
+  self.assertTrue(publishable_link(d))
+  self.assertFalse(direct_product_url('https://gift.kakao.com/product/10211619'))
+  self.assertEqual(d['price'],99000)
+  self.assertEqual(d['price_review']['seller_reference']['reference_price'],199000)
+  self.assertEqual([x['price'] for x in validated_price_options(d)],[88000])
+  self.assertEqual(d['image']['license'],'CC BY-SA 4.0')
+  loc=json.loads(Path('data/deal_localizations.json').read_text())
+  for lang in site_i18n.LANGS:
+   self.assertIn(d['image']['path'],site_i18n.catalogue(lang,[d],loc))

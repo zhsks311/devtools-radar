@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:26:00Z",
+  "generated_at": "2026-12-07T20:56:00Z",
   "site": {
     "name": "DevTeardown KR",
     "url": "https://devteardown.com/ko/",
@@ -7,6 +7,150 @@
   },
   "disclosure": "제휴 여부는 각 상품 기록을 확인하세요. 복구한 한국 상품 3건은 제휴 추적 없는 판매자 직접 링크이며, 보류 기록은 현재 판매 조건을 검증하지 못했습니다.",
   "feed": [
+    {
+      "id": "logitech-g515-lightspeed-kr-kakao",
+      "region": "kr",
+      "target": "ko",
+      "category": "keyboard-mouse",
+      "category_label": "Keyboards & mice",
+      "title_raw": "Logitech G515 LIGHTSPEED TKL wireless keyboard",
+      "product": "Logitech G515 LIGHTSPEED TKL wireless keyboard",
+      "store": "Kakao Gift",
+      "storefront_country": "KR",
+      "price": 99000,
+      "currency": "KRW",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-07",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "G515 LIGHTSPEED TKL wireless keyboard · 1 keyboard · Kakao Gift #10211618",
+      "shipping": "Free domestic shipping excluding Jeju and remote islands or mountain areas, per the seller.",
+      "briefing": [
+        "Kakao Gift exact item 10211618 showed the Korean official G515 wireless retail listing at KRW 99,000, crossed-out retailer comparison KRW 199,000, free delivery excluding Jeju and remote islands/mountain areas, and self-gift and gift buttons. Buyer-specific checkout, exact option stock and the end time were not tested."
+      ],
+      "source": {
+        "url": "https://gift.kakao.com/product/10211618",
+        "label": "Kakao Gift exact product #10211618"
+      },
+      "disclosure": "Independent editorial listing; untracked seller link. Comparison price is the seller reference, not price history.",
+      "link": {
+        "url": "https://gift.kakao.com/product/10211618",
+        "tracked": false,
+        "label": "View actual product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-07T20:56:00Z",
+        "url": "https://gift.kakao.com/product/10211618",
+        "product_match": true,
+        "evidence": "Kakao Gift exact item 10211618 showed the Korean official G515 wireless retail listing at KRW 99,000, crossed-out retailer comparison KRW 199,000, free delivery excluding Jeju and remote islands/mountain areas, and self-gift and gift buttons. Buyer-specific checkout, exact option stock and the end time were not tested."
+      },
+      "price_review": {
+        "id": "logitech-g515-lightspeed-kr-kakao",
+        "product": "Logitech G515 LIGHTSPEED TKL wireless keyboard",
+        "seller_url": "https://gift.kakao.com/product/10211618",
+        "recorded_price": 99000,
+        "verified_price": 99000,
+        "currency": "KRW",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-07T20:56:00Z",
+        "evidence": [
+          {
+            "url": "https://gift.kakao.com/product/10211618",
+            "observed_at": "2026-12-07T20:56:00Z",
+            "result": "Kakao Gift exact item 10211618 showed the Korean official G515 wireless retail listing at KRW 99,000, crossed-out retailer comparison KRW 199,000, free delivery excluding Jeju and remote islands/mountain areas, and self-gift and gift buttons. Buyer-specific checkout, exact option stock and the end time were not tested."
+          }
+        ],
+        "limitations": [
+          "Seller comparison is not an independent previous price. Exact option stock, cutoff and checkout not verified."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "logitech-g515-lightspeed-kr-kakao",
+          "variant": "G515 LIGHTSPEED TKL wireless keyboard · 1 keyboard · Kakao Gift #10211618",
+          "currency": "KRW",
+          "source_url": "https://gift.kakao.com/product/10211618",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 99000,
+          "reference_price": 199000,
+          "current_checked_at": "2026-12-07T20:56:00Z",
+          "reference_observed_at": "2026-12-07T20:56:00Z",
+          "evidence": "Kakao Gift exact item 10211618 showed the Korean official G515 wireless retail listing at KRW 99,000, crossed-out retailer comparison KRW 199,000, free delivery excluding Jeju and remote islands/mountain areas, and self-gift and gift buttons. Buyer-specific checkout, exact option stock and the end time were not tested."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-07T20:56:00Z",
+        "price": 99000,
+        "currency": "KRW",
+        "source_url": "https://gift.kakao.com/product/10211618",
+        "evidence": "Kakao Gift exact item 10211618 showed the Korean official G515 wireless retail listing at KRW 99,000, crossed-out retailer comparison KRW 199,000, free delivery excluding Jeju and remote islands/mountain areas, and self-gift and gift buttons. Buyer-specific checkout, exact option stock and the end time were not tested."
+      },
+      "country_targeting": {
+        "countries": [
+          "KR"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-07T20:56:00Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "KR"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "Free domestic shipping excluding Jeju and remote islands or mountain areas, per the seller.",
+        "activation": "Korean retail listing; physical product.",
+        "payment": "KRW 99,000 seller display without benefit redemption; optional conditions reported separately. Checkout not tested.",
+        "tax": "Final checkout total untested.",
+        "returns": "See seller-specific return terms and costs.",
+        "evidence_url": "https://gift.kakao.com/product/10211618",
+        "checked_at": "2026-12-07"
+      },
+      "image": {
+        "path": "/assets/deals/logitech-g515-lightspeed-commons.webp",
+        "kind": "licensed_product_photo",
+        "alt": "Photograph of the black Logitech G515 LIGHTSPEED TKL keyboard; the pictured key legends may differ from the Korean listing.",
+        "credit": "TaurusEmerald / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Logitech_G515_Lightspeed_TKL_Wireless_Keyboard.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logitech_G515_Lightspeed_TKL_Wireless_Keyboard.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Logitech_G515_Lightspeed_TKL_Wireless_Keyboard.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rights_basis": "Photographer own work under CC BY-SA 4.0. The resized WebP is distributed under the same license; Korean keycaps, packaging and switch option are not represented.",
+        "processing": "Resized to 920×459 and converted to WebP without cropping. EXIF removed.",
+        "source_sha256": "40fb12410a90c0c9fe0753055faa600a7ca70ea2dd010ae4b42d8a99dd1d2342",
+        "sha256": "f1845f3dc0d842a8e5a7429bc2687467a7d781b7ec683013de1932a26a5a1ed7",
+        "width": 920,
+        "height": 459,
+        "checked_at": "2026-12-07T20:56:00Z"
+      },
+      "price_options": [
+        {
+          "kind": "payment",
+          "product_id": "logitech-g515-lightspeed-kr-kakao",
+          "variant": "G515 LIGHTSPEED TKL wireless keyboard · 1 keyboard · Kakao Gift #10211618",
+          "currency": "KRW",
+          "price": 88000,
+          "source_url": "https://gift.kakao.com/product/10211618",
+          "checked_at": "2026-12-07T20:56:00Z",
+          "evidence": "The expanded seller price panel showed KRW 88,000 with a KRW 7,000 coupon for gifting to oneself and KRW 4,000 Kakao Pay Money first-come discount. Eligibility, quota, exact cutoff and checkout unverified.",
+          "conditions": {
+            "en": "Requires both the ₩7,000 self-gift coupon and the limited first-come ₩4,000 Kakao Pay Money discount.",
+            "ko": "나에게 선물하기 7천원 쿠폰과 카카오페이 머니 선착순 4천원 할인을 모두 받아야 해요.",
+            "zh": "需同时使用送给自己优惠券（₩7,000）和 Kakao Pay Money 限额先到先得优惠（₩4,000）。",
+            "ja": "自分へのギフト用クーポン₩7,000と、先着のKakao Pay Money割引₩4,000の両方が必要。",
+            "es": "Requiere tanto el cupón de autorregalo de ₩7.000 como el descuento limitado de ₩4.000 con Kakao Pay Money.",
+            "fr": "Nécessite le coupon cadeau pour soi de ₩7 000 et la remise Kakao Pay Money de ₩4 000, en quantité limitée."
+          }
+        }
+      ]
+    },
     {
       "id": "queens-domain-steam-kr",
       "region": "kr",
@@ -8404,10 +8548,10 @@
     "label": "쿠팡 골드박스 — 매일 오전 7시 특가"
   },
   "stats": {
-    "feed": 43,
+    "feed": 44,
     "tracked_links": 0,
     "search_fallback": 0,
-    "verified_product_links": 25,
+    "verified_product_links": 26,
     "held_product_links": 18,
     "historical_tracked_links": 14
   }
