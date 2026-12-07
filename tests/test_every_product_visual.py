@@ -16,7 +16,7 @@ class EveryProductVisualTest(unittest.TestCase):
     self.assertNotIn('<pre',card)
    for card in candidate_cards(lang):
     self.assertIn('<svg',card); self.assertRegex(card,r'class="product-summary">[^<]+</p>')
-  self.assertEqual(len(rows)+len(load_candidates()),93)
+  self.assertEqual(len(rows)+len(load_candidates()),94)
 
  def test_steam_kr_deep_rock_uses_verified_base_game_price_and_media(self):
   rows=json.loads(Path('data/deals.json').read_text())['feed']
@@ -55,3 +55,14 @@ class EveryProductVisualTest(unittest.TestCase):
   loc=json.loads(Path('data/deal_localizations.json').read_text())
   for lang in site_i18n.LANGS:
    self.assertIn('/assets/deals/focusrite-scarlett-2i2-4th-gen.webp',site_i18n.catalogue(lang,[d],loc))
+
+ def test_yeti_blackout_product_photo_and_exact_price(self):
+  d=next(x for x in json.loads(Path('data/deals_en.json').read_text())['feed'] if x['id']=='blue-yeti-blackout-us-bh')
+  self.assertTrue(publishable_link(d))
+  self.assertEqual(d['image']['license'],'CC0 1.0')
+  self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['US'])
+  self.assertEqual(d['price'],109.99)
+  self.assertEqual(d['price_review']['seller_reference']['reference_price'],139.99)
+  loc=json.loads(Path('data/deal_localizations.json').read_text())
+  for lang in site_i18n.LANGS:
+   self.assertIn('/assets/deals/blue-yeti-blackout-commons.webp',site_i18n.catalogue(lang,[d],loc))

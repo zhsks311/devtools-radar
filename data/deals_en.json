@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:07:00Z",
+  "generated_at": "2026-12-07T18:15:00Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
@@ -133,6 +133,130 @@
           "es": "Solo cámara y Action Pod; no todos los accesorios",
           "fr": "Caméra et Action Pod uniquement, pas tous les accessoires"
         }
+      }
+    },
+    {
+      "id": "blue-yeti-blackout-us-bh",
+      "region": "global",
+      "target": "en",
+      "category": "hardware",
+      "category_label": "Hardware",
+      "title_raw": "Blue Yeti USB Microphone · Blackout",
+      "product": "Blue Yeti USB Microphone · Blackout",
+      "store": "B&H",
+      "storefront_country": "US",
+      "price": 109.99,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-07",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "988-000100 · B&H 1103930 · Blackout, microphone and desk stand",
+      "shipping": "Free delivery shown for Ashburn, Virginia. Other addresses and international delivery unverified.",
+      "briefing": [
+        "B&H #1103930, manufacturer #988-000100, Blackout standard Blue Yeti USB microphone and desktop stand. New unit available to add to cart. Lists USD 109.99 versus crossed-out USD 139.99, with USD 30 Holiday Savings. Free delivery shown to Ashburn, VA. Not a bundle, coupon, or card price; final checkout and exact end time not verified."
+      ],
+      "source": {
+        "url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+        "label": "B&H · Blue Yeti Blackout #1103930"
+      },
+      "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+      "link": {
+        "url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+        "tracked": false,
+        "label": "View exact product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-07T18:15:00Z",
+        "url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+        "product_match": true,
+        "evidence": "B&H #1103930, manufacturer #988-000100, Blackout standard Blue Yeti USB microphone and desktop stand. New unit available to add to cart. Lists USD 109.99 versus crossed-out USD 139.99, with USD 30 Holiday Savings. Free delivery shown to Ashburn, VA. Not a bundle, coupon, or card price; final checkout and exact end time not verified."
+      },
+      "price_review": {
+        "id": "blue-yeti-blackout-us-bh",
+        "product": "Blue Yeti USB Microphone · Blackout",
+        "seller_url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+        "recorded_price": 109.99,
+        "verified_price": 109.99,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-07T18:15:00Z",
+        "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+            "observed_at": "2026-12-07T18:15:00Z",
+            "result": "B&H #1103930, manufacturer #988-000100, Blackout standard Blue Yeti USB microphone and desktop stand. New unit available to add to cart. Lists USD 109.99 versus crossed-out USD 139.99, with USD 30 Holiday Savings. Free delivery shown to Ashburn, VA. Not a bundle, coupon, or card price; final checkout and exact end time not verified."
+          }
+        ],
+        "limitations": [
+          "Seller comparison is not independent price history. Offer cutoff, final checkout and other addresses not tested."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "blue-yeti-blackout-us-bh",
+          "variant": "988-000100 · B&H 1103930 · Blackout, microphone and desk stand",
+          "currency": "USD",
+          "source_url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 109.99,
+          "reference_price": 139.99,
+          "current_checked_at": "2026-12-07T18:15:00Z",
+          "reference_observed_at": "2026-12-07T18:15:00Z",
+          "evidence": "B&H #1103930, manufacturer #988-000100, Blackout standard Blue Yeti USB microphone and desktop stand. New unit available to add to cart. Lists USD 109.99 versus crossed-out USD 139.99, with USD 30 Holiday Savings. Free delivery shown to Ashburn, VA. Not a bundle, coupon, or card price; final checkout and exact end time not verified."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-07T18:15:00Z",
+        "price": 109.99,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+        "evidence": "B&H #1103930, manufacturer #988-000100, Blackout standard Blue Yeti USB microphone and desktop stand. New unit available to add to cart. Lists USD 109.99 versus crossed-out USD 139.99, with USD 30 Holiday Savings. Free delivery shown to Ashburn, VA. Not a bundle, coupon, or card price; final checkout and exact end time not verified."
+      },
+      "country_targeting": {
+        "countries": [
+          "US"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-07T18:15:00Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "Free delivery shown for Ashburn, Virginia. Other addresses and international delivery unverified.",
+        "activation": "USB microphone; compatibility varies by host device.",
+        "payment": "No coupon required for advertised price; checkout not tested.",
+        "tax": "Final tax not tested.",
+        "returns": "B&H lists extended returns through February 1, 2027, subject to its policy.",
+        "evidence_url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+        "checked_at": "2026-12-07"
+      },
+      "image": {
+        "kind": "licensed_product_photo",
+        "path": "/assets/deals/blue-yeti-blackout-commons.webp",
+        "alt": "Black Blue Yeti microphone on its desktop stand with the USB cable coiled beside it.",
+        "credit": "Guillaume Pasquier / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Blue_Yeti_Blackout_USB_microphone_(51844234538).jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Blue_Yeti_Blackout_USB_microphone_(51844234538).jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Blue_Yeti_Blackout_USB_microphone_%2851844234538%29.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "rights_basis": "Photographer’s CC0 1.0 dedication verified by Wikimedia Commons Flickr review. Photograph of the Blackout model.",
+        "processing": "Resized proportionally to 585×780 and encoded as WebP; no crop, EXIF removed.",
+        "source_sha256": "72060eb0a84b60ef011c73e611fcf4409ee072dc4ab82e4c2e41cac96911dd78",
+        "sha256": "dfa752d94e8abf2502d008855f0a4e45a47b9ebac82109e2c22d21b8dffa3e7a",
+        "width": 585,
+        "height": 780,
+        "checked_at": "2026-12-07T18:15:00Z"
       }
     },
     {
@@ -9058,6 +9182,130 @@
           }
         },
         {
+          "id": "blue-yeti-blackout-us-bh",
+          "region": "global",
+          "target": "en",
+          "category": "hardware",
+          "category_label": "Hardware",
+          "title_raw": "Blue Yeti USB Microphone · Blackout",
+          "product": "Blue Yeti USB Microphone · Blackout",
+          "store": "B&H",
+          "storefront_country": "US",
+          "price": 109.99,
+          "currency": "USD",
+          "original_price": null,
+          "discount_pct": null,
+          "checked_date": "2026-12-07",
+          "published_at": null,
+          "expires_at": null,
+          "price_source": "retailer_product_page",
+          "price_variant": "988-000100 · B&H 1103930 · Blackout, microphone and desk stand",
+          "shipping": "Free delivery shown for Ashburn, Virginia. Other addresses and international delivery unverified.",
+          "briefing": [
+            "B&H #1103930, manufacturer #988-000100, Blackout standard Blue Yeti USB microphone and desktop stand. New unit available to add to cart. Lists USD 109.99 versus crossed-out USD 139.99, with USD 30 Holiday Savings. Free delivery shown to Ashburn, VA. Not a bundle, coupon, or card price; final checkout and exact end time not verified."
+          ],
+          "source": {
+            "url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+            "label": "B&H · Blue Yeti Blackout #1103930"
+          },
+          "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+          "link": {
+            "url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+            "tracked": false,
+            "label": "View exact product",
+            "label_kind": "retailer"
+          },
+          "link_review": {
+            "status": "verified_detail",
+            "checked_at": "2026-12-07T18:15:00Z",
+            "url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+            "product_match": true,
+            "evidence": "B&H #1103930, manufacturer #988-000100, Blackout standard Blue Yeti USB microphone and desktop stand. New unit available to add to cart. Lists USD 109.99 versus crossed-out USD 139.99, with USD 30 Holiday Savings. Free delivery shown to Ashburn, VA. Not a bundle, coupon, or card price; final checkout and exact end time not verified."
+          },
+          "price_review": {
+            "id": "blue-yeti-blackout-us-bh",
+            "product": "Blue Yeti USB Microphone · Blackout",
+            "seller_url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+            "recorded_price": 109.99,
+            "verified_price": 109.99,
+            "currency": "USD",
+            "price_status": "seller_page_display_confirmed",
+            "deal_status": "comparison_unverified",
+            "review_completed_at": "2026-12-07T18:15:00Z",
+            "evidence": [
+              {
+                "url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+                "observed_at": "2026-12-07T18:15:00Z",
+                "result": "B&H #1103930, manufacturer #988-000100, Blackout standard Blue Yeti USB microphone and desktop stand. New unit available to add to cart. Lists USD 109.99 versus crossed-out USD 139.99, with USD 30 Holiday Savings. Free delivery shown to Ashburn, VA. Not a bundle, coupon, or card price; final checkout and exact end time not verified."
+              }
+            ],
+            "limitations": [
+              "Seller comparison is not independent price history. Offer cutoff, final checkout and other addresses not tested."
+            ],
+            "seller_reference": {
+              "kind": "seller_displayed_compare",
+              "product_id": "blue-yeti-blackout-us-bh",
+              "variant": "988-000100 · B&H 1103930 · Blackout, microphone and desk stand",
+              "currency": "USD",
+              "source_url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+              "same_terms": true,
+              "unconditional": true,
+              "current_price": 109.99,
+              "reference_price": 139.99,
+              "current_checked_at": "2026-12-07T18:15:00Z",
+              "reference_observed_at": "2026-12-07T18:15:00Z",
+              "evidence": "B&H #1103930, manufacturer #988-000100, Blackout standard Blue Yeti USB microphone and desktop stand. New unit available to add to cart. Lists USD 109.99 versus crossed-out USD 139.99, with USD 30 Holiday Savings. Free delivery shown to Ashburn, VA. Not a bundle, coupon, or card price; final checkout and exact end time not verified."
+            }
+          },
+          "latest_offer_check": {
+            "status": "purchase_ui_observed",
+            "observed_at": "2026-12-07T18:15:00Z",
+            "price": 109.99,
+            "currency": "USD",
+            "source_url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+            "evidence": "B&H #1103930, manufacturer #988-000100, Blackout standard Blue Yeti USB microphone and desktop stand. New unit available to add to cart. Lists USD 109.99 versus crossed-out USD 139.99, with USD 30 Holiday Savings. Free delivery shown to Ashburn, VA. Not a bundle, coupon, or card price; final checkout and exact end time not verified."
+          },
+          "country_targeting": {
+            "countries": [
+              "US"
+            ],
+            "basis": "reviewed_seller_audience",
+            "fulfilment": "physical",
+            "reviewed_at": "2026-12-07T18:15:00Z"
+          },
+          "purchase_eligibility": {
+            "countries_confirmed": [
+              "US"
+            ],
+            "status": "retailer_delivery_statement",
+            "delivery": "Free delivery shown for Ashburn, Virginia. Other addresses and international delivery unverified.",
+            "activation": "USB microphone; compatibility varies by host device.",
+            "payment": "No coupon required for advertised price; checkout not tested.",
+            "tax": "Final tax not tested.",
+            "returns": "B&H lists extended returns through February 1, 2027, subject to its policy.",
+            "evidence_url": "https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html",
+            "checked_at": "2026-12-07"
+          },
+          "image": {
+            "kind": "licensed_product_photo",
+            "path": "/assets/deals/blue-yeti-blackout-commons.webp",
+            "alt": "Black Blue Yeti microphone on its desktop stand with the USB cable coiled beside it.",
+            "credit": "Guillaume Pasquier / Wikimedia Commons",
+            "credit_url": "https://commons.wikimedia.org/wiki/File:Blue_Yeti_Blackout_USB_microphone_(51844234538).jpg",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Blue_Yeti_Blackout_USB_microphone_(51844234538).jpg",
+            "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Blue_Yeti_Blackout_USB_microphone_%2851844234538%29.jpg",
+            "license": "CC0 1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "rights_basis": "Photographer’s CC0 1.0 dedication verified by Wikimedia Commons Flickr review. Photograph of the Blackout model.",
+            "processing": "Resized proportionally to 585×780 and encoded as WebP; no crop, EXIF removed.",
+            "source_sha256": "72060eb0a84b60ef011c73e611fcf4409ee072dc4ab82e4c2e41cac96911dd78",
+            "sha256": "dfa752d94e8abf2502d008855f0a4e45a47b9ebac82109e2c22d21b8dffa3e7a",
+            "width": 585,
+            "height": 780,
+            "checked_at": "2026-12-07T18:15:00Z"
+          }
+        },
+        {
           "id": "focusrite-scarlett-2i2-4th-gen-us-bh",
           "region": "global",
           "target": "en",
@@ -9312,7 +9560,7 @@
     }
   },
   "stats": {
-    "feed": 45,
+    "feed": 46,
     "sources": 13
   }
 }

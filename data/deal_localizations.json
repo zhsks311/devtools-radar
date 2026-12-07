@@ -3395,5 +3395,49 @@
       "conditions": "Modèle neuf vendu par B&H aux États-Unis, hors kit micro. Prix barré de référence du vendeur. Heure de fin, taxes et paiement non vérifiés.",
       "shipping_summary": "Livraison gratuite affichée pour Ashburn, en Virginie. Autres adresses et livraison hors États-Unis non vérifiées."
     }
+  },
+  "blue-yeti-blackout-us-bh": {
+    "en": {
+      "product": "Blue Yeti USB Microphone · Blackout",
+      "summary": "A desk USB microphone for calls, voiceovers and interviews. Switch to cardioid for one voice or bidirectional for two people facing each other.",
+      "purpose": "A desk USB microphone for calls, voiceovers and interviews. Switch to cardioid for one voice or bidirectional for two people facing each other.",
+      "conditions": "Blackout microphone with the desk stand, not a bundle. The crossed-out price is B&H’s reference. No coupon required; final taxes and the sale end time are unverified.",
+      "shipping_summary": "Free delivery shown for Ashburn, Virginia. Other destinations unverified."
+    },
+    "ko": {
+      "product": "블루 예티 USB 마이크 · 블랙아웃",
+      "summary": "컴퓨터에 USB로 연결하는 탁상용 마이크예요. 통화나 내레이션은 단일지향으로, 마주 앉은 두 사람의 인터뷰는 양지향으로 녹음할 수 있어요.",
+      "purpose": "컴퓨터에 USB로 연결하는 탁상용 마이크예요. 통화나 내레이션은 단일지향으로, 마주 앉은 두 사람의 인터뷰는 양지향으로 녹음할 수 있어요.",
+      "conditions": "블랙아웃 색상과 기본 탁상 스탠드 구성입니다. 삭선은 B&H가 표시한 비교가예요. 쿠폰은 필요 없으며 최종 세금과 할인 종료 시각은 확인하지 않았어요.",
+      "shipping_summary": "미국 버지니아주 애슈번 기준 무료배송 표시. 한국 직배송 미확인."
+    },
+    "zh": {
+      "product": "Blue Yeti USB 麦克风 · 黑色",
+      "summary": "适合通话、配音和访谈的桌面 USB 麦克风。单人可用心形指向，两人面对面可切换双向模式。",
+      "purpose": "适合通话、配音和访谈的桌面 USB 麦克风。单人可用心形指向，两人面对面可切换双向模式。",
+      "conditions": "黑色麦克风配桌面支架，非套装。划线价为 B&H 对比价，无需优惠码；税费及结束时间未核实。",
+      "shipping_summary": "美国弗吉尼亚州阿什本显示免运费，其他地址未核实。"
+    },
+    "ja": {
+      "product": "Blue Yeti USBマイク・ブラックアウト",
+      "summary": "通話やナレーション向けの卓上USBマイク。1人なら単一指向性、対面インタビューなら双指向性に切り替えられます。",
+      "purpose": "通話やナレーション向けの卓上USBマイク。1人なら単一指向性、対面インタビューなら双指向性に切り替えられます。",
+      "conditions": "ブラック本体と卓上スタンドの構成。取り消し線はB&Hの比較価格。クーポン不要、税金と終了時刻は未確認。",
+      "shipping_summary": "米バージニア州アッシュバーンへの送料無料表示。他の配送先は未確認。"
+    },
+    "es": {
+      "product": "Micrófono USB Blue Yeti · Blackout",
+      "summary": "Micrófono de mesa para videollamadas, locución y entrevistas. Usa el modo cardioide para una voz o el bidireccional para dos personas frente a frente.",
+      "purpose": "Micrófono de mesa para videollamadas, locución y entrevistas. Usa el modo cardioide para una voz o el bidireccional para dos personas frente a frente.",
+      "conditions": "Modelo Blackout con soporte de mesa, sin kit. El precio tachado es la referencia de B&H. No requiere cupón; impuestos y fin de la oferta sin confirmar.",
+      "shipping_summary": "Envío gratis mostrado para Ashburn, Virginia. Otros destinos sin verificar."
+    },
+    "fr": {
+      "product": "Micro USB Blue Yeti · Blackout",
+      "summary": "Micro de bureau pour les appels, la voix off et les interviews. Mode cardioïde pour une personne, bidirectionnel pour deux personnes face à face.",
+      "purpose": "Micro de bureau pour les appels, la voix off et les interviews. Mode cardioïde pour une personne, bidirectionnel pour deux personnes face à face.",
+      "conditions": "Modèle Blackout avec pied de bureau, hors kit. Le prix barré est celui de référence de B&H. Sans coupon ; taxes finales et échéance non vérifiées.",
+      "shipping_summary": "Livraison gratuite affichée pour Ashburn, en Virginie. Autres destinations non vérifiées."
+    }
   }
 }
