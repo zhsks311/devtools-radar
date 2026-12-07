@@ -357,10 +357,18 @@ def visible_price_context(deal, lang, *, now=None):
 
  return result
 
+def _catalogue_price_order(deal, now):
+ # Lead with recent seller observations, not the input file's country grouping.
+ # Keep the original editorial order for historical or unchecked cards.
+ if current_price_state(deal, now=now) == 'observed':
+  seen=observed_timestamp(deal['price_review']['review_completed_at'], now=now)
+  return (0, -seen.timestamp())
+ return (1, 0)
+
 def catalogue(lang,feeds,translations,discoveries=False,*,now=None):
  now=now or datetime.datetime.now(datetime.timezone.utc)
  t=LABELS[lang]; f=FILTER_TEXT[lang]; discovery_cards=candidate_cards(lang) if discoveries else []; cards=[]; held_cards=[]; discovery_count=len(discovery_cards); active_affiliates=0
- for d in feeds:
+ for d in sorted(feeds, key=lambda deal: _catalogue_price_order(deal, now)):
   loc=translations.get(d['id'],{}).get(lang,{})
   title=loc.get('product',d.get('product','')); summary=loc.get('summary',''); conditions=loc.get('conditions',t[10]); conditions=' '.join(conditions) if isinstance(conditions,list) else conditions
   purpose_field = 'summary' if publishable_link(d) else 'purpose'

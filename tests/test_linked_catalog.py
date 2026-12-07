@@ -24,7 +24,7 @@ class LinkedCatalogTests(unittest.TestCase):
         tr=json.loads((root/'data/deal_localizations.json').read_text())
         for lang in site_i18n.LANGS:
             parser=CatalogParser();parser.feed(site_i18n.catalogue(lang,feed,tr,now=CATALOG_AS_OF))
-            self.assertEqual(parser.active,[d['id'] for d in feed if publishable_link(d)])
+            self.assertCountEqual(parser.active,[d['id'] for d in feed if publishable_link(d)])
             self.assertEqual(parser.held,[d['id'] for d in feed if not publishable_link(d)])
             self.assertTrue(parser.archive_closed)
             self.assertEqual(len(parser.links),2*len(parser.active))
