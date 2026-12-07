@@ -1,11 +1,135 @@
 {
-  "generated_at": "2026-12-07T18:15:00Z",
+  "generated_at": "2026-12-07T21:15:59Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "sony-mdr-7506-us-bh",
+      "region": "global",
+      "target": "en",
+      "category": "hardware",
+      "category_label": "Hardware",
+      "title_raw": "Sony MDR-7506 wired studio headphones",
+      "product": "Sony MDR-7506 wired studio headphones",
+      "store": "B&H",
+      "storefront_country": "US",
+      "price": 98,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-07",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "Sony MDR-7506 · black wired headphones · new retail package · B&H #49510",
+      "shipping": "Free shipping was displayed for Atlanta, Georgia. Other addresses and international delivery were not tested.",
+      "briefing": [
+        "B&H item 49510 / SOMDR7506 identifies model MDR-7506. The new standard retail package was marked In Stock and displayed USD 98.00 with a crossed-out seller reference of USD 113.00 and free delivery to Atlanta, Georgia. No coupon required. Separate kits, used listings, tax, checkout, international delivery and the sale cutoff were not verified."
+      ],
+      "source": {
+        "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
+        "label": "B&H exact product detail #49510"
+      },
+      "disclosure": "Untracked seller link; seller comparison is not historical price.",
+      "link": {
+        "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
+        "tracked": false,
+        "label": "View product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
+        "product_match": true,
+        "checked_at": "2026-12-07T21:15:59Z",
+        "evidence": "B&H item 49510 / SOMDR7506 identifies model MDR-7506. The new standard retail package was marked In Stock and displayed USD 98.00 with a crossed-out seller reference of USD 113.00 and free delivery to Atlanta, Georgia. No coupon required. Separate kits, used listings, tax, checkout, international delivery and the sale cutoff were not verified."
+      },
+      "price_review": {
+        "id": "sony-mdr-7506-us-bh",
+        "product": "Sony MDR-7506 wired studio headphones",
+        "seller_url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
+        "recorded_price": 98,
+        "verified_price": 98,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-07T21:15:59Z",
+        "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
+            "observed_at": "2026-12-07T21:15:59Z",
+            "result": "B&H item 49510 / SOMDR7506 identifies model MDR-7506. The new standard retail package was marked In Stock and displayed USD 98.00 with a crossed-out seller reference of USD 113.00 and free delivery to Atlanta, Georgia. No coupon required. Separate kits, used listings, tax, checkout, international delivery and the sale cutoff were not verified."
+          }
+        ],
+        "limitations": [
+          "Seller comparison is not an independent prior price. No order placed."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "sony-mdr-7506-us-bh",
+          "variant": "Sony MDR-7506 · black wired headphones · new retail package · B&H #49510",
+          "currency": "USD",
+          "source_url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 98,
+          "reference_price": 113,
+          "current_checked_at": "2026-12-07T21:15:59Z",
+          "reference_observed_at": "2026-12-07T21:15:59Z",
+          "evidence": "B&H item 49510 / SOMDR7506 identifies model MDR-7506. The new standard retail package was marked In Stock and displayed USD 98.00 with a crossed-out seller reference of USD 113.00 and free delivery to Atlanta, Georgia. No coupon required. Separate kits, used listings, tax, checkout, international delivery and the sale cutoff were not verified."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-07T21:15:59Z",
+        "price": 98,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
+        "evidence": "B&H item 49510 / SOMDR7506 identifies model MDR-7506. The new standard retail package was marked In Stock and displayed USD 98.00 with a crossed-out seller reference of USD 113.00 and free delivery to Atlanta, Georgia. No coupon required. Separate kits, used listings, tax, checkout, international delivery and the sale cutoff were not verified."
+      },
+      "country_targeting": {
+        "countries": [
+          "US"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-07T21:15:59Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "Free shipping was displayed for Atlanta, Georgia. Other addresses and international delivery were not tested.",
+        "activation": "Passive wired headphones. No software activation.",
+        "payment": "Public sale price without a coupon. No checkout performed.",
+        "tax": "Final checkout tax and total unverified.",
+        "returns": "Retailer lists extended returns through February 1, 2027, subject to its terms.",
+        "evidence_url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
+        "checked_at": "2026-12-07"
+      },
+      "image": {
+        "path": "/assets/deals/sony-mdr-7506-commons.webp",
+        "kind": "licensed_product_photo",
+        "alt": "Black Sony MDR-7506 wired headphones resting on their carrying pouch.",
+        "credit": "Víctor Ortiz / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Sony_MDR-7506_headphones.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Sony_MDR-7506_headphones.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Sony_MDR-7506_headphones.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rights_basis": "Photographer own work under CC BY-SA 4.0. The resized WebP is distributed under the same license. Independent photo, not a photo of all retail contents.",
+        "processing": "Resized proportionally to 920×518, encoded as WebP and EXIF removed. No crop.",
+        "source_sha256": "4ea3172c2c56167d18b9951649d09c133d10ace4914b1c7cfba42f8fcc827802",
+        "sha256": "9ad1c6c44d1c851eccd79c5ff1472e528ebe935e7ec7ae0d8053e758173d5ada",
+        "width": 920,
+        "height": 518,
+        "checked_at": "2026-12-07T21:15:59Z"
+      }
+    },
     {
       "id": "insta360-go-3s-us-128gb-midnight-bh",
       "region": "global",
@@ -9560,7 +9684,7 @@
     }
   },
   "stats": {
-    "feed": 46,
+    "feed": 47,
     "sources": 13
   }
 }

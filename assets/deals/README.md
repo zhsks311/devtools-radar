@@ -51,3 +51,5 @@ Retrieved 2026-11-10. These assets are used only to illustrate the corresponding
 - `things-3-mac-press.jpg`: original Things 3 for Mac screenshot (`things-mac-1.jpg`) supplied in the [Cultured Code press kit](https://culturedcode.com/press/), used to illustrate the Mac app only. Credit Cultured Code. No changes to the file.
 
 - `logitech-g515-lightspeed-commons.webp`: [Logitech G515 Lightspeed TKL Wireless Keyboard.jpg](https://commons.wikimedia.org/wiki/File:Logitech_G515_Lightspeed_TKL_Wireless_Keyboard.jpg) by TaurusEmerald, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Proportional 920×459 WebP resize with metadata removed; no crop. The derivative is under the same license. Black reference photo, not the Korean packaging or switch option.
+
+- `sony-mdr-7506-commons.webp`: [Sony MDR-7506 headphones.jpg](https://commons.wikimedia.org/wiki/File:Sony_MDR-7506_headphones.jpg) by Víctor Ortiz, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Proportional 920×518 WebP resize, no crop and EXIF removed. The derivative is under the same license. Product reference photo, not a photo of every accessory.

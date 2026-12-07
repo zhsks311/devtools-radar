@@ -3483,5 +3483,49 @@
       "conditions": "Le prix barré est la référence du vendeur. Stock par option, heure de fin et paiement non vérifiés.",
       "shipping_summary": "Livraison gratuite en Corée du Sud, hors Jeju et zones isolées exclues."
     }
+  },
+  "sony-mdr-7506-us-bh": {
+    "en": {
+      "product": "Sony MDR-7506 wired studio headphones",
+      "summary": "Closed-back wired headphones for monitoring dialogue or instruments while recording, with folding earcups and a coiled cable.",
+      "purpose": "Closed-back wired headphones for monitoring dialogue or instruments while recording, with folding earcups and a coiled cable.",
+      "conditions": "New standard package, not a used pair or a bundle. B&H’s crossed-out price is its comparison, not a historical low. Sale end time, taxes and checkout unverified.",
+      "shipping_summary": "Free delivery shown for Atlanta, Georgia. South Korea delivery unverified."
+    },
+    "ko": {
+      "product": "소니 MDR-7506 유선 모니터링 헤드폰",
+      "summary": "녹음 중 목소리나 악기 소리를 확인할 때 쓰는 밀폐형 유선 헤드폰이에요. 이어컵을 접을 수 있고 코일 케이블이 달려 있어요.",
+      "purpose": "녹음 중 목소리나 악기 소리를 확인할 때 쓰는 밀폐형 유선 헤드폰이에요. 이어컵을 접을 수 있고 코일 케이블이 달려 있어요.",
+      "conditions": "새 제품 기본 구성 기준이에요. 중고나 추가 구성품이 있는 세트는 별도예요. 삭선은 B&H 표시 비교가이고, 종료 시각과 세금·최종 결제가는 미확인이에요.",
+      "shipping_summary": "미국 조지아주 애틀랜타 기준 무료배송 표시. 한국 직배송은 미확인이에요."
+    },
+    "zh": {
+      "product": "索尼 MDR-7506 有线监听耳机",
+      "summary": "录音时用于监听对白和乐器的封闭式有线耳机，耳罩可折叠，配有卷线。",
+      "purpose": "录音时用于监听对白和乐器的封闭式有线耳机，耳罩可折叠，配有卷线。",
+      "conditions": "全新标准包装，不是二手或组合套装。划线为 B&H 标示的对比价；未核实结束时刻、税费及结账。",
+      "shipping_summary": "页面显示美国佐治亚州亚特兰大免运费；韩国直邮未核实。"
+    },
+    "ja": {
+      "product": "ソニー MDR-7506 有線モニターヘッドホン",
+      "summary": "録音中の声や楽器を確認する密閉型の有線ヘッドホン。折りたたみ式でカールコード付き。",
+      "purpose": "録音中の声や楽器を確認する密閉型の有線ヘッドホン。折りたたみ式でカールコード付き。",
+      "conditions": "新品の通常パッケージ。中古品や別売セットではありません。取り消し線はB&Hの比較価格。終了時刻、税、最終決済は未確認。",
+      "shipping_summary": "米ジョージア州アトランタ向けに送料無料と表示。韓国への直送は未確認。"
+    },
+    "es": {
+      "product": "Auriculares de estudio con cable Sony MDR-7506",
+      "summary": "Auriculares cerrados para monitorizar voz e instrumentos al grabar, con copas plegables y cable en espiral.",
+      "purpose": "Auriculares cerrados para monitorizar voz e instrumentos al grabar, con copas plegables y cable en espiral.",
+      "conditions": "Unidad nueva en su paquete estándar; no es usada ni un kit adicional. El tachado es la referencia de B&H. No se verificaron el cierre, los impuestos ni el pago final.",
+      "shipping_summary": "Envío gratis mostrado para Atlanta, Georgia. Envío a Corea del Sur sin verificar."
+    },
+    "fr": {
+      "product": "Casque de studio filaire Sony MDR-7506",
+      "summary": "Casque fermé pour contrôler les voix et les instruments pendant l’enregistrement, avec écouteurs repliables et câble spiralé.",
+      "purpose": "Casque fermé pour contrôler les voix et les instruments pendant l’enregistrement, avec écouteurs repliables et câble spiralé.",
+      "conditions": "Produit neuf en coffret standard, ni occasion ni lot. Le prix barré est la référence de B&H. Fin de l’offre, taxes et paiement non vérifiés.",
+      "shipping_summary": "Livraison gratuite affichée pour Atlanta, en Géorgie. Livraison en Corée du Sud non vérifiée."
+    }
   }
 }
