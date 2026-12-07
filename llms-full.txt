@@ -1472,6 +1472,14 @@ Recorded price: 299.99 USD. Seller price observation dated 2026-11-27T18:56:40+0
 Delivery / activation countries with evidence: US.
 Discounts and historical-low claims are not established by this export.
 
+### Blue Yeti USB Microphone · Blackout
+Seller: B&H
+Product URL: https://www.bhphotovideo.com/c/product/1103930-REG/blue_836213002070_yeti_usb_microphone_black.html
+Product-link review: 2026-12-07T18:15:00Z (not a stock check)
+Recorded price: 109.99 USD. Seller price observation dated 2026-12-07T18:15:00Z.
+Delivery / activation countries with evidence: US.
+Discounts and historical-low claims are not established by this export.
+
 ### Focusrite Scarlett 2i2 (4th Gen) · interface only
 Seller: B&H
 Product URL: https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html
