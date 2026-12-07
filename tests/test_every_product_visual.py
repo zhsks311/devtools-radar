@@ -16,7 +16,7 @@ class EveryProductVisualTest(unittest.TestCase):
     self.assertNotIn('<pre',card)
    for card in candidate_cards(lang):
     self.assertIn('<svg',card); self.assertRegex(card,r'class="product-summary">[^<]+</p>')
-  self.assertEqual(len(rows)+len(load_candidates()),91)
+  self.assertEqual(len(rows)+len(load_candidates()),92)
 
  def test_steam_kr_deep_rock_uses_verified_base_game_price_and_media(self):
   rows=json.loads(Path('data/deals.json').read_text())['feed']
@@ -30,3 +30,16 @@ class EveryProductVisualTest(unittest.TestCase):
   for lang in site_i18n.LANGS:
    page=site_i18n.catalogue(lang,[d],tr)
    self.assertIn('/assets/deals/deep-rock-galactic-press.webp',page)
+
+ def test_queens_domain_steam_kr_same_sku_and_language_warning(self):
+  d=next(x for x in json.loads(Path('data/deals.json').read_text())['feed'] if x['id']=='queens-domain-steam-kr')
+  self.assertTrue(publishable_link(d))
+  self.assertEqual(d['price'],18000)
+  self.assertEqual(d['price_review']['seller_reference']['reference_price'],22500)
+  self.assertEqual(d['campaign_end_date'],'2026-12-17')
+  self.assertEqual(d['purchase_eligibility']['countries_confirmed'],[])
+  loc=json.loads(Path('data/deal_localizations.json').read_text())
+  for lang in site_i18n.LANGS:
+   page=site_i18n.catalogue(lang,[d],loc)
+   self.assertIn('/assets/deals/queens-domain-press.webp',page)
+  self.assertIn('한국어는 지원하지 않아요',site_i18n.catalogue('ko',[d],loc))

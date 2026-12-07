@@ -3307,5 +3307,49 @@
       "conditions": "Prix du jeu de base sans DLC sur Steam Corée. La boutique indique le 17 décembre 2026 sans préciser l’heure. Compte Steam requis ; paiement non testé.",
       "shipping_summary": "Téléchargement sur Steam."
     }
+  },
+  "queens-domain-steam-kr": {
+    "en": {
+      "product": "Queen’s Domain · Steam base game",
+      "summary": "A retro first-person action RPG. Explore an island, use a sword to glide across gaps, and fight in stamina-based melee combat.",
+      "purpose": "A retro first-person action RPG. Explore an island, use a sword to glide across gaps, and fight in stamina-based melee combat.",
+      "conditions": "Windows single-player; no Korean language support. Steam Korea base game only, not DLC or a bundle. Listed through December 17, 2026, without a cutoff time; checkout not tested.",
+      "shipping_summary": "Digital download through Steam."
+    },
+    "ko": {
+      "product": "퀸즈 도메인 · 스팀 본편",
+      "summary": "검으로 틈을 건너며 섬의 폐허를 탐험하는 1인칭 액션 RPG예요. 전투에선 스태미나를 보면서 공격과 회피 타이밍을 잡아야 해요.",
+      "purpose": "검으로 틈을 건너며 섬의 폐허를 탐험하는 1인칭 액션 RPG예요. 전투에선 스태미나를 보면서 공격과 회피 타이밍을 잡아야 해요.",
+      "conditions": "윈도우 싱글플레이 게임으로 한국어는 지원하지 않아요. 한국 스팀 본편 가격이며 DLC·꾸러미는 별도예요. 스팀 표시 기준 12월 17일까지지만 정확한 종료 시각과 실제 결제는 확인하지 않았어요.",
+      "shipping_summary": "스팀에서 다운로드해요. 배송비는 없어요."
+    },
+    "zh": {
+      "product": "Queen’s Domain · Steam 本体",
+      "summary": "第一人称复古动作角色扮演游戏。用剑滑翔穿过断崖，探索岛上遗迹，近战需要管理体力。",
+      "purpose": "第一人称复古动作角色扮演游戏。用剑滑翔穿过断崖，探索岛上遗迹，近战需要管理体力。",
+      "conditions": "Windows 单人游戏，不支持韩语。价格为 Steam 韩国区本体，不含 DLC 或捆绑包。商店显示优惠至 2026 年 12 月 17 日，未注明时间，也未测试结账。",
+      "shipping_summary": "通过 Steam 数字下载。"
+    },
+    "ja": {
+      "product": "Queen’s Domain · Steam 本編",
+      "summary": "剣で谷を飛び越え、島の遺跡を探索する一人称のアクションRPG。近接戦闘ではスタミナ管理が鍵。",
+      "purpose": "剣で谷を飛び越え、島の遺跡を探索する一人称のアクションRPG。近接戦闘ではスタミナ管理が鍵。",
+      "conditions": "Windows用の一人プレイ。韓国語非対応。韓国Steamの本編価格で、DLCとバンドルは別。表示期限は2026年12月17日で時刻は不明。決済は未確認です。",
+      "shipping_summary": "Steamでダウンロード。"
+    },
+    "es": {
+      "product": "Queen’s Domain · juego base en Steam",
+      "summary": "RPG de acción retro en primera persona: explora ruinas, planea con la espada y administra la resistencia en combate.",
+      "purpose": "RPG de acción retro en primera persona: explora ruinas, planea con la espada y administra la resistencia en combate.",
+      "conditions": "Un jugador en Windows, sin coreano. Precio del juego base en Steam Corea, sin DLC ni lotes. Fecha indicada: 17 de diciembre de 2026, sin hora; pago no probado.",
+      "shipping_summary": "Descarga digital en Steam."
+    },
+    "fr": {
+      "product": "Queen’s Domain · jeu de base sur Steam",
+      "summary": "RPG d’action rétro à la première personne : explorez une île, planez grâce à l’épée et gérez votre endurance en combat.",
+      "purpose": "RPG d’action rétro à la première personne : explorez une île, planez grâce à l’épée et gérez votre endurance en combat.",
+      "conditions": "Solo sous Windows, sans coréen. Prix du jeu de base sur Steam Corée, hors DLC et packs. Date affichée : 17 décembre 2026, sans heure ; paiement non testé.",
+      "shipping_summary": "Téléchargement sur Steam."
+    }
   }
 }

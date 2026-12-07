@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:47:00Z",
+  "generated_at": "2026-12-07T13:26:00Z",
   "site": {
     "name": "DevTeardown KR",
     "url": "https://devteardown.com/ko/",
@@ -7,6 +7,127 @@
   },
   "disclosure": "제휴 여부는 각 상품 기록을 확인하세요. 복구한 한국 상품 3건은 제휴 추적 없는 판매자 직접 링크이며, 보류 기록은 현재 판매 조건을 검증하지 못했습니다.",
   "feed": [
+    {
+      "id": "queens-domain-steam-kr",
+      "region": "kr",
+      "target": "ko",
+      "category": "gaming",
+      "category_label": "Gaming",
+      "title_raw": "Queen's Domain · Steam base game",
+      "product": "Queen's Domain · Steam base game",
+      "store": "Steam (Korea)",
+      "storefront_country": "KR",
+      "price": 18000,
+      "currency": "KRW",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-07",
+      "published_at": null,
+      "expires_at": null,
+      "campaign_end_date": "2026-12-17",
+      "price_source": "retailer_product_page",
+      "price_variant": "Steam app 1799840 · base game · Korean storefront",
+      "shipping": "Digital download through Steam; no shipping charge.",
+      "briefing": [
+        "The Korean Steam storefront shows KRW 18,000 vs its regular price of KRW 22,500, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+      ],
+      "source": {
+        "url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+        "label": "Steam Korea · app 1799840"
+      },
+      "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+      "link": {
+        "url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+        "tracked": false,
+        "label": "View actual product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-07T13:26:00Z",
+        "url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+        "product_match": true,
+        "evidence": "The Korean Steam storefront shows KRW 18,000 vs its regular price of KRW 22,500, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+      },
+      "price_review": {
+        "id": "queens-domain-steam-kr",
+        "product": "Queen's Domain · Steam base game",
+        "seller_url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+        "recorded_price": 18000,
+        "verified_price": 18000,
+        "currency": "KRW",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-07T13:26:00Z",
+        "evidence": [
+          {
+            "url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+            "observed_at": "2026-12-07T13:26:00Z",
+            "result": "The Korean Steam storefront shows KRW 18,000 vs its regular price of KRW 22,500, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+          }
+        ],
+        "limitations": [
+          "Exact cutoff time and checkout unverified. Seller comparison does not establish an all-time low."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "queens-domain-steam-kr",
+          "variant": "Steam app 1799840 · base game · Korean storefront",
+          "currency": "KRW",
+          "source_url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 18000,
+          "reference_price": 22500,
+          "current_checked_at": "2026-12-07T13:26:00Z",
+          "reference_observed_at": "2026-12-07T13:26:00Z",
+          "evidence": "The Korean Steam storefront shows KRW 18,000 vs its regular price of KRW 22,500, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-07T13:26:00Z",
+        "price": 18000,
+        "currency": "KRW",
+        "source_url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+        "evidence": "The Korean Steam storefront shows KRW 18,000 vs its regular price of KRW 22,500, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+      },
+      "country_targeting": {
+        "countries": [
+          "KR"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "digital",
+        "reviewed_at": "2026-12-07T13:26:00Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [],
+        "status": "activation_unverified",
+        "delivery": "Digital download through Steam; no shipping charge.",
+        "activation": "Steam account required; Windows single-player. The game does not support Korean. Account-specific purchase eligibility not tested.",
+        "payment": "Korean storefront price, not final checkout.",
+        "tax": "Final checkout not tested.",
+        "returns": "Subject to Steam refund policy.",
+        "evidence_url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+        "checked_at": "2026-12-07"
+      },
+      "image": {
+        "path": "/assets/deals/queens-domain-press.webp",
+        "kind": "official_product_ui",
+        "alt": "Official Queen's Domain gameplay screenshot looking up at a stone tower past mossy ruins.",
+        "credit": "Future Friends Games · public press kit",
+        "credit_url": "https://press.futurefriendsgames.com/queens-domain",
+        "source_page": "https://press.futurefriendsgames.com/queens-domain",
+        "source_url": "https://drive.google.com/drive/folders/1o_dPakw36cUU1Jt52vo-g03gxLCLBmbV",
+        "rights_basis": "Publisher-designated public press kit, Screenshots / Queen's Domain - Screenshot 1, for editorial coverage of this game. Not a general open license.",
+        "processing": "Resized proportionally to 960×540 and encoded as WebP; no crop or generated elements.",
+        "source_sha256": "cbb430161e53e1132e7cbc7c4ea2c9644e2acc64a023c3ea4eb54dc28871e980",
+        "sha256": "94bb84819ab0200e61006c19ff52efc5b3ef93f8854ae667da86d25017ccba18",
+        "width": 960,
+        "height": 540,
+        "checked_at": "2026-12-07T13:26:00Z"
+      }
+    },
     {
       "id": "deep-rock-galactic-steam-kr",
       "region": "kr",
@@ -7675,6 +7796,127 @@
       "label": "Gaming",
       "items": [
         {
+          "id": "queens-domain-steam-kr",
+          "region": "kr",
+          "target": "ko",
+          "category": "gaming",
+          "category_label": "Gaming",
+          "title_raw": "Queen's Domain · Steam base game",
+          "product": "Queen's Domain · Steam base game",
+          "store": "Steam (Korea)",
+          "storefront_country": "KR",
+          "price": 18000,
+          "currency": "KRW",
+          "original_price": null,
+          "discount_pct": null,
+          "checked_date": "2026-12-07",
+          "published_at": null,
+          "expires_at": null,
+          "campaign_end_date": "2026-12-17",
+          "price_source": "retailer_product_page",
+          "price_variant": "Steam app 1799840 · base game · Korean storefront",
+          "shipping": "Digital download through Steam; no shipping charge.",
+          "briefing": [
+            "The Korean Steam storefront shows KRW 18,000 vs its regular price of KRW 22,500, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+          ],
+          "source": {
+            "url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+            "label": "Steam Korea · app 1799840"
+          },
+          "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+          "link": {
+            "url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+            "tracked": false,
+            "label": "View actual product",
+            "label_kind": "retailer"
+          },
+          "link_review": {
+            "status": "verified_detail",
+            "checked_at": "2026-12-07T13:26:00Z",
+            "url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+            "product_match": true,
+            "evidence": "The Korean Steam storefront shows KRW 18,000 vs its regular price of KRW 22,500, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+          },
+          "price_review": {
+            "id": "queens-domain-steam-kr",
+            "product": "Queen's Domain · Steam base game",
+            "seller_url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+            "recorded_price": 18000,
+            "verified_price": 18000,
+            "currency": "KRW",
+            "price_status": "seller_page_display_confirmed",
+            "deal_status": "comparison_unverified",
+            "review_completed_at": "2026-12-07T13:26:00Z",
+            "evidence": [
+              {
+                "url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+                "observed_at": "2026-12-07T13:26:00Z",
+                "result": "The Korean Steam storefront shows KRW 18,000 vs its regular price of KRW 22,500, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+              }
+            ],
+            "limitations": [
+              "Exact cutoff time and checkout unverified. Seller comparison does not establish an all-time low."
+            ],
+            "seller_reference": {
+              "kind": "seller_displayed_compare",
+              "product_id": "queens-domain-steam-kr",
+              "variant": "Steam app 1799840 · base game · Korean storefront",
+              "currency": "KRW",
+              "source_url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+              "same_terms": true,
+              "unconditional": true,
+              "current_price": 18000,
+              "reference_price": 22500,
+              "current_checked_at": "2026-12-07T13:26:00Z",
+              "reference_observed_at": "2026-12-07T13:26:00Z",
+              "evidence": "The Korean Steam storefront shows KRW 18,000 vs its regular price of KRW 22,500, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+            }
+          },
+          "latest_offer_check": {
+            "status": "purchase_ui_observed",
+            "observed_at": "2026-12-07T13:26:00Z",
+            "price": 18000,
+            "currency": "KRW",
+            "source_url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+            "evidence": "The Korean Steam storefront shows KRW 18,000 vs its regular price of KRW 22,500, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+          },
+          "country_targeting": {
+            "countries": [
+              "KR"
+            ],
+            "basis": "reviewed_seller_audience",
+            "fulfilment": "digital",
+            "reviewed_at": "2026-12-07T13:26:00Z"
+          },
+          "purchase_eligibility": {
+            "countries_confirmed": [],
+            "status": "activation_unverified",
+            "delivery": "Digital download through Steam; no shipping charge.",
+            "activation": "Steam account required; Windows single-player. The game does not support Korean. Account-specific purchase eligibility not tested.",
+            "payment": "Korean storefront price, not final checkout.",
+            "tax": "Final checkout not tested.",
+            "returns": "Subject to Steam refund policy.",
+            "evidence_url": "https://store.steampowered.com/app/1799840/?cc=kr&l=koreana",
+            "checked_at": "2026-12-07"
+          },
+          "image": {
+            "path": "/assets/deals/queens-domain-press.webp",
+            "kind": "official_product_ui",
+            "alt": "Official Queen's Domain gameplay screenshot looking up at a stone tower past mossy ruins.",
+            "credit": "Future Friends Games · public press kit",
+            "credit_url": "https://press.futurefriendsgames.com/queens-domain",
+            "source_page": "https://press.futurefriendsgames.com/queens-domain",
+            "source_url": "https://drive.google.com/drive/folders/1o_dPakw36cUU1Jt52vo-g03gxLCLBmbV",
+            "rights_basis": "Publisher-designated public press kit, Screenshots / Queen's Domain - Screenshot 1, for editorial coverage of this game. Not a general open license.",
+            "processing": "Resized proportionally to 960×540 and encoded as WebP; no crop or generated elements.",
+            "source_sha256": "cbb430161e53e1132e7cbc7c4ea2c9644e2acc64a023c3ea4eb54dc28871e980",
+            "sha256": "94bb84819ab0200e61006c19ff52efc5b3ef93f8854ae667da86d25017ccba18",
+            "width": 960,
+            "height": 540,
+            "checked_at": "2026-12-07T13:26:00Z"
+          }
+        },
+        {
           "id": "deep-rock-galactic-steam-kr",
           "region": "kr",
           "target": "ko",
@@ -8162,10 +8404,10 @@
     "label": "쿠팡 골드박스 — 매일 오전 7시 특가"
   },
   "stats": {
-    "feed": 42,
+    "feed": 43,
     "tracked_links": 0,
     "search_fallback": 0,
-    "verified_product_links": 24,
+    "verified_product_links": 25,
     "held_product_links": 18,
     "historical_tracked_links": 14
   }
