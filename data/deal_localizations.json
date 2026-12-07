@@ -3571,5 +3571,49 @@
       "conditions": "Modèle blanc standard. Le kit papier et encre supplémentaire est vendu séparément. Le prix barré est la référence de B&H ; fin, taxes et paiement non vérifiés.",
       "shipping_summary": "Livraison gratuite affichée pour Atlanta, en Géorgie. Livraison en Corée du Sud non vérifiée."
     }
+  },
+  "jbl-clip-5-black-us-bh": {
+    "en": {
+      "product": "JBL Clip 5 portable Bluetooth speaker · Black",
+      "summary": "A small Bluetooth speaker that clips to a backpack, rated IP67 for dust and water resistance.",
+      "purpose": "A small Bluetooth speaker that clips to a backpack, rated IP67 for dust and water resistance.",
+      "conditions": "Black JBLCLIP5BLKAM. B&H lists up to 12 hours of standard playback; actual battery life varies. The crossed-out amount is B&H’s comparison. End time and checkout were not verified.",
+      "shipping_summary": "Free delivery shown for Atlanta, Georgia. South Korea shipping unverified."
+    },
+    "ko": {
+      "product": "JBL 클립 5 휴대용 블루투스 스피커 · 블랙",
+      "summary": "고리로 가방에 걸 수 있는 소형 블루투스 스피커예요. 방진·방수 등급은 IP67이에요.",
+      "purpose": "고리로 가방에 걸 수 있는 소형 블루투스 스피커예요. 방진·방수 등급은 IP67이에요.",
+      "conditions": "블랙 JBLCLIP5BLKAM 기준. 기본 재생은 최대 12시간으로 안내돼요. 삭선은 판매처 비교가이며 종료 시각과 최종 결제가는 미확인이에요.",
+      "shipping_summary": "미국 조지아주 애틀랜타 기준 무료배송 표시. 한국 직배송은 미확인이에요."
+    },
+    "zh": {
+      "product": "JBL Clip 5 便携蓝牙音箱 · 黑色",
+      "summary": "自带挂扣，可挂在背包上。支持 IP67 防尘防水。",
+      "purpose": "自带挂扣，可挂在背包上。支持 IP67 防尘防水。",
+      "conditions": "黑色 JBLCLIP5BLKAM。标准模式最长续航 12 小时。划线为商家比较价；优惠截止时间及最终结账金额未核实。",
+      "shipping_summary": "页面显示美国佐治亚州亚特兰大免运费；韩国直邮未核实。"
+    },
+    "ja": {
+      "product": "JBL Clip 5 ポータブルBluetoothスピーカー · ブラック",
+      "summary": "カラビナでバッグに掛けられる小型スピーカー。IP67の防じん・防水性能です。",
+      "purpose": "カラビナでバッグに掛けられる小型スピーカー。IP67の防じん・防水性能です。",
+      "conditions": "黒のJBLCLIP5BLKAM。標準モードで最大12時間再生。取り消し線は販売店の比較価格で、終了時刻と決済額は未確認です。",
+      "shipping_summary": "米ジョージア州アトランタ向けに送料無料と表示。韓国への直送は未確認。"
+    },
+    "es": {
+      "product": "Altavoz Bluetooth portátil JBL Clip 5 · negro",
+      "summary": "Altavoz pequeño con mosquetón para la mochila y resistencia al polvo y al agua IP67.",
+      "purpose": "Altavoz pequeño con mosquetón para la mochila y resistencia al polvo y al agua IP67.",
+      "conditions": "JBLCLIP5BLKAM negro. Hasta 12 horas en modo normal. El tachado es la referencia de B&H; fin y precio final sin verificar.",
+      "shipping_summary": "Envío gratis mostrado para Atlanta, Georgia. Envío a Corea del Sur sin verificar."
+    },
+    "fr": {
+      "product": "Enceinte Bluetooth JBL Clip 5 · noire",
+      "summary": "Une petite enceinte Bluetooth avec mousqueton pour le sac, résistante à la poussière et à l’eau (IP67).",
+      "purpose": "Une petite enceinte Bluetooth avec mousqueton pour le sac, résistante à la poussière et à l’eau (IP67).",
+      "conditions": "JBLCLIP5BLKAM noire. Jusqu’à 12 heures en mode standard. Le prix barré est la référence de B&H ; fin et montant final non vérifiés.",
+      "shipping_summary": "Livraison gratuite affichée pour Atlanta, en Géorgie. Livraison en Corée du Sud non vérifiée."
+    }
   }
 }

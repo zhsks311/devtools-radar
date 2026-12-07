@@ -16,7 +16,7 @@ class EveryProductVisualTest(unittest.TestCase):
     self.assertNotIn('<pre',card)
    for card in candidate_cards(lang):
     self.assertIn('<svg',card); self.assertRegex(card,r'class="product-summary">[^<]+</p>')
-  self.assertEqual(len(rows)+len(load_candidates()),97)
+  self.assertEqual(len(rows)+len(load_candidates()),98)
 
  def test_steam_kr_deep_rock_uses_verified_base_game_price_and_media(self):
   rows=json.loads(Path('data/deals.json').read_text())['feed']
@@ -101,6 +101,19 @@ class EveryProductVisualTest(unittest.TestCase):
   self.assertFalse(direct_product_url('https://www.bhphotovideo.com/c/product/1728026-REG/canon_5539c001_selphy_cp1500_compact_photo.html'))
   self.assertEqual(d['price'],159)
   self.assertEqual(d['price_review']['seller_reference']['reference_price'],179)
+  self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['US'])
+  self.assertEqual(d['image']['license'],'CC BY-SA 4.0')
+  loc=json.loads(Path('data/deal_localizations.json').read_text())
+  for lang in site_i18n.LANGS:
+   self.assertIn(d['image']['path'],site_i18n.catalogue(lang,[d],loc))
+
+ def test_jbl_clip_5_black_exact_offer_and_licensed_photo(self):
+  from tools.product_links import direct_product_url
+  d=next(x for x in json.loads(Path('data/deals_en.json').read_text())['feed'] if x['id']=='jbl-clip-5-black-us-bh')
+  self.assertTrue(publishable_link(d))
+  self.assertFalse(direct_product_url('https://www.bhphotovideo.com/c/product/1808902-REG/jbl_jblclip5bluam_clip_5_portable_waterproof.html'))
+  self.assertEqual(d['price'],49.95)
+  self.assertEqual(d['price_review']['seller_reference']['reference_price'],79.95)
   self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['US'])
   self.assertEqual(d['image']['license'],'CC BY-SA 4.0')
   loc=json.loads(Path('data/deal_localizations.json').read_text())
