@@ -1280,6 +1280,14 @@ A reviewed link is not proof of current stock, a discount or completed checkout.
 Prices can change. Countries below refer only to recorded delivery/activation evidence, not payment eligibility.
 Localized catalog and purchase conditions: https://devteardown.com/deals/
 
+### Queen's Domain · Steam base game
+Seller: Steam (Korea)
+Product URL: https://store.steampowered.com/app/1799840/?cc=kr&l=koreana
+Product-link review: 2026-12-07T13:26:00Z (not a stock check)
+Recorded price: 18000 KRW. Seller price observation dated 2026-12-07T13:26:00Z.
+Delivery / activation countries with evidence: unverified.
+Discounts and historical-low claims are not established by this export.
+
 ### Deep Rock Galactic · Steam base game
 Seller: Steam (Korea)
 Product URL: https://store.steampowered.com/app/548430/?cc=kr&l=koreana
