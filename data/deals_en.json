@@ -418,14 +418,14 @@
       "shipping": "Digital license",
       "price_variant": "1 Mac · lifetime · website",
       "briefing": [
-        "DeskRest pricing lists the exact 1 Mac plan at $5.00 one-time versus vendor regular $24.99, lifetime app updates included, with 1 Mac purchase CTA. The link includes BLACKFRIDAY80. The seller displays a dollar amount; checkout currency, taxes, Korean eligibility, final total and refund conditions were not verified. No official campaign deadline was printed."
+        "DeskRest shows $5 for one Mac with lifetime updates. The public Lemon Squeezy checkout preview showed $24.99 minus $19.99 with BLACKFRIDAY80, for a displayed total of $5.00. No payment or personal data was submitted. Country-specific tax, activation, refunds and campaign end remain unverified."
       ],
       "source": {
         "label": "DeskRest official pricing",
         "url": "https://deskrest.com/pricing/"
       },
       "published_at": null,
-      "checked_date": "2026-11-21",
+      "checked_date": "2026-12-07",
       "expires_at": null,
       "disclosure": "Untracked editorial link. Checkout currency and total not verified.",
       "link": {
@@ -436,10 +436,10 @@
       },
       "link_review": {
         "status": "verified_detail",
-        "checked_at": "2026-11-21T23:26:04Z",
+        "checked_at": "2026-12-07T06:16:00Z",
         "url": "https://deskrest.com/pricing/",
         "product_match": true,
-        "evidence": "DeskRest pricing lists the exact 1 Mac plan at $5.00 one-time versus vendor regular $24.99, lifetime app updates included, with 1 Mac purchase CTA. The link includes BLACKFRIDAY80. The seller displays a dollar amount; checkout currency, taxes, Korean eligibility, final total and refund conditions were not verified. No official campaign deadline was printed."
+        "evidence": "DeskRest shows $5 for one Mac with lifetime updates. The public Lemon Squeezy checkout preview showed $24.99 minus $19.99 with BLACKFRIDAY80, for a displayed total of $5.00. No payment or personal data was submitted. Country-specific tax, activation, refunds and campaign end remain unverified."
       },
       "price_review": {
         "id": "deskrest-1-mac-lifetime",
@@ -450,36 +450,41 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-11-21T23:26:04Z",
+        "review_completed_at": "2026-12-07T06:16:00Z",
         "evidence": [
           {
             "url": "https://deskrest.com/pricing/",
             "observed_at": "2026-11-21T23:26:04Z",
             "result": "DeskRest pricing lists the exact 1 Mac plan at $5.00 one-time versus vendor regular $24.99, lifetime app updates included, with 1 Mac purchase CTA. The link includes BLACKFRIDAY80. The seller displays a dollar amount; checkout currency, taxes, Korean eligibility, final total and refund conditions were not verified. No official campaign deadline was printed."
+          },
+          {
+            "url": "https://deskrest.com/pricing/",
+            "observed_at": "2026-12-07T06:16:00Z",
+            "result": "DeskRest shows $5 for one Mac with lifetime updates. The public Lemon Squeezy checkout preview showed $24.99 minus $19.99 with BLACKFRIDAY80, for a displayed total of $5.00. No payment or personal data was submitted. Country-specific tax, activation, refunds and campaign end remain unverified."
           }
         ],
         "limitations": [
-          "Seller reference is not independent price history. No checkout, currency, tax, billing country, coupon application or issue of license verified."
+          "Seller reference is not independent price history. Public checkout preview only; country-specific taxes, final charge, license delivery and offer end were not tested."
         ]
       },
       "latest_offer_check": {
         "status": "seller_page_price_and_purchase_link_observed",
-        "observed_at": "2026-11-21T23:26:04Z",
+        "observed_at": "2026-12-07T06:16:00Z",
         "price": 5,
         "currency": "USD",
         "source_url": "https://deskrest.com/pricing/",
-        "evidence": "DeskRest pricing lists the exact 1 Mac plan at $5.00 one-time versus vendor regular $24.99, lifetime app updates included, with 1 Mac purchase CTA. The link includes BLACKFRIDAY80. The seller displays a dollar amount; checkout currency, taxes, Korean eligibility, final total and refund conditions were not verified. No official campaign deadline was printed."
+        "evidence": "DeskRest shows $5 for one Mac with lifetime updates. The public Lemon Squeezy checkout preview showed $24.99 minus $19.99 with BLACKFRIDAY80, for a displayed total of $5.00. No payment or personal data was submitted. Country-specific tax, activation, refunds and campaign end remain unverified."
       },
       "purchase_eligibility": {
         "countries_confirmed": [],
         "status": "activation_unverified",
         "delivery": "Digital purchase; not evidence of country eligibility.",
         "activation": "Site license for one Mac. Country activation eligibility not verified.",
-        "payment": "Checkout and final currency not verified.",
+        "payment": "Public checkout preview displayed $5 after BLACKFRIDAY80; Korean billing and final charge not verified.",
         "tax": "Not verified.",
         "returns": "Not verified.",
         "evidence_url": "https://deskrest.com/faq/",
-        "checked_at": "2026-11-21"
+        "checked_at": "2026-12-07T06:16:00Z"
       },
       "service_terms": {
         "url": "https://deskrest.com/faq/",
