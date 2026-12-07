@@ -216,6 +216,7 @@
         {
           "kind": "coupon",
           "product_id": "paste-annual-first-year-bf2026",
+          "campaign_end_date": "2026-12-01",
           "variant": "Paste Annual · website subscription · first-year coupon separate",
           "price": 14.99,
           "currency": "USD",
@@ -6106,6 +6107,7 @@
             {
               "kind": "coupon",
               "product_id": "paste-annual-first-year-bf2026",
+              "campaign_end_date": "2026-12-01",
               "variant": "Paste Annual · website subscription · first-year coupon separate",
               "price": 14.99,
               "currency": "USD",

@@ -233,10 +233,23 @@ document.querySelector('#reset-filters').addEventListener('click', () => {
   search.value = ''; for (const [el] of controls) el.value = 'all'; filter('push'); market.focus();
 });
 window.addEventListener('popstate', () => { restore(); filter(); });
-window.addEventListener('pageshow', () => { restore(); filter(); });
+window.addEventListener('pageshow', () => { restore(); filter(); expireConditionalOptions(); });
 window.addEventListener('hashchange', () => filter());
 setInterval(() => { if (archiveEndedOffers()) filter(); }, 1000);
 restore(); filter();
+function expireConditionalOptions() {
+  for (const details of document.querySelectorAll('.conditional-options')) {
+    for (const option of details.querySelectorAll('.conditional-option[data-option-expires-at]')) {
+      const deadline = Date.parse(option.dataset.optionExpiresAt);
+      if (Number.isFinite(deadline) && Date.now() >= deadline) option.remove();
+    }
+    const remaining = details.querySelectorAll('.conditional-option').length;
+    details.hidden = remaining === 0;
+    details.querySelector('.option-count').textContent = remaining;
+  }
+}
+expireConditionalOptions();
+setInterval(expireConditionalOptions, 1000);
 function expireObservedPrices() {
   for (const node of document.querySelectorAll('.price-status[data-price-state="observed"]')) {
     const observed = Date.parse(node.dataset.observedAt);
@@ -329,15 +342,17 @@ def visible_price_context(deal, lang, *, now=None):
  if observed_timestamp(stamp):
   result+=f'<p class="meta price-observed"><a href="{e(safe(source))}" rel="noopener nofollow">{e(LABELS[lang][30])}</a> · <time datetime="{e(stamp)}">{observed_timestamp(stamp).strftime("%Y-%m-%d %H:%M UTC")}</time></p>'
  # Keep conditional prices together, never presented as the ordinary price.
- options=validated_price_options(deal)
+ options=[(option, publication_deadline(option)) for option in validated_price_options(deal)]
+ options=[(option, deadline) for option, deadline in options if deadline is None or now < deadline]
  labels={'ko':'쿠폰·카드별 가격과 조건','en':'Coupon & card prices and conditions','zh':'优惠券及银行卡价格与条件','ja':'クーポン・カード別の価格と条件','es':'Precios y condiciones de cupones y tarjetas','fr':'Prix et conditions des coupons et cartes'}
  if options:
   result+=f'<details class="conditional-options"><summary>{e(labels[lang])} <span class="option-count">{len(options)}</span></summary><div class="option-list">'
- for option in options:
+ for option, deadline in options:
+  expires_attr=f' data-option-expires-at="{e(deadline.isoformat())}"' if deadline else ''
   option_seen=observed_timestamp(option['checked_at'])
   option_state='observed' if option_seen and now-option_seen <= datetime.timedelta(hours=24) and state=='observed' else 'historical'
   amount=f"{number(option['price']):,.2f}".rstrip('0').rstrip('.')
-  result+=f'<section class="conditional-option"><p class="conditional-price">{e(option["currency"])} {amount}</p><p class="option-conditions">{e(option["conditions"][lang])}</p><p class="meta option-variant">{e(option["variant"])}</p><p class="price-status" data-price-state="{option_state}" data-observed-at="{e(option["checked_at"])}" data-stale-label="{e(PRICE_STATE_LABELS[lang]["historical"])}">{e(PRICE_STATE_LABELS[lang][option_state])}</p><p class="meta price-observed"><time datetime="{e(option["checked_at"])}">{option_seen.strftime("%Y-%m-%d %H:%M UTC")}</time></p></section>'
+  result+=f'<section class="conditional-option"{expires_attr}><p class="conditional-price">{e(option["currency"])} {amount}</p><p class="option-conditions">{e(option["conditions"][lang])}</p><p class="meta option-variant">{e(option["variant"])}</p><p class="price-status" data-price-state="{option_state}" data-observed-at="{e(option["checked_at"])}" data-stale-label="{e(PRICE_STATE_LABELS[lang]["historical"])}">{e(PRICE_STATE_LABELS[lang][option_state])}</p><p class="meta price-observed"><time datetime="{e(option["checked_at"])}">{option_seen.strftime("%Y-%m-%d %H:%M UTC")}</time></p></section>'
  if options: result+='</div></details>'
 
  return result

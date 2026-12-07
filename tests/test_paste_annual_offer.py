@@ -1,4 +1,4 @@
-from datetime import datetime,timedelta
+from datetime import datetime,timezone
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -25,7 +25,7 @@ class PasteAnnualOfferTest(unittest.TestCase):
         self.assertEqual(sha256(Path(im['path'][1:]).read_bytes()).hexdigest(),im['sha256'])
         loc=json.loads(Path('data/deal_localizations.json').read_text())
         for lang in site_i18n.LANGS:
-            html=site_i18n.catalogue(lang,[d],loc)
+            html=site_i18n.catalogue(lang,[d],loc,now=datetime(2026,11,23,12,tzinfo=timezone.utc))
             card=re.search(r'<article.*?</article>',html,re.S)[0]
             self.assertIn('<div class="price">USD 29.99</div>',card)
             self.assertIn('<p class="conditional-price">USD 14.99</p>',card)
