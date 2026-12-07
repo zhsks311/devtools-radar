@@ -84,7 +84,7 @@
         }
       },
       "latest_offer_check": {
-        "status": "seller_page_price_and_purchase_link_observed",
+        "status": "purchase_ui_observed",
         "observed_at": "2026-12-07T11:26:56Z",
         "price": 79000,
         "currency": "KRW",
@@ -6431,7 +6431,7 @@
             }
           },
           "latest_offer_check": {
-            "status": "seller_page_price_and_purchase_link_observed",
+            "status": "purchase_ui_observed",
             "observed_at": "2026-12-07T11:26:56Z",
             "price": 79000,
             "currency": "KRW",
