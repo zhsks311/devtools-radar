@@ -1,11 +1,135 @@
 {
-  "generated_at": "2026-12-07T21:15:59Z",
+  "generated_at": "2026-12-07T22:06:00Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "canon-selphy-cp1500-white-us-bh",
+      "region": "global",
+      "target": "en",
+      "category": "hardware",
+      "category_label": "Hardware",
+      "title_raw": "Canon SELPHY CP1500 compact photo printer · White",
+      "product": "Canon SELPHY CP1500 compact photo printer · White",
+      "store": "B&H",
+      "storefront_country": "US",
+      "price": 159,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-07",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "Canon SELPHY CP1500 · white · 5540C002 · new standard box · B&H #1728027",
+      "shipping": "Free shipping was displayed for Atlanta, Georgia. Other addresses and international delivery were not tested.",
+      "briefing": [
+        "B&H item 1728027 / CACP1500W identifies the white Canon 5540C002. The standard new retail package displayed USD 159.00, crossed-out seller reference USD 179.00, In Stock and free delivery to Atlanta, Georgia. No coupon needed. An optional ink and paper kit is a different listing; address-specific taxes, international delivery, checkout and the sale cutoff were not verified."
+      ],
+      "source": {
+        "url": "https://www.bhphotovideo.com/c/product/1728027-REG/canon_5540c002_selphy_cp1500_compact_photo.html",
+        "label": "B&H exact product detail #1728027"
+      },
+      "disclosure": "Untracked seller link; seller comparison is not historical price.",
+      "link": {
+        "url": "https://www.bhphotovideo.com/c/product/1728027-REG/canon_5540c002_selphy_cp1500_compact_photo.html",
+        "tracked": false,
+        "label": "View product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "url": "https://www.bhphotovideo.com/c/product/1728027-REG/canon_5540c002_selphy_cp1500_compact_photo.html",
+        "product_match": true,
+        "checked_at": "2026-12-07T22:06:00Z",
+        "evidence": "B&H item 1728027 / CACP1500W identifies the white Canon 5540C002. The standard new retail package displayed USD 159.00, crossed-out seller reference USD 179.00, In Stock and free delivery to Atlanta, Georgia. No coupon needed. An optional ink and paper kit is a different listing; address-specific taxes, international delivery, checkout and the sale cutoff were not verified."
+      },
+      "price_review": {
+        "id": "canon-selphy-cp1500-white-us-bh",
+        "product": "Canon SELPHY CP1500 compact photo printer · White",
+        "seller_url": "https://www.bhphotovideo.com/c/product/1728027-REG/canon_5540c002_selphy_cp1500_compact_photo.html",
+        "recorded_price": 159,
+        "verified_price": 159,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-07T22:06:00Z",
+        "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1728027-REG/canon_5540c002_selphy_cp1500_compact_photo.html",
+            "observed_at": "2026-12-07T22:06:00Z",
+            "result": "B&H item 1728027 / CACP1500W identifies the white Canon 5540C002. The standard new retail package displayed USD 159.00, crossed-out seller reference USD 179.00, In Stock and free delivery to Atlanta, Georgia. No coupon needed. An optional ink and paper kit is a different listing; address-specific taxes, international delivery, checkout and the sale cutoff were not verified."
+          }
+        ],
+        "limitations": [
+          "Seller comparison is not an independent prior price. No order placed."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "canon-selphy-cp1500-white-us-bh",
+          "variant": "Canon SELPHY CP1500 · white · 5540C002 · new standard box · B&H #1728027",
+          "currency": "USD",
+          "source_url": "https://www.bhphotovideo.com/c/product/1728027-REG/canon_5540c002_selphy_cp1500_compact_photo.html",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 159,
+          "reference_price": 179,
+          "current_checked_at": "2026-12-07T22:06:00Z",
+          "reference_observed_at": "2026-12-07T22:06:00Z",
+          "evidence": "B&H item 1728027 / CACP1500W identifies the white Canon 5540C002. The standard new retail package displayed USD 159.00, crossed-out seller reference USD 179.00, In Stock and free delivery to Atlanta, Georgia. No coupon needed. An optional ink and paper kit is a different listing; address-specific taxes, international delivery, checkout and the sale cutoff were not verified."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-07T22:06:00Z",
+        "price": 159,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/1728027-REG/canon_5540c002_selphy_cp1500_compact_photo.html",
+        "evidence": "B&H item 1728027 / CACP1500W identifies the white Canon 5540C002. The standard new retail package displayed USD 159.00, crossed-out seller reference USD 179.00, In Stock and free delivery to Atlanta, Georgia. No coupon needed. An optional ink and paper kit is a different listing; address-specific taxes, international delivery, checkout and the sale cutoff were not verified."
+      },
+      "country_targeting": {
+        "countries": [
+          "US"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-07T22:06:00Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "Free shipping was displayed for Atlanta, Georgia. Other addresses and international delivery were not tested.",
+        "activation": "Physical printer. Seller describes Wi-Fi and SD card support.",
+        "payment": "Public sale price without a coupon. No checkout performed.",
+        "tax": "Final checkout tax and total unverified.",
+        "returns": "Retailer lists extended returns through February 1, 2027, subject to its terms.",
+        "evidence_url": "https://www.bhphotovideo.com/c/product/1728027-REG/canon_5540c002_selphy_cp1500_compact_photo.html",
+        "checked_at": "2026-12-07"
+      },
+      "image": {
+        "path": "/assets/deals/canon-selphy-cp1500-white-commons.webp",
+        "kind": "licensed_product_photo",
+        "alt": "White Canon SELPHY CP1500 compact printer; cropped from a product comparison photo.",
+        "credit": "Dinkun Chen / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Canon_SELPHY_CP1300_&_Canon_SELPHY_CP1500.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Canon_SELPHY_CP1300_&_Canon_SELPHY_CP1500.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Canon_SELPHY_CP1300_%26_Canon_SELPHY_CP1500.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rights_basis": "Photographer own work under CC BY-SA 4.0. The resized WebP is distributed under the same license. Independent photo, not a photo of all retail contents.",
+        "processing": "Cropped to isolate the white CP1500, resized to 920×789, converted to WebP and EXIF removed.",
+        "source_sha256": "8e22fd57e0e2e6ce417af857bd06c5a7237e434255e0f29531a5a3d923de88ce",
+        "sha256": "c19630659151fefef691324c43282d3b3b4da61af0224ce10150eac8a1ce049f",
+        "width": 920,
+        "height": 789,
+        "checked_at": "2026-12-07T22:06:00Z"
+      }
+    },
     {
       "id": "sony-mdr-7506-us-bh",
       "region": "global",
@@ -9684,7 +9808,7 @@
     }
   },
   "stats": {
-    "feed": 47,
+    "feed": 48,
     "sources": 13
   }
 }

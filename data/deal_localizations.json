@@ -3527,5 +3527,49 @@
       "conditions": "Produit neuf en coffret standard, ni occasion ni lot. Le prix barré est la référence de B&H. Fin de l’offre, taxes et paiement non vérifiés.",
       "shipping_summary": "Livraison gratuite affichée pour Atlanta, en Géorgie. Livraison en Corée du Sud non vérifiée."
     }
+  },
+  "canon-selphy-cp1500-white-us-bh": {
+    "en": {
+      "product": "Canon SELPHY CP1500 compact photo printer · White",
+      "summary": "A small dye-sublimation printer that makes 4×6-inch prints from a phone over Wi-Fi or from an SD card.",
+      "purpose": "A small dye-sublimation printer that makes 4×6-inch prints from a phone over Wi-Fi or from an SD card.",
+      "conditions": "White standard retail unit, not the separate paper and ink kit. Budget for matching paper and ink for regular printing. The crossed-out price is B&H’s reference; end time, taxes and checkout not verified.",
+      "shipping_summary": "Free delivery shown for Atlanta, Georgia. South Korea delivery unverified."
+    },
+    "ko": {
+      "product": "캐논 셀피 CP1500 포토프린터 · 화이트",
+      "summary": "휴대폰이나 SD카드의 사진을 엽서 크기(4×6인치)로 뽑는 소형 포토프린터예요. 휴대폰은 Wi-Fi로 연결해요.",
+      "purpose": "휴대폰이나 SD카드의 사진을 엽서 크기(4×6인치)로 뽑는 소형 포토프린터예요. 휴대폰은 Wi-Fi로 연결해요.",
+      "conditions": "화이트 기본 구성 기준이에요. 인화지·잉크 추가 세트는 별도라 자주 인화한다면 소모품 값도 확인하세요. 삭선은 판매처 비교가이며, 종료 시각과 최종 결제가는 미확인이에요.",
+      "shipping_summary": "미국 조지아주 애틀랜타 기준 무료배송 표시. 한국 직배송은 미확인이에요."
+    },
+    "zh": {
+      "product": "佳能 SELPHY CP1500 便携照片打印机 · 白色",
+      "summary": "小型热升华打印机，可通过 Wi-Fi 从手机或用 SD 卡打印 4×6 英寸照片。",
+      "purpose": "小型热升华打印机，可通过 Wi-Fi 从手机或用 SD 卡打印 4×6 英寸照片。",
+      "conditions": "白色标准包装，额外相纸和墨盒套装另售。划线为零售商比较价，截止时间和实际结账未核实。",
+      "shipping_summary": "页面显示美国佐治亚州亚特兰大免运费；韩国直邮未核实。"
+    },
+    "ja": {
+      "product": "キヤノン SELPHY CP1500 フォトプリンター · ホワイト",
+      "summary": "Wi-FiでつないだスマホやSDカードから、はがきサイズの写真を印刷できる小型プリンター。",
+      "purpose": "Wi-FiでつないだスマホやSDカードから、はがきサイズの写真を印刷できる小型プリンター。",
+      "conditions": "白色の通常パッケージ。用紙とインクの追加セットは別売です。取り消し線は販売店の比較価格。終了時刻や決済は未確認。",
+      "shipping_summary": "米ジョージア州アトランタ向けに送料無料と表示。韓国への直送は未確認。"
+    },
+    "es": {
+      "product": "Impresora fotográfica Canon SELPHY CP1500 · blanca",
+      "summary": "Imprime fotos de 10×15 cm desde un teléfono por Wi-Fi o desde una tarjeta SD.",
+      "purpose": "Imprime fotos de 10×15 cm desde un teléfono por Wi-Fi o desde una tarjeta SD.",
+      "conditions": "Unidad blanca estándar. El kit extra de tinta y papel se vende por separado. El tachado es la referencia de B&H; cierre, impuestos y pago no verificados.",
+      "shipping_summary": "Envío gratis mostrado para Atlanta, Georgia. Envío a Corea del Sur sin verificar."
+    },
+    "fr": {
+      "product": "Imprimante photo Canon SELPHY CP1500 · blanche",
+      "summary": "Imprime des photos de 10×15 cm depuis un téléphone en Wi-Fi ou une carte SD.",
+      "purpose": "Imprime des photos de 10×15 cm depuis un téléphone en Wi-Fi ou une carte SD.",
+      "conditions": "Modèle blanc standard. Le kit papier et encre supplémentaire est vendu séparément. Le prix barré est la référence de B&H ; fin, taxes et paiement non vérifiés.",
+      "shipping_summary": "Livraison gratuite affichée pour Atlanta, en Géorgie. Livraison en Corée du Sud non vérifiée."
+    }
   }
 }
