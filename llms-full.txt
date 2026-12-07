@@ -1291,8 +1291,8 @@ Discounts and historical-low claims are not established by this export.
 ### Logitech G304 LIGHTSPEED · Black
 Seller: Logitech G Gaming Store Korea
 Product URL: https://www.logitech-gamingstore.com/shop/list/item/index?no=20
-Product-link review: 2026-11-24T09:50:55Z (not a stock check)
-Recorded price: 34900 KRW. Seller price observation dated 2026-11-24T09:50:55Z.
+Product-link review: 2026-12-07T07:16:54Z (not a stock check)
+Recorded price: 35900 KRW. Seller price observation dated 2026-12-07T07:16:54Z.
 Delivery / activation countries with evidence: KR.
 Discounts and historical-low claims are not established by this export.
 
@@ -1467,8 +1467,8 @@ Discounts and historical-low claims are not established by this export.
 ### DeskRest · 1 Mac lifetime
 Seller: DeskRest
 Product URL: https://deskrest.com/pricing/
-Product-link review: 2026-11-21T23:26:04Z (not a stock check)
-Recorded price: 5 USD. Seller price observation dated 2026-11-21T23:26:04Z.
+Product-link review: 2026-12-07T06:16:00Z (not a stock check)
+Recorded price: 5 USD. Seller price observation dated 2026-12-07T06:16:00Z.
 Delivery / activation countries with evidence: unverified.
 Discounts and historical-low claims are not established by this export.
 
@@ -1736,22 +1736,6 @@ Recorded price: 12 USD. Seller price observation dated 2026-11-16T17:06:12.38061
 Delivery / activation countries with evidence: unverified.
 Discounts and historical-low claims are not established by this export.
 
-### ElevenLabs Creator · first 12 months
-Seller: ElevenLabs
-Product URL: https://join.elevenlabs.io/bfcm
-Product-link review: 2026-11-16T21:37:12.079241+00:00 (not a stock check)
-Recorded price: 99 USD. Seller price observation dated 2026-11-16T21:37:12.079241+00:00.
-Delivery / activation countries with evidence: unverified.
-Discounts and historical-low claims are not established by this export.
-
-### Plerdy Startup · first year
-Seller: Plerdy
-Product URL: https://www.plerdy.com/black-friday/
-Product-link review: 2026-11-17T00:09:11.411167+00:00 (not a stock check)
-Recorded price: 126 USD. Seller price observation dated 2026-11-17T00:09:11.411167+00:00.
-Delivery / activation countries with evidence: unverified.
-Discounts and historical-low claims are not established by this export.
-
 ### Koofr · 1 TB · 1 year
 Seller: Koofr
 Product URL: https://koofr.eu/black-friday/
@@ -1760,5 +1744,13 @@ Recorded price: 44.26 EUR. Seller price observation dated 2026-11-18T03:58:19.73
 Delivery / activation countries with evidence: unverified.
 Discounts and historical-low claims are not established by this export.
 
+### MailerLite Power · up to 500 subscribers
+Seller: MailerLite
+Product URL: https://www.mailerlite.com/black-friday-deal
+Product-link review: 2026-12-07T11:07:56Z (not a stock check)
+Recorded price: 270 USD. Seller price observation dated 2026-12-07T11:07:56Z.
+Delivery / activation countries with evidence: unverified.
+Discounts and historical-low claims are not established by this export.
+
 18 held source records are omitted from this export; their purchase links are not verified.
-5 ended offers are omitted from this export.
+7 ended offers are omitted from this export.
