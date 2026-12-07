@@ -16,4 +16,17 @@ class EveryProductVisualTest(unittest.TestCase):
     self.assertNotIn('<pre',card)
    for card in candidate_cards(lang):
     self.assertIn('<svg',card); self.assertRegex(card,r'class="product-summary">[^<]+</p>')
-  self.assertEqual(len(rows)+len(load_candidates()),90)
+  self.assertEqual(len(rows)+len(load_candidates()),91)
+
+ def test_steam_kr_deep_rock_uses_verified_base_game_price_and_media(self):
+  rows=json.loads(Path('data/deals.json').read_text())['feed']
+  d=next(x for x in rows if x['id']=='deep-rock-galactic-steam-kr')
+  self.assertTrue(publishable_link(d))
+  self.assertEqual(d['price'],9600)
+  self.assertEqual(d['price_review']['seller_reference']['reference_price'],32000)
+  self.assertEqual(d['campaign_end_date'],'2026-12-17')
+  self.assertEqual(d['purchase_eligibility']['countries_confirmed'],[])
+  tr=json.loads(Path('data/deal_localizations.json').read_text())
+  for lang in site_i18n.LANGS:
+   page=site_i18n.catalogue(lang,[d],tr)
+   self.assertIn('/assets/deals/deep-rock-galactic-press.webp',page)

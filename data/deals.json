@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:26:56Z",
+  "generated_at": "2026-12-07T12:47:00Z",
   "site": {
     "name": "DevTeardown KR",
     "url": "https://devteardown.com/ko/",
@@ -7,6 +7,127 @@
   },
   "disclosure": "제휴 여부는 각 상품 기록을 확인하세요. 복구한 한국 상품 3건은 제휴 추적 없는 판매자 직접 링크이며, 보류 기록은 현재 판매 조건을 검증하지 못했습니다.",
   "feed": [
+    {
+      "id": "deep-rock-galactic-steam-kr",
+      "region": "kr",
+      "target": "ko",
+      "category": "gaming",
+      "category_label": "Gaming",
+      "title_raw": "Deep Rock Galactic · Steam base game",
+      "product": "Deep Rock Galactic · Steam base game",
+      "store": "Steam (Korea)",
+      "storefront_country": "KR",
+      "price": 9600,
+      "currency": "KRW",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-07",
+      "published_at": null,
+      "expires_at": null,
+      "campaign_end_date": "2026-12-17",
+      "price_source": "retailer_product_page",
+      "price_variant": "Steam app 548430 · base game · Korean storefront",
+      "shipping": "Digital download through Steam; no shipping charge.",
+      "briefing": [
+        "The Korean Steam storefront shows KRW 9,600 vs its regular price of KRW 32,000, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+      ],
+      "source": {
+        "url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+        "label": "Steam Korea · app 548430"
+      },
+      "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+      "link": {
+        "url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+        "tracked": false,
+        "label": "View actual product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-07T12:47:00Z",
+        "url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+        "product_match": true,
+        "evidence": "The Korean Steam storefront shows KRW 9,600 vs its regular price of KRW 32,000, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+      },
+      "price_review": {
+        "id": "deep-rock-galactic-steam-kr",
+        "product": "Deep Rock Galactic · Steam base game",
+        "seller_url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+        "recorded_price": 9600,
+        "verified_price": 9600,
+        "currency": "KRW",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-07T12:47:00Z",
+        "evidence": [
+          {
+            "url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+            "observed_at": "2026-12-07T12:47:00Z",
+            "result": "The Korean Steam storefront shows KRW 9,600 vs its regular price of KRW 32,000, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+          }
+        ],
+        "limitations": [
+          "Exact cutoff time and checkout unverified. Seller comparison does not establish an all-time low."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "deep-rock-galactic-steam-kr",
+          "variant": "Steam app 548430 · base game · Korean storefront",
+          "currency": "KRW",
+          "source_url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 9600,
+          "reference_price": 32000,
+          "current_checked_at": "2026-12-07T12:47:00Z",
+          "reference_observed_at": "2026-12-07T12:47:00Z",
+          "evidence": "The Korean Steam storefront shows KRW 9,600 vs its regular price of KRW 32,000, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-07T12:47:00Z",
+        "price": 9600,
+        "currency": "KRW",
+        "source_url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+        "evidence": "The Korean Steam storefront shows KRW 9,600 vs its regular price of KRW 32,000, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+      },
+      "country_targeting": {
+        "countries": [
+          "KR"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "digital",
+        "reviewed_at": "2026-12-07T12:47:00Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [],
+        "status": "activation_unverified",
+        "delivery": "Digital download through Steam; no shipping charge.",
+        "activation": "Steam account required; Korean interface and subtitles supported. Account-specific purchase eligibility not tested.",
+        "payment": "Korean storefront price, not final checkout.",
+        "tax": "Final checkout not tested.",
+        "returns": "Subject to Steam refund policy.",
+        "evidence_url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+        "checked_at": "2026-12-07"
+      },
+      "image": {
+        "path": "/assets/deals/deep-rock-galactic-press.webp",
+        "kind": "official_product_ui",
+        "alt": "Official Deep Rock Galactic gameplay screenshot: space miners with equipment in a pink crystal cave.",
+        "credit": "Ghost Ship Games · public press kit",
+        "credit_url": "https://www.deeprockgalactic.com/press-kits",
+        "source_page": "https://www.deeprockgalactic.com/press-kits",
+        "source_url": "https://drive.google.com/drive/folders/1Q4EZtwzpyRT5eOHTJwYx3czvple0dkSh",
+        "rights_basis": "Developer-designated public press kit, Screenshots/DRG_Screenshot_001.png, for editorial coverage of the depicted game. Not a general open license.",
+        "processing": "Resized proportionally to 960×540 and encoded as WebP; no crop or generated elements.",
+        "source_sha256": "eb359eb7178cc59322c43969b8d197f071f8908c2352a38c708a8b24eb2c3d42",
+        "sha256": "abc32905ca549d2b89fc2ad39f60f185878b4efdfbb607543841800203fc86ef",
+        "width": 960,
+        "height": 540,
+        "checked_at": "2026-12-07T12:47:00Z"
+      }
+    },
     {
       "id": "logitech-c920-pro-hd-kr-compuzone",
       "region": "kr",
@@ -7554,6 +7675,127 @@
       "label": "Gaming",
       "items": [
         {
+          "id": "deep-rock-galactic-steam-kr",
+          "region": "kr",
+          "target": "ko",
+          "category": "gaming",
+          "category_label": "Gaming",
+          "title_raw": "Deep Rock Galactic · Steam base game",
+          "product": "Deep Rock Galactic · Steam base game",
+          "store": "Steam (Korea)",
+          "storefront_country": "KR",
+          "price": 9600,
+          "currency": "KRW",
+          "original_price": null,
+          "discount_pct": null,
+          "checked_date": "2026-12-07",
+          "published_at": null,
+          "expires_at": null,
+          "campaign_end_date": "2026-12-17",
+          "price_source": "retailer_product_page",
+          "price_variant": "Steam app 548430 · base game · Korean storefront",
+          "shipping": "Digital download through Steam; no shipping charge.",
+          "briefing": [
+            "The Korean Steam storefront shows KRW 9,600 vs its regular price of KRW 32,000, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+          ],
+          "source": {
+            "url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+            "label": "Steam Korea · app 548430"
+          },
+          "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+          "link": {
+            "url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+            "tracked": false,
+            "label": "View actual product",
+            "label_kind": "retailer"
+          },
+          "link_review": {
+            "status": "verified_detail",
+            "checked_at": "2026-12-07T12:47:00Z",
+            "url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+            "product_match": true,
+            "evidence": "The Korean Steam storefront shows KRW 9,600 vs its regular price of KRW 32,000, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+          },
+          "price_review": {
+            "id": "deep-rock-galactic-steam-kr",
+            "product": "Deep Rock Galactic · Steam base game",
+            "seller_url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+            "recorded_price": 9600,
+            "verified_price": 9600,
+            "currency": "KRW",
+            "price_status": "seller_page_display_confirmed",
+            "deal_status": "comparison_unverified",
+            "review_completed_at": "2026-12-07T12:47:00Z",
+            "evidence": [
+              {
+                "url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+                "observed_at": "2026-12-07T12:47:00Z",
+                "result": "The Korean Steam storefront shows KRW 9,600 vs its regular price of KRW 32,000, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+              }
+            ],
+            "limitations": [
+              "Exact cutoff time and checkout unverified. Seller comparison does not establish an all-time low."
+            ],
+            "seller_reference": {
+              "kind": "seller_displayed_compare",
+              "product_id": "deep-rock-galactic-steam-kr",
+              "variant": "Steam app 548430 · base game · Korean storefront",
+              "currency": "KRW",
+              "source_url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+              "same_terms": true,
+              "unconditional": true,
+              "current_price": 9600,
+              "reference_price": 32000,
+              "current_checked_at": "2026-12-07T12:47:00Z",
+              "reference_observed_at": "2026-12-07T12:47:00Z",
+              "evidence": "The Korean Steam storefront shows KRW 9,600 vs its regular price of KRW 32,000, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+            }
+          },
+          "latest_offer_check": {
+            "status": "purchase_ui_observed",
+            "observed_at": "2026-12-07T12:47:00Z",
+            "price": 9600,
+            "currency": "KRW",
+            "source_url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+            "evidence": "The Korean Steam storefront shows KRW 9,600 vs its regular price of KRW 32,000, with Add to Cart for the base game. The displayed offer ends December 17, 2026; no cutoff time was shown. No order or account eligibility test."
+          },
+          "country_targeting": {
+            "countries": [
+              "KR"
+            ],
+            "basis": "reviewed_seller_audience",
+            "fulfilment": "digital",
+            "reviewed_at": "2026-12-07T12:47:00Z"
+          },
+          "purchase_eligibility": {
+            "countries_confirmed": [],
+            "status": "activation_unverified",
+            "delivery": "Digital download through Steam; no shipping charge.",
+            "activation": "Steam account required; Korean interface and subtitles supported. Account-specific purchase eligibility not tested.",
+            "payment": "Korean storefront price, not final checkout.",
+            "tax": "Final checkout not tested.",
+            "returns": "Subject to Steam refund policy.",
+            "evidence_url": "https://store.steampowered.com/app/548430/?cc=kr&l=koreana",
+            "checked_at": "2026-12-07"
+          },
+          "image": {
+            "path": "/assets/deals/deep-rock-galactic-press.webp",
+            "kind": "official_product_ui",
+            "alt": "Official Deep Rock Galactic gameplay screenshot: space miners with equipment in a pink crystal cave.",
+            "credit": "Ghost Ship Games · public press kit",
+            "credit_url": "https://www.deeprockgalactic.com/press-kits",
+            "source_page": "https://www.deeprockgalactic.com/press-kits",
+            "source_url": "https://drive.google.com/drive/folders/1Q4EZtwzpyRT5eOHTJwYx3czvple0dkSh",
+            "rights_basis": "Developer-designated public press kit, Screenshots/DRG_Screenshot_001.png, for editorial coverage of the depicted game. Not a general open license.",
+            "processing": "Resized proportionally to 960×540 and encoded as WebP; no crop or generated elements.",
+            "source_sha256": "eb359eb7178cc59322c43969b8d197f071f8908c2352a38c708a8b24eb2c3d42",
+            "sha256": "abc32905ca549d2b89fc2ad39f60f185878b4efdfbb607543841800203fc86ef",
+            "width": 960,
+            "height": 540,
+            "checked_at": "2026-12-07T12:47:00Z"
+          }
+        },
+        {
           "id": "my-little-puppy-steam-kr",
           "region": "kr",
           "target": "ko",
@@ -7920,10 +8162,10 @@
     "label": "쿠팡 골드박스 — 매일 오전 7시 특가"
   },
   "stats": {
-    "feed": 41,
+    "feed": 42,
     "tracked_links": 0,
     "search_fallback": 0,
-    "verified_product_links": 23,
+    "verified_product_links": 24,
     "held_product_links": 18,
     "historical_tracked_links": 14
   }

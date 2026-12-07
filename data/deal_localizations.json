@@ -3263,5 +3263,49 @@
       "conditions": "Prix affiché sans coupon pour une unité vendue en Corée. Le prix barré est la référence du vendeur, pas un record historique. Stock, paiement et durée non vérifiés.",
       "shipping_summary": "Livraison standard gratuite en Corée du Sud ; conditions variables en zone isolée."
     }
+  },
+  "deep-rock-galactic-steam-kr": {
+    "en": {
+      "product": "Deep Rock Galactic · Steam base game",
+      "summary": "A co-op game for one to four players. Explore caves, mine minerals and fight alien creatures.",
+      "purpose": "A co-op game for one to four players. Explore caves, mine minerals and fight alien creatures.",
+      "conditions": "The price is for the base game on Steam Korea, not a bundle or DLC. The store lists December 17, 2026 as the end date, without a time. Requires Steam; checkout not tested.",
+      "shipping_summary": "Digital download through Steam."
+    },
+    "ko": {
+      "product": "딥 락 갤럭틱 · 스팀 본편",
+      "summary": "최대 4명이 광부가 되어 동굴에서 광물을 캐고 외계 생물에 맞서는 협동 게임이에요. 한국어 인터페이스와 자막을 지원해요.",
+      "purpose": "최대 4명이 광부가 되어 동굴에서 광물을 캐고 외계 생물에 맞서는 협동 게임이에요. 한국어 인터페이스와 자막을 지원해요.",
+      "conditions": "한국 스팀 본편 1개 기준으로, DLC는 포함되지 않아요. 판매처 기준 12월 17일까지이며 정확한 종료 시각은 미표시예요. 스팀 계정이 필요하고 실제 결제는 확인하지 않았어요.",
+      "shipping_summary": "스팀에서 다운로드해요. 배송비는 없어요."
+    },
+    "zh": {
+      "product": "深岩银河 · Steam 本体",
+      "summary": "一至四人合作探索洞穴、采矿并抵御外星生物。",
+      "purpose": "一至四人合作探索洞穴、采矿并抵御外星生物。",
+      "conditions": "价格为 Steam 韩国区游戏本体，不含 DLC。商店显示活动至 2026 年 12 月 17 日，未注明时间。需要 Steam 账号，未测试结账。",
+      "shipping_summary": "通过 Steam 数字下载。"
+    },
+    "ja": {
+      "product": "Deep Rock Galactic · Steam 本編",
+      "summary": "最大4人で洞窟を探検し、鉱石を掘って異星生物と戦う協力ゲーム。",
+      "purpose": "最大4人で洞窟を探検し、鉱石を掘って異星生物と戦う協力ゲーム。",
+      "conditions": "韓国Steamの本編のみで、DLCは含みません。表示期限は2026年12月17日で、時刻は不明です。Steamアカウントが必要で、決済は未確認です。",
+      "shipping_summary": "Steamでダウンロード。"
+    },
+    "es": {
+      "product": "Deep Rock Galactic · juego base en Steam",
+      "summary": "Juego cooperativo de uno a cuatro jugadores para explorar cuevas, extraer minerales y combatir criaturas alienígenas.",
+      "purpose": "Juego cooperativo de uno a cuatro jugadores para explorar cuevas, extraer minerales y combatir criaturas alienígenas.",
+      "conditions": "Precio del juego base, sin DLC, en Steam Corea. La oferta indica el 17 de diciembre de 2026 sin hora de cierre. Requiere cuenta de Steam; no se probó el pago.",
+      "shipping_summary": "Descarga digital en Steam."
+    },
+    "fr": {
+      "product": "Deep Rock Galactic · jeu de base sur Steam",
+      "summary": "Jeu coopératif de un à quatre joueurs : explorez des grottes, extrayez des minerais et affrontez des créatures extraterrestres.",
+      "purpose": "Jeu coopératif de un à quatre joueurs : explorez des grottes, extrayez des minerais et affrontez des créatures extraterrestres.",
+      "conditions": "Prix du jeu de base sans DLC sur Steam Corée. La boutique indique le 17 décembre 2026 sans préciser l’heure. Compte Steam requis ; paiement non testé.",
+      "shipping_summary": "Téléchargement sur Steam."
+    }
   }
 }
