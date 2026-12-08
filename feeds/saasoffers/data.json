@@ -1,8 +1,8 @@
 {
   "source": "SaaSOffers",
   "policy_url": "https://saasoffers.tech/ai",
-  "collected_at": "2026-12-08T01:56:31.465145+00:00",
-  "source_generated_at": "2026-12-07T23:56:12.886Z",
+  "collected_at": "2026-12-08T18:16:36.690396+00:00",
+  "source_generated_at": "2026-12-08T18:16:36.499Z",
   "count": 138,
   "offers": [
     {
@@ -1101,21 +1101,6 @@
       "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
     },
     {
-      "slug": "zoominfo",
-      "url": "https://saasoffers.tech/offers/zoominfo",
-      "name": "ZoomInfo",
-      "provider": "ZoomInfo",
-      "category": "Sales & CRM",
-      "summary": "B2B data platform for sales and marketing intelligence with contact databases.",
-      "value": "14-day free trial",
-      "who_qualifies": null,
-      "expiry": null,
-      "last_verified": null,
-      "official_url": null,
-      "caveats": "Source lists free access to this offer, not unconditional free software. Eligibility and current merchant terms must be checked. Country availability is not independently verified; any regional claim in the eligibility text is source-reported.",
-      "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
-    },
-    {
       "slug": "freshbooks",
       "url": "https://saasoffers.tech/offers/freshbooks",
       "name": "Freshbooks",
@@ -1723,6 +1708,21 @@
       "category": "AI & Data",
       "summary": "Open-source LLM application development platform for building AI workflows and chatbots.",
       "value": "Free Plan",
+      "who_qualifies": null,
+      "expiry": null,
+      "last_verified": null,
+      "official_url": null,
+      "caveats": "Source lists free access to this offer, not unconditional free software. Eligibility and current merchant terms must be checked. Country availability is not independently verified; any regional claim in the eligibility text is source-reported.",
+      "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
+    },
+    {
+      "slug": "zoominfo",
+      "url": "https://saasoffers.tech/offers/zoominfo",
+      "name": "ZoomInfo",
+      "provider": "ZoomInfo",
+      "category": "Sales & CRM",
+      "summary": "B2B data platform for sales and marketing intelligence with contact databases.",
+      "value": "14-day free trial",
       "who_qualifies": null,
       "expiry": null,
       "last_verified": null,
