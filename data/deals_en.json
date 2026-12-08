@@ -1,11 +1,141 @@
 {
-  "generated_at": "2026-12-08T01:56:00Z",
+  "generated_at": "2026-12-08T02:46:00Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "logitech-g502-hero-black-us-bh",
+      "region": "global",
+      "target": "en",
+      "category": "keyboard-mouse",
+      "category_label": "Keyboards & mice",
+      "title_raw": "Logitech G502 HERO wired mouse · Black",
+      "product": "Logitech G502 HERO wired mouse · Black",
+      "store": "B&H",
+      "storefront_country": "US",
+      "price": 39.99,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-08",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "Logitech G502 HERO · 910-005469 · black · mouse only · new · B&H #1442781",
+      "shipping": "Delivery shown for Atlanta, GA. Shipping cost and Korea delivery were not verified.",
+      "briefing": [
+        "B&H product #1442781, model 910-005469 (new, black, wired, mouse only): in stock at USD 39.99 with seller comparison USD 69.99 and delivery to Atlanta, GA. No coupon required. Shipping fee, final tax, Korea delivery and promotion end unverified."
+      ],
+      "source": {
+        "url": "https://www.bhphotovideo.com/c/product/1442781-REG/logitech_910005469_g502_hero_gaming_mouse.html",
+        "label": "B&H exact product detail #1442781"
+      },
+      "disclosure": "Untracked seller link; seller comparison is not historical price.",
+      "link": {
+        "url": "https://www.bhphotovideo.com/c/product/1442781-REG/logitech_910005469_g502_hero_gaming_mouse.html",
+        "tracked": false,
+        "label": "View product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "url": "https://www.bhphotovideo.com/c/product/1442781-REG/logitech_910005469_g502_hero_gaming_mouse.html",
+        "product_match": true,
+        "checked_at": "2026-12-08T02:46:00Z",
+        "evidence": "B&H product #1442781, model 910-005469 (new, black, wired, mouse only): in stock at USD 39.99 with seller comparison USD 69.99 and delivery to Atlanta, GA. No coupon required. Shipping fee, final tax, Korea delivery and promotion end unverified."
+      },
+      "price_review": {
+        "id": "logitech-g502-hero-black-us-bh",
+        "product": "Logitech G502 HERO wired mouse · Black",
+        "seller_url": "https://www.bhphotovideo.com/c/product/1442781-REG/logitech_910005469_g502_hero_gaming_mouse.html",
+        "recorded_price": 39.99,
+        "verified_price": 39.99,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-08T02:46:00Z",
+        "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1442781-REG/logitech_910005469_g502_hero_gaming_mouse.html",
+            "observed_at": "2026-12-08T02:46:00Z",
+            "result": "B&H product #1442781, model 910-005469 (new, black, wired, mouse only): in stock at USD 39.99 with seller comparison USD 69.99 and delivery to Atlanta, GA. No coupon required. Shipping fee, final tax, Korea delivery and promotion end unverified."
+          },
+          {
+            "url": "https://www.bestbuy.com/product/-/J7H7ZYXCX4",
+            "observed_at": "2026-12-08T02:46:00Z",
+            "result": "Best Buy SKU 6265133 showed new black 910-005469 at USD 37.99, before delivery charges or tax. Address-specific availability and landed price unverified."
+          }
+        ],
+        "limitations": [
+          "Seller comparison is not an independent prior price. No order placed."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "logitech-g502-hero-black-us-bh",
+          "variant": "Logitech G502 HERO · 910-005469 · black · mouse only · new · B&H #1442781",
+          "currency": "USD",
+          "source_url": "https://www.bhphotovideo.com/c/product/1442781-REG/logitech_910005469_g502_hero_gaming_mouse.html",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 39.99,
+          "reference_price": 69.99,
+          "current_checked_at": "2026-12-08T02:46:00Z",
+          "reference_observed_at": "2026-12-08T02:46:00Z",
+          "evidence": "B&H product #1442781, model 910-005469 (new, black, wired, mouse only): in stock at USD 39.99 with seller comparison USD 69.99 and delivery to Atlanta, GA. No coupon required. Shipping fee, final tax, Korea delivery and promotion end unverified."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-08T02:46:00Z",
+        "price": 39.99,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/1442781-REG/logitech_910005469_g502_hero_gaming_mouse.html",
+        "evidence": "B&H product #1442781, model 910-005469 (new, black, wired, mouse only): in stock at USD 39.99 with seller comparison USD 69.99 and delivery to Atlanta, GA. No coupon required. Shipping fee, final tax, Korea delivery and promotion end unverified."
+      },
+      "country_targeting": {
+        "countries": [
+          "US"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-08T02:46:00Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "Delivery shown for Atlanta, GA. Shipping cost and Korea delivery were not verified.",
+        "activation": "Wired USB-A. Logitech G HUB is used for advanced button and profile setup.",
+        "payment": "Public sale price; no card or coupon required. No checkout performed.",
+        "tax": "Final checkout tax and total unverified.",
+        "returns": "B&H shows extended returns through February 1, 2027, subject to terms.",
+        "evidence_url": "https://www.bhphotovideo.com/c/product/1442781-REG/logitech_910005469_g502_hero_gaming_mouse.html",
+        "checked_at": "2026-12-08"
+      },
+      "image": {
+        "path": "/assets/deals/logitech-g502-hero-commons.webp",
+        "alt": "Black Logitech G502 HERO wired mouse with its thumb buttons visible.",
+        "kind": "licensed_product_photo",
+        "credit": "Panthermail / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Logitech_G502_Hero.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Logitech_G502_Hero.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Logitech_G502_Hero.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rights_basis": "Photographer’s own work, licensed CC BY-SA 4.0. This derivative retains the same license.",
+        "processing": "Resized and converted to WebP; metadata omitted. No crop.",
+        "source_sha1": "06427d7792eee8f66051ec448fb0a81ed0c8d2d2",
+        "source_sha256": "0425709a02f8fc5e4e9e9a99b0d191e8f5f6824db162badeede27a9b77b257e4",
+        "sha256": "5122d52a4bae26ef983a5099981b340cb67347919449e824b2e9ca83c79d8ae8",
+        "width": 900,
+        "height": 506,
+        "checked_at": "2026-12-08T02:46:00Z"
+      }
+    },
     {
       "id": "akg-k240-studio-us-bh",
       "region": "global",
@@ -10182,7 +10312,7 @@
     }
   },
   "stats": {
-    "feed": 51,
+    "feed": 52,
     "sources": 13
   }
 }

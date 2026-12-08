@@ -3703,5 +3703,49 @@
       "conditions": "Modèle neuf 2058X00130, différent du MKII. Fiche 3,5 mm et adaptateur 6,3 mm fournis. Le prix barré est la référence de B&H.",
       "shipping_summary": "B&H affichait la livraison gratuite à Ashburn, en Virginie. Taxes, livraison en Corée du Sud et fin de l’offre non vérifiées."
     }
+  },
+  "logitech-g502-hero-black-us-bh": {
+    "en": {
+      "product": "Logitech G502 HERO wired mouse · Black",
+      "summary": "A right-handed wired mouse with 11 programmable buttons, a wheel that can free-spin for long pages, and removable weights.",
+      "purpose": "A right-handed wired mouse with 11 programmable buttons, a wheel that can free-spin for long pages, and removable weights.",
+      "conditions": "New black 910-005469, mouse only. B&H’s crossed-out price is its own comparison. Best Buy displayed $37.99 for the same model; compare delivered totals.",
+      "shipping_summary": "B&H showed delivery to Atlanta, Georgia. Shipping cost, tax, delivery to Korea and offer end unverified."
+    },
+    "ko": {
+      "product": "로지텍 G502 HERO 유선 마우스 · 블랙",
+      "summary": "버튼 11개에 단축키를 지정할 수 있는 오른손용 유선 마우스예요. 휠을 풀어 긴 문서를 빠르게 넘기거나 추를 빼서 무게를 조절할 수 있어요.",
+      "purpose": "버튼 11개에 단축키를 지정할 수 있는 오른손용 유선 마우스예요. 휠을 풀어 긴 문서를 빠르게 넘기거나 추를 빼서 무게를 조절할 수 있어요.",
+      "conditions": "신품 910-005469 단품. 삭선은 B&H 비교가예요. Best Buy는 같은 모델을 $37.99로 표시했으니 배송비까지 비교해 보세요.",
+      "shipping_summary": "미국 조지아주 애틀랜타 배송이 표시됐어요. 배송비·세금·한국 직배송·종료일은 미확인이에요."
+    },
+    "zh": {
+      "product": "罗技 G502 HERO 有线鼠标 · 黑色",
+      "summary": "右手有线鼠标，配有 11 个可编程按键、可自由滚动的滚轮和可拆卸配重。",
+      "purpose": "右手有线鼠标，配有 11 个可编程按键、可自由滚动的滚轮和可拆卸配重。",
+      "conditions": "全新黑色 910-005469，仅鼠标。划线为 B&H 比较价。Best Buy 同型号标价 $37.99，建议比较含运费总价。",
+      "shipping_summary": "B&H 显示可送往美国佐治亚州亚特兰大。运费、税费、韩国直邮和截止时间未核实。"
+    },
+    "ja": {
+      "product": "ロジクール G502 HERO 有線マウス · ブラック",
+      "summary": "11個のボタンを割り当てられる右手用有線マウス。長いページを一気にスクロールでき、重りを外して重量を調整できます。",
+      "purpose": "11個のボタンを割り当てられる右手用有線マウス。長いページを一気にスクロールでき、重りを外して重量を調整できます。",
+      "conditions": "新品の黒 910-005469、本体のみ。取り消し線はB&Hの比較価格です。Best Buyでは同型番が$37.99。送料込みで比較してください。",
+      "shipping_summary": "米ジョージア州アトランタへの配送表示あり。送料、税金、韓国への直送、終了日は未確認です。"
+    },
+    "es": {
+      "product": "Ratón Logitech G502 HERO con cable · Negro",
+      "summary": "Ratón para diestros con 11 botones programables, rueda de giro libre para páginas largas y pesas extraíbles.",
+      "purpose": "Ratón para diestros con 11 botones programables, rueda de giro libre para páginas largas y pesas extraíbles.",
+      "conditions": "910-005469 negro y nuevo, solo ratón. El precio tachado es la referencia de B&H. Best Buy mostraba el mismo modelo a $37.99; compara los totales con envío.",
+      "shipping_summary": "B&H mostraba entrega en Atlanta, Georgia. Coste de envío, impuestos, entrega a Corea del Sur y fin de la oferta sin verificar."
+    },
+    "fr": {
+      "product": "Souris filaire Logitech G502 HERO · Noir",
+      "summary": "Souris pour droitiers avec 11 boutons programmables, une molette à défilement libre et des poids amovibles.",
+      "purpose": "Souris pour droitiers avec 11 boutons programmables, une molette à défilement libre et des poids amovibles.",
+      "conditions": "910-005469 neuf, noir, souris seule. Le prix barré est la référence de B&H. Best Buy affichait le même modèle à 37,99 $ ; comparez les totaux avec livraison.",
+      "shipping_summary": "B&H affichait une livraison à Atlanta, en Géorgie. Frais de port, taxes, livraison en Corée du Sud et fin de l’offre non vérifiés."
+    }
   }
 }

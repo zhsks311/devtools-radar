@@ -59,3 +59,5 @@ Retrieved 2026-11-10. These assets are used only to illustrate the corresponding
 - `jbl-clip-5-black-commons.webp`: [JBL Clip 5.jpg](https://commons.wikimedia.org/wiki/File:JBL_Clip_5.jpg) by Kyu3a, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Proportionally resized to 596×920, converted to WebP with EXIF removed. The derivative is under the same license. Packaging and included contents are not shown.
 
 - `akg-k240-studio-commons.webp`: [AKG K240 headphones.jpg](https://commons.wikimedia.org/wiki/File:AKG_K240_headphones.jpg) by Jud McCranie, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized proportionately and encoded as WebP; metadata removed. This derivative retains the same license.
+
+- `logitech-g502-hero-commons.webp`: [Logitech G502 Hero.jpg](https://commons.wikimedia.org/wiki/File:Logitech_G502_Hero.jpg) by Panthermail, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized proportionately and encoded as WebP; metadata removed. This derivative retains the same license.

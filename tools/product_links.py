@@ -77,6 +77,7 @@ def direct_product_url(url):
         return path == '/products/558472' and not query and not u.fragment
     if u.hostname == 'www.bhphotovideo.com':
         return path in {
+            '/c/product/1442781-reg/logitech_910005469_g502_hero_gaming_mouse.html',
             '/c/product/720488-reg/akg_2058z00130_k_240_studio_professional.html',
             '/c/product/1418029-reg/logitech_910_005280_g305_lightspeed_wireless_mouse.html',
             '/c/product/1808901-reg/jbl_jblclip5blkam_clip_5_portable_waterproof.html',
