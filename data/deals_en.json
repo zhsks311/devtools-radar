@@ -1,11 +1,121 @@
 {
-  "generated_at": "2026-12-08T02:46:00Z",
+  "generated_at": "2026-12-08T04:56:40Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "fardel-pro-lifetime-us-app-store",
+      "region": "global",
+      "target": "en",
+      "category": "software",
+      "category_label": "Software",
+      "title_raw": "Fardel Pro Lifetime · US App Store",
+      "product": "Fardel Pro Lifetime · US App Store",
+      "store": "Apple App Store US",
+      "storefront_country": "US",
+      "price": 39.99,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-08",
+      "published_at": null,
+      "expires_at": null,
+      "campaign_end_date": "2027-01-01",
+      "price_source": "retailer_product_page",
+      "price_variant": "Fardel Pro Lifetime · US App Store · iOS in-app purchase · one-time",
+      "shipping": "Digital in-app purchase",
+      "briefing": [
+        "The U.S. App Store lists Fardel Pro Lifetime at USD 39.99 as a separate in-app purchase, not the monthly or yearly subscription. No purchase performed.",
+        "The developer advertises US$79.99 regular, US$39.99 promotional, one payment and no code until January 1, 2027, with no exact cutoff or timezone stated. Local App Store prices vary."
+      ],
+      "source": {
+        "label": "US App Store · Fardel Pro Lifetime in-app purchase",
+        "url": "https://apps.apple.com/us/app/fardel-trip-planner/id6822024240"
+      },
+      "disclosure": "Independent editorial listing. Untracked App Store link; no purchase made.",
+      "link": {
+        "url": "https://apps.apple.com/us/app/fardel-trip-planner/id6822024240",
+        "tracked": false,
+        "label": "View Fardel on the App Store",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-08T04:56:40Z",
+        "url": "https://apps.apple.com/us/app/fardel-trip-planner/id6822024240",
+        "product_match": true,
+        "evidence": "The U.S. App Store lists Fardel Pro Lifetime at USD 39.99 as a separate in-app purchase, not the monthly or yearly subscription. No purchase performed."
+      },
+      "price_review": {
+        "id": "fardel-pro-lifetime-us-app-store",
+        "product": "Fardel Pro Lifetime · US App Store",
+        "seller_url": "https://apps.apple.com/us/app/fardel-trip-planner/id6822024240",
+        "recorded_price": 39.99,
+        "verified_price": 39.99,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-08T04:56:40Z",
+        "evidence": [
+          {
+            "url": "https://apps.apple.com/us/app/fardel-trip-planner/id6822024240",
+            "observed_at": "2026-12-08T04:56:40Z",
+            "result": "The U.S. App Store lists Fardel Pro Lifetime at USD 39.99 as a separate in-app purchase, not the monthly or yearly subscription. No purchase performed."
+          },
+          {
+            "url": "https://fardelapp.com/",
+            "observed_at": "2026-12-08T04:56:40Z",
+            "result": "The developer advertises US$79.99 regular, US$39.99 promotional, one payment and no code until January 1, 2027, with no exact cutoff or timezone stated. Local App Store prices vary."
+          }
+        ],
+        "limitations": [
+          "Developer regular price is an advertised comparison, not independent App Store price history.",
+          "The Korean App Store displayed KRW 66,000 for the Lifetime in-app purchase; a Korean reference price, checkout and final tax were not verified."
+        ],
+        "billing": {
+          "type": "one_time",
+          "initial_total": 39.99,
+          "currency": "USD",
+          "checkout_verified": false
+        }
+      },
+      "latest_offer_check": {
+        "status": "seller_text_observed",
+        "observed_at": "2026-12-08T04:56:40Z",
+        "price": 39.99,
+        "currency": "USD",
+        "source_url": "https://apps.apple.com/us/app/fardel-trip-planner/id6822024240",
+        "evidence": "The U.S. App Store lists Fardel Pro Lifetime at USD 39.99 as a separate in-app purchase, not the monthly or yearly subscription. No purchase performed."
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "verified_activation",
+        "delivery": "Digital in-app purchase.",
+        "activation": "The listed offer is for the US App Store. Fardel requires iOS 18 or later on iPhone.",
+        "payment": "Eligible Apple account for the US storefront required. Actual in-app purchase and the Korean price were not verified.",
+        "tax": "Final tax and total not tested.",
+        "returns": "Refunds are handled by Apple; not guaranteed.",
+        "evidence_url": "https://apps.apple.com/us/app/fardel-trip-planner/id6822024240",
+        "checked_at": "2026-12-08"
+      },
+      "image": {
+        "kind": "official_product_ui",
+        "path": "/assets/deals/fardel-trip-planner-press.webp",
+        "alt": "Fardel trip overview on iPhone, showing a day plan and packing checklist.",
+        "credit": "Fardel press kit",
+        "credit_url": "https://fardelapp.com/press/",
+        "source_page": "https://fardelapp.com/press/",
+        "source_url": "https://fardelapp.com/img/en/01-today-720.e4efcd64b9.webp",
+        "rights_basis": "Fardel advertises its official screenshots for articles on its About page and distributes this file in its press kit. Unmodified editorial illustration with an untracked link.",
+        "sha256": "e4efcd64b9e4c5aec37c226066647984fd1cb80215240db57b510e4bd814ea86",
+        "unmodified": true
+      }
+    },
     {
       "id": "logitech-g502-hero-black-us-bh",
       "region": "global",
@@ -10312,7 +10422,7 @@
     }
   },
   "stats": {
-    "feed": 52,
+    "feed": 53,
     "sources": 13
   }
 }

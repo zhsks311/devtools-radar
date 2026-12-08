@@ -3747,5 +3747,49 @@
       "conditions": "910-005469 neuf, noir, souris seule. Le prix barré est la référence de B&H. Best Buy affichait le même modèle à 37,99 $ ; comparez les totaux avec livraison.",
       "shipping_summary": "B&H affichait une livraison à Atlanta, en Géorgie. Frais de port, taxes, livraison en Corée du Sud et fin de l’offre non vérifiés."
     }
+  },
+  "fardel-pro-lifetime-us-app-store": {
+    "en": {
+      "product": "Fardel Pro Lifetime · US App Store",
+      "summary": "An iPhone app that keeps your packing list, reservations, daily itinerary, and shared trip expenses in one place.",
+      "purpose": "An iPhone app that keeps your packing list, reservations, daily itinerary, and shared trip expenses in one place.",
+      "conditions": "One in-app payment. No code or subscription. Fardel lists $79.99 as its regular US price. Offer through January 1, 2027; cutoff time not published. iOS 18+.",
+      "shipping_summary": "For the US App Store. Korean price and final tax not verified."
+    },
+    "ko": {
+      "product": "Fardel Pro 평생 이용권 · 미국 앱스토어",
+      "summary": "아이폰에서 여행 준비물, 예약 내역, 날짜별 일정과 동행끼리 나눌 경비를 한곳에 정리하는 앱이에요.",
+      "purpose": "아이폰에서 여행 준비물, 예약 내역, 날짜별 일정과 동행끼리 나눌 경비를 한곳에 정리하는 앱이에요.",
+      "conditions": "앱에서 한 번 결제하면 돼요. 코드나 구독은 필요 없어요. 개발사 안내 미국 정상가 $79.99, 행사 2027년 1월 1일까지(종료 시각 미공개). iOS 18 이상.",
+      "shipping_summary": "미국 앱스토어 기준이에요. 한국 앱스토어에는 같은 평생 이용권이 66,000원으로 표시됐어요. 한국 정상가와 최종 결제는 미확인이에요."
+    },
+    "zh": {
+      "product": "Fardel Pro 终身版 · 美国 App Store",
+      "summary": "在 iPhone 上整理行李清单、预订、每日行程和同行者分摊的费用。",
+      "purpose": "在 iPhone 上整理行李清单、预订、每日行程和同行者分摊的费用。",
+      "conditions": "应用内一次付费，无需优惠码或订阅。开发者公布的美国常规价为 $79.99，优惠至 2027 年 1 月 1 日，未公布具体时间。需 iOS 18 或更新版本。",
+      "shipping_summary": "限美国 App Store 报价；韩国价格及最终税费未经核实。"
+    },
+    "ja": {
+      "product": "Fardel Pro 買い切り版 · 米国 App Store",
+      "summary": "iPhoneで持ち物リスト、予約、日ごとの予定、同行者との割り勘をまとめられます。",
+      "purpose": "iPhoneで持ち物リスト、予約、日ごとの予定、同行者との割り勘をまとめられます。",
+      "conditions": "アプリ内の買い切りです。コードや定期購入は不要。開発元の米国通常価格は$79.99。2027年1月1日まで、終了時刻は未公表。iOS 18以降。",
+      "shipping_summary": "米国App Storeの表示です。韓国価格・最終税額は未確認です。"
+    },
+    "es": {
+      "product": "Fardel Pro de por vida · App Store de EE. UU.",
+      "summary": "Organiza en el iPhone el equipaje, las reservas, el itinerario y los gastos compartidos del viaje.",
+      "purpose": "Organiza en el iPhone el equipaje, las reservas, el itinerario y los gastos compartidos del viaje.",
+      "conditions": "Un pago dentro de la app, sin código ni suscripción. El desarrollador indica $79.99 como precio normal en EE. UU. Oferta hasta el 1 de enero de 2027, sin hora publicada. iOS 18 o posterior.",
+      "shipping_summary": "Precio de la App Store de EE. UU.; precio en Corea e impuestos finales sin verificar."
+    },
+    "fr": {
+      "product": "Fardel Pro à vie · App Store américain",
+      "summary": "Sur iPhone, regroupe la liste des bagages, les réservations, le programme et les dépenses partagées du voyage.",
+      "purpose": "Sur iPhone, regroupe la liste des bagages, les réservations, le programme et les dépenses partagées du voyage.",
+      "conditions": "Un seul achat intégré, sans code ni abonnement. L’éditeur indique 79,99 $ comme prix habituel aux États-Unis. Offre jusqu’au 1er janvier 2027, heure non publiée. iOS 18 minimum.",
+      "shipping_summary": "Prix de l’App Store américain ; prix coréen et taxes finales non vérifiés."
+    }
   }
 }

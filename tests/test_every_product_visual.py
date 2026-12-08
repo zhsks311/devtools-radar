@@ -16,7 +16,7 @@ class EveryProductVisualTest(unittest.TestCase):
     self.assertNotIn('<pre',card)
    for card in candidate_cards(lang):
     self.assertIn('<svg',card); self.assertRegex(card,r'class="product-summary">[^<]+</p>')
-  self.assertEqual(len(rows)+len(load_candidates()),101)
+  self.assertEqual(len(rows)+len(load_candidates()),102)
 
  def test_steam_kr_deep_rock_uses_verified_base_game_price_and_media(self):
   rows=json.loads(Path('data/deals.json').read_text())['feed']
@@ -155,3 +155,18 @@ class EveryProductVisualTest(unittest.TestCase):
   for lang in site_i18n.LANGS:
    self.assertIn('910-005469',loc[d['id']][lang]['conditions'])
    self.assertIn(d['image']['path'],site_i18n.catalogue(lang,[d],loc))
+
+ def test_fardel_uses_us_lifetime_iap_and_official_screenshot(self):
+  from datetime import datetime, timezone
+  from tools.deal_availability import publication_deadline
+  from tools.deal_prices import seller_price_reference
+  d=next(x for x in json.loads(Path('data/deals_en.json').read_text())['feed'] if x['id']=='fardel-pro-lifetime-us-app-store')
+  self.assertTrue(publishable_link(d))
+  self.assertEqual(d['price'],39.99)
+  self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['US'])
+  self.assertIsNone(seller_price_reference(d,now=datetime(2026,12,8,5,tzinfo=timezone.utc)))
+  self.assertEqual(publication_deadline(d),datetime(2027,1,2,12,tzinfo=timezone.utc))
+  loc=json.loads(Path('data/deal_localizations.json').read_text())
+  for lang in site_i18n.LANGS:
+   self.assertIn(d['image']['path'],site_i18n.catalogue(lang,[d],loc))
+   self.assertIn('billing-unit',site_i18n.billing_label(d,lang))
