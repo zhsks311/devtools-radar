@@ -3835,5 +3835,49 @@
       "conditions": "PTK670K0A Medium neuve, édition 2025. À ne pas confondre avec la PTH660. Le prix barré est la référence de B&H. Sans code ; fin et taxes finales non vérifiées.",
       "shipping_summary": "Livraison gratuite affichée vers Atlanta. Envoi en Corée du Sud non vérifié. Vente et exportation exclues vers la Chine, Hong Kong, la Russie et le Venezuela."
     }
+  },
+  "sestava-pro-launch-us-app-store": {
+    "en": {
+      "product": "Sestava Pro · US App Store",
+      "summary": "An iPhone workout timer that calls out intervals and rests. Pro adds unlimited plans, progress stats and the Apple Watch app.",
+      "purpose": "An iPhone workout timer that calls out intervals and rests. Pro adds unlimited plans, progress stats and the Apple Watch app.",
+      "conditions": "Pay once in the app. US launch price through December 31; the developer says $7.99 from January 1. iOS 27+, or watchOS 27+ on Apple Watch.",
+      "shipping_summary": "US App Store. Korea lists ₩9,900 for Pro; no Korean future price verified."
+    },
+    "ko": {
+      "product": "Sestava Pro 운동 타이머 · 미국 앱스토어",
+      "summary": "운동과 휴식이 바뀔 때 음성으로 알려주는 아이폰 타이머예요. Pro는 운동 계획 수 제한을 풀고, 진행 통계와 애플워치 앱을 추가해요.",
+      "purpose": "운동과 휴식이 바뀔 때 음성으로 알려주는 아이폰 타이머예요. Pro는 운동 계획 수 제한을 풀고, 진행 통계와 애플워치 앱을 추가해요.",
+      "conditions": "앱에서 한 번 결제해요. 미국 출시가 12월 31일까지, 개발사 안내 1월 1일부터 $7.99예요. iOS 27 이상, 애플워치는 watchOS 27 이상이 필요해요.",
+      "shipping_summary": "미국 앱스토어 기준이에요. 한국 앱스토어는 Pro 9,900원으로 표시됐고 이후 한국 가격은 미확인이에요."
+    },
+    "zh": {
+      "product": "Sestava Pro 训练计时器 · 美国 App Store",
+      "summary": "在 iPhone 上用语音提示训练和休息。Pro 增加无限训练计划、进度统计及 Apple Watch 应用。",
+      "purpose": "在 iPhone 上用语音提示训练和休息。Pro 增加无限训练计划、进度统计及 Apple Watch 应用。",
+      "conditions": "应用内一次付费。美国首发价至 12 月 31 日；开发者公布 1 月 1 日起 $7.99。需 iOS 27 或更高版本，手表需 watchOS 27 或更高版本。",
+      "shipping_summary": "美国 App Store 价格。韩国商店显示 Pro 为 9,900 韩元，后续韩国价格未核实。"
+    },
+    "ja": {
+      "product": "Sestava Pro ワークアウトタイマー · 米国 App Store",
+      "summary": "運動と休憩の切り替えを音声で知らせるiPhoneタイマー。Proではプラン数の制限がなくなり、進捗統計とApple Watchアプリが使えます。",
+      "purpose": "運動と休憩の切り替えを音声で知らせるiPhoneタイマー。Proではプラン数の制限がなくなり、進捗統計とApple Watchアプリが使えます。",
+      "conditions": "アプリ内の買い切り。米国の発売記念価格は12月31日まで。開発元によると1月1日から$7.99。iOS 27以降、Apple WatchはwatchOS 27以降。",
+      "shipping_summary": "米国App Storeの価格。韓国はPro 9,900ウォン表示、今後の韓国価格は未確認です。"
+    },
+    "es": {
+      "product": "Sestava Pro · App Store de EE. UU.",
+      "summary": "Temporizador de entrenamiento para iPhone con avisos de voz. Pro añade planes sin límite, estadísticas y app para Apple Watch.",
+      "purpose": "Temporizador de entrenamiento para iPhone con avisos de voz. Pro añade planes sin límite, estadísticas y app para Apple Watch.",
+      "conditions": "Un pago dentro de la app. Precio de lanzamiento en EE. UU. hasta el 31 de diciembre; según el desarrollador, $7.99 desde el 1 de enero. Requiere iOS 27 o watchOS 27 en el reloj.",
+      "shipping_summary": "Precio de EE. UU. La tienda surcoreana muestra ₩9,900; no se ha verificado su precio futuro."
+    },
+    "fr": {
+      "product": "Sestava Pro · App Store américain",
+      "summary": "Minuteur d’entraînement sur iPhone avec annonces vocales. Pro ajoute les programmes illimités, les statistiques et l’app Apple Watch.",
+      "purpose": "Minuteur d’entraînement sur iPhone avec annonces vocales. Pro ajoute les programmes illimités, les statistiques et l’app Apple Watch.",
+      "conditions": "Un achat intégré unique. Prix de lancement américain jusqu’au 31 décembre, puis 7,99 $ à partir du 1er janvier selon l’éditeur. iOS 27 minimum ; watchOS 27 pour la montre.",
+      "shipping_summary": "Prix américain. L’App Store coréen affiche 9 900 ₩ ; son prix futur n’est pas confirmé."
+    }
   }
 }

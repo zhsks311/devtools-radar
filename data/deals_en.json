@@ -1,11 +1,126 @@
 {
-  "generated_at": "2026-12-08T07:18:13Z",
+  "generated_at": "2026-12-08T09:36:00Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "sestava-pro-launch-us-app-store",
+      "region": "global",
+      "target": "en",
+      "category": "software",
+      "category_label": "Software",
+      "title_raw": "Sestava Pro · US App Store",
+      "product": "Sestava Pro · US App Store",
+      "store": "Apple App Store US",
+      "storefront_country": "US",
+      "price": 5.99,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-08",
+      "published_at": null,
+      "expires_at": null,
+      "campaign_end_date": "2026-12-31",
+      "price_source": "retailer_product_page",
+      "price_variant": "Sestava Pro · US App Store · iPhone in-app purchase · one-time launch price",
+      "shipping": "Digital in-app purchase",
+      "briefing": [
+        "The US App Store lists Sestava Pro as a USD 5.99 one-time in-app purchase. No purchase performed.",
+        "The maker announces USD 5.99 through December 31, 2026, then USD 7.99 from January 1, 2027. The higher price is a planned future price, not a former price; no cutoff time or timezone published.",
+        "The Korean App Store lists the same Pro unlock at KRW 9,900. The Korean price after launch has not been verified."
+      ],
+      "source": {
+        "label": "US App Store · Sestava Pro in-app purchase",
+        "url": "https://apps.apple.com/us/app/sestava-interval-timer/id6816159221"
+      },
+      "disclosure": "Independent editorial listing. Untracked App Store link; no purchase made.",
+      "link": {
+        "url": "https://apps.apple.com/us/app/sestava-interval-timer/id6816159221",
+        "tracked": false,
+        "label": "View Sestava on the App Store",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-08T09:36:00Z",
+        "url": "https://apps.apple.com/us/app/sestava-interval-timer/id6816159221",
+        "product_match": true,
+        "evidence": "The US App Store lists Sestava Pro as a USD 5.99 one-time in-app purchase. No purchase performed."
+      },
+      "price_review": {
+        "id": "sestava-pro-launch-us-app-store",
+        "product": "Sestava Pro · US App Store",
+        "seller_url": "https://apps.apple.com/us/app/sestava-interval-timer/id6816159221",
+        "recorded_price": 5.99,
+        "verified_price": 5.99,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-08T09:36:00Z",
+        "evidence": [
+          {
+            "url": "https://apps.apple.com/us/app/sestava-interval-timer/id6816159221",
+            "observed_at": "2026-12-08T09:36:00Z",
+            "result": "The US App Store lists Sestava Pro as a USD 5.99 one-time in-app purchase. No purchase performed."
+          },
+          {
+            "url": "https://sestava.app/blog/sestava-1-0-launch/",
+            "observed_at": "2026-12-08T09:36:00Z",
+            "result": "The maker announces USD 5.99 through December 31, 2026, then USD 7.99 from January 1, 2027. The higher price is a planned future price, not a former price; no cutoff time or timezone published."
+          },
+          {
+            "url": "https://apps.apple.com/kr/app/sestava-interval-timer/id6816159221",
+            "observed_at": "2026-12-08T09:36:00Z",
+            "result": "The Korean App Store lists the same Pro unlock at KRW 9,900. The Korean price after launch has not been verified."
+          }
+        ],
+        "limitations": [
+          "USD 7.99 is a future advertised price rather than previous App Store price history.",
+          "Final checkout and tax not tested."
+        ],
+        "billing": {
+          "type": "one_time",
+          "initial_total": 5.99,
+          "currency": "USD",
+          "checkout_verified": false
+        }
+      },
+      "latest_offer_check": {
+        "status": "seller_text_observed",
+        "observed_at": "2026-12-08T09:36:00Z",
+        "price": 5.99,
+        "currency": "USD",
+        "source_url": "https://apps.apple.com/us/app/sestava-interval-timer/id6816159221",
+        "evidence": "The US App Store lists Sestava Pro as a USD 5.99 one-time in-app purchase. No purchase performed."
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "verified_activation",
+        "delivery": "Digital in-app purchase.",
+        "activation": "This price applies to the US App Store. Requires iOS 27 or later; Apple Watch app requires watchOS 27 or later.",
+        "payment": "US Apple storefront required for this price. Korea lists KRW 9,900 separately.",
+        "tax": "Final tax and total not tested.",
+        "returns": "Refunds are handled by Apple; not guaranteed.",
+        "evidence_url": "https://apps.apple.com/us/app/sestava-interval-timer/id6816159221",
+        "checked_at": "2026-12-08"
+      },
+      "image": {
+        "kind": "official_product_ui",
+        "path": "/assets/deals/sestava-pro-press.webp",
+        "alt": "Sestava on iPhone showing the interval timer and next exercise.",
+        "credit": "Sestava press kit",
+        "credit_url": "https://sestava.app/press/",
+        "source_page": "https://sestava.app/press/",
+        "source_url": "https://sestava.app/press/sestava-run.png",
+        "rights_basis": "The developer openly distributes this exact screenshot for press coverage. Editorial illustration with an untracked link; resized without cropping.",
+        "sha256": "fc0e5104361d345cc3bf049e6e2db8de272e81244bf545e27c8def79fdff27e9"
+      }
+    },
     {
       "id": "wacom-intuos-pro-medium-2025-us-bh",
       "region": "global",
@@ -10543,7 +10658,7 @@
     }
   },
   "stats": {
-    "feed": 54,
+    "feed": 55,
     "sources": 13
   }
 }

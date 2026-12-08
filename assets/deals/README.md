@@ -65,3 +65,5 @@ Retrieved 2026-11-10. These assets are used only to illustrate the corresponding
 - `fardel-trip-planner-press.webp`: [Fardel official press kit](https://fardelapp.com/press/), [original iPhone trip overview](https://fardelapp.com/img/en/01-today-720.e4efcd64b9.webp), bytes unchanged. [Fardel supplies these screenshots for articles](https://fardelapp.com/about/). Untracked editorial listing only.
 
 - `wacom-intuos-pro-medium-2025-press.webp`: [official Wacom Medium product photo](https://wacom.app.box.com/v/2025IntuosProPressKit/file/1767588260798), supplied in the [press kit linked by Wacom](https://www.prnewswire.com/news-releases/wacom-redesigns-its-flagship-intuos-pro-pen-tablet-to-deliver-an-exceptional-workflow-302374882.html). Editorial illustration only. Proportionately resized, no crop; converted to WebP with metadata removed.
+
+- `sestava-pro-press.webp`: [Sestava press kit](https://sestava.app/press/), [original iPhone screenshot](https://sestava.app/press/sestava-run.png). Proportionate resize, no crop; converted to WebP. Untracked editorial listing only.
