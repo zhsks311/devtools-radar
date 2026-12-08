@@ -16,7 +16,7 @@ class EveryProductVisualTest(unittest.TestCase):
     self.assertNotIn('<pre',card)
    for card in candidate_cards(lang):
     self.assertIn('<svg',card); self.assertRegex(card,r'class="product-summary">[^<]+</p>')
-  self.assertEqual(len(rows)+len(load_candidates()),99)
+  self.assertEqual(len(rows)+len(load_candidates()),100)
 
  def test_steam_kr_deep_rock_uses_verified_base_game_price_and_media(self):
   rows=json.loads(Path('data/deals.json').read_text())['feed']
@@ -130,4 +130,16 @@ class EveryProductVisualTest(unittest.TestCase):
   loc=json.loads(Path('data/deal_localizations.json').read_text())
   for lang in site_i18n.LANGS:
    self.assertIn('$49',loc[d['id']][lang]['shipping_summary'].replace('49 $','$49'))
+   self.assertIn(d['image']['path'],site_i18n.catalogue(lang,[d],loc))
+
+ def test_k240_studio_matches_reference_and_public_usa_delivery(self):
+  d=next(x for x in json.loads(Path('data/deals_en.json').read_text())['feed'] if x['id']=='akg-k240-studio-us-bh')
+  self.assertTrue(publishable_link(d))
+  self.assertEqual(d['price'],49)
+  self.assertEqual(d['price_review']['seller_reference']['reference_price'],89)
+  self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['US'])
+  self.assertEqual(d['image']['license'],'CC BY-SA 4.0')
+  loc=json.loads(Path('data/deal_localizations.json').read_text())
+  for lang in site_i18n.LANGS:
+   self.assertIn('2058X00130',loc[d['id']][lang]['conditions'])
    self.assertIn(d['image']['path'],site_i18n.catalogue(lang,[d],loc))

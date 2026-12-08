@@ -1,11 +1,136 @@
 {
-  "generated_at": "2026-12-08T00:26:55Z",
+  "generated_at": "2026-12-08T01:56:00Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "akg-k240-studio-us-bh",
+      "region": "global",
+      "target": "en",
+      "category": "hardware",
+      "category_label": "Hardware",
+      "title_raw": "AKG K240 Studio semi-open headphones",
+      "product": "AKG K240 Studio semi-open headphones",
+      "store": "B&H",
+      "storefront_country": "US",
+      "price": 49.0,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-08",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "AKG K240 Studio · 2058X00130 · black and gold · new · B&H #720488",
+      "shipping": "B&H showed free delivery to Ashburn, Virginia; other destinations and Korea delivery were not verified.",
+      "briefing": [
+        "B&H exact product 720488, AKK240STUDIO / 2058X00130 showed new stock, USD 49.00, seller comparison USD 89.00, and free delivery to Ashburn, VA. No coupon required for the listed price. Tax, Korea delivery and promotion end unverified."
+      ],
+      "source": {
+        "url": "https://www.bhphotovideo.com/c/product/720488-REG/AKG_2058Z00130_K_240_Studio_Professional.html",
+        "label": "B&H exact product detail #720488"
+      },
+      "disclosure": "Untracked seller link; seller comparison is not historical price.",
+      "link": {
+        "url": "https://www.bhphotovideo.com/c/product/720488-REG/AKG_2058Z00130_K_240_Studio_Professional.html",
+        "tracked": false,
+        "label": "View product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "url": "https://www.bhphotovideo.com/c/product/720488-REG/AKG_2058Z00130_K_240_Studio_Professional.html",
+        "product_match": true,
+        "checked_at": "2026-12-08T01:56:00Z",
+        "evidence": "B&H exact product 720488, AKK240STUDIO / 2058X00130 showed new stock, USD 49.00, seller comparison USD 89.00, and free delivery to Ashburn, VA. No coupon required for the listed price. Tax, Korea delivery and promotion end unverified."
+      },
+      "price_review": {
+        "id": "akg-k240-studio-us-bh",
+        "product": "AKG K240 Studio semi-open headphones",
+        "seller_url": "https://www.bhphotovideo.com/c/product/720488-REG/AKG_2058Z00130_K_240_Studio_Professional.html",
+        "recorded_price": 49,
+        "verified_price": 49,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-08T01:56:00Z",
+        "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/720488-REG/AKG_2058Z00130_K_240_Studio_Professional.html",
+            "observed_at": "2026-12-08T01:56:00Z",
+            "result": "B&H exact product 720488, AKK240STUDIO / 2058X00130 showed new stock, USD 49.00, seller comparison USD 89.00, and free delivery to Ashburn, VA. No coupon required for the listed price. Tax, Korea delivery and promotion end unverified."
+          }
+        ],
+        "limitations": [
+          "Seller comparison is not an independent prior price. No order placed."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "akg-k240-studio-us-bh",
+          "variant": "AKG K240 Studio · 2058X00130 · black and gold · new · B&H #720488",
+          "currency": "USD",
+          "source_url": "https://www.bhphotovideo.com/c/product/720488-REG/AKG_2058Z00130_K_240_Studio_Professional.html",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 49,
+          "reference_price": 89,
+          "current_checked_at": "2026-12-08T01:56:00Z",
+          "reference_observed_at": "2026-12-08T01:56:00Z",
+          "evidence": "B&H exact product 720488, AKK240STUDIO / 2058X00130 showed new stock, USD 49.00, seller comparison USD 89.00, and free delivery to Ashburn, VA. No coupon required for the listed price. Tax, Korea delivery and promotion end unverified."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-08T01:56:00Z",
+        "price": 49,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/720488-REG/AKG_2058Z00130_K_240_Studio_Professional.html",
+        "evidence": "B&H exact product 720488, AKK240STUDIO / 2058X00130 showed new stock, USD 49.00, seller comparison USD 89.00, and free delivery to Ashburn, VA. No coupon required for the listed price. Tax, Korea delivery and promotion end unverified."
+      },
+      "country_targeting": {
+        "countries": [
+          "US"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-08T01:56:00Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "B&H showed free delivery to Ashburn, Virginia; other destinations and Korea delivery were not verified.",
+        "activation": "Wired 3.5 mm stereo plug; screw-on 6.3 mm adapter included.",
+        "payment": "Public sale price; no card or coupon required. No checkout performed.",
+        "tax": "Final checkout tax and total unverified.",
+        "returns": "B&H shows extended returns through February 1, 2027, subject to terms.",
+        "evidence_url": "https://www.bhphotovideo.com/c/product/720488-REG/AKG_2058Z00130_K_240_Studio_Professional.html",
+        "checked_at": "2026-12-08"
+      },
+      "image": {
+        "path": "/assets/deals/akg-k240-studio-commons.webp",
+        "alt": "Black and gold AKG K240 Studio headphones with the model name visible.",
+        "kind": "licensed_product_photo",
+        "credit": "Jud McCranie / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:AKG_K240_headphones.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:AKG_K240_headphones.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/AKG_K240_headphones.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rights_basis": "Photographer’s own work, licensed CC BY-SA 4.0. This derivative retains the same license.",
+        "processing": "Resized and converted to WebP; metadata omitted. No crop.",
+        "source_sha1": "b57b94e303ab4d7b1bc592f7b1734981d20620ab",
+        "source_sha256": "230efc5e0fb397cc9f9e8faacb2a754f5affb43f10ae9629d9936a6b2a2985eb",
+        "sha256": "352692481a960f43d3fe88a0e0c9e6567dc4e620727761f6bb1ae1b82a288c25",
+        "width": 601,
+        "height": 900,
+        "checked_at": "2026-12-08T01:56:00Z"
+      }
+    },
     {
       "id": "logitech-g305-lightspeed-black-us-bh",
       "region": "global",
@@ -10057,7 +10182,7 @@
     }
   },
   "stats": {
-    "feed": 50,
+    "feed": 51,
     "sources": 13
   }
 }

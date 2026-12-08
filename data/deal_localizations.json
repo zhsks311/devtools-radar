@@ -3659,5 +3659,49 @@
       "conditions": "Noire 910-005280, sans Bluetooth. Le prix barré est la référence de B&H ; fin et montant final non vérifiés.",
       "shipping_summary": "Livraison affichée à Atlanta, gratuite uniquement sur les commandes de plus de 49 $ ; livraison en Corée du Sud non vérifiée."
     }
+  },
+  "akg-k240-studio-us-bh": {
+    "en": {
+      "product": "AKG K240 Studio semi-open headphones",
+      "summary": "Wired headphones for editing and mixing audio. The semi-open cups let sound escape, so they’re better for listening back than for recording next to a mic.",
+      "purpose": "Wired headphones for editing and mixing audio. The semi-open cups let sound escape, so they’re better for listening back than for recording next to a mic.",
+      "conditions": "New K240 Studio 2058X00130, not the MKII. 3.5 mm plug and 6.3 mm adapter included. The crossed-out price is B&H’s comparison, not price history.",
+      "shipping_summary": "B&H showed free delivery to Ashburn, VA. Tax, Korea delivery and offer end unverified."
+    },
+    "ko": {
+      "product": "AKG K240 Studio 세미오픈형 헤드폰",
+      "summary": "편집하거나 믹싱한 오디오를 확인하기 좋은 유선 헤드폰이에요. 소리가 밖으로 새는 구조라 마이크 옆에서 녹음할 때보다는 모니터링에 적합해요.",
+      "purpose": "편집하거나 믹싱한 오디오를 확인하기 좋은 유선 헤드폰이에요. 소리가 밖으로 새는 구조라 마이크 옆에서 녹음할 때보다는 모니터링에 적합해요.",
+      "conditions": "신품 2058X00130. MKII와 다른 모델이에요. 3.5mm 단자와 6.3mm 어댑터가 포함돼요. 삭선은 B&H 비교가예요.",
+      "shipping_summary": "미국 버지니아주 애슈번 기준 무료배송으로 표시됐어요. 한국 직배송·세금·행사 종료일은 미확인이에요."
+    },
+    "zh": {
+      "product": "AKG K240 Studio 半开放式监听耳机",
+      "summary": "适合剪辑、混音和回听的有线耳机。半开放式会漏音，不适合在麦克风旁录音时佩戴。",
+      "purpose": "适合剪辑、混音和回听的有线耳机。半开放式会漏音，不适合在麦克风旁录音时佩戴。",
+      "conditions": "全新 2058X00130，非 MKII。含 3.5 毫米插头与 6.3 毫米转接头。划线是 B&H 的比较价。",
+      "shipping_summary": "页面显示美国弗吉尼亚州阿什本免运费。税费、韩国直邮和截止时间未核实。"
+    },
+    "ja": {
+      "product": "AKG K240 Studio セミオープン型ヘッドホン",
+      "summary": "音声の編集やミックスの確認に向く有線ヘッドホンです。音漏れする構造のため、マイクのそばでの録音より再生確認に適しています。",
+      "purpose": "音声の編集やミックスの確認に向く有線ヘッドホンです。音漏れする構造のため、マイクのそばでの録音より再生確認に適しています。",
+      "conditions": "新品の2058X00130。MKIIとは別モデル。3.5 mmプラグと6.3 mm変換アダプター付き。取り消し線はB&Hの比較価格です。",
+      "shipping_summary": "米バージニア州アッシュバーン向けは送料無料表示。税金、韓国への直送、終了日は未確認です。"
+    },
+    "es": {
+      "product": "Auriculares semiabiertos AKG K240 Studio",
+      "summary": "Auriculares con cable para revisar ediciones y mezclas. Las copas semiabiertas dejan escapar sonido, por lo que son más adecuados para escuchar que para grabar junto a un micrófono.",
+      "purpose": "Auriculares con cable para revisar ediciones y mezclas. Las copas semiabiertas dejan escapar sonido, por lo que son más adecuados para escuchar que para grabar junto a un micrófono.",
+      "conditions": "Modelo nuevo 2058X00130, no MKII. Incluye conector de 3,5 mm y adaptador de 6,3 mm. El precio tachado es la referencia de B&H.",
+      "shipping_summary": "B&H mostraba envío gratis a Ashburn, Virginia. Impuestos, entrega a Corea del Sur y fin de la oferta sin verificar."
+    },
+    "fr": {
+      "product": "Casque semi-ouvert AKG K240 Studio",
+      "summary": "Casque filaire pour le montage et le mixage audio. Les coques semi-ouvertes laissent filtrer le son : mieux vaut l’utiliser pour contrôler un mix que pour enregistrer près d’un micro.",
+      "purpose": "Casque filaire pour le montage et le mixage audio. Les coques semi-ouvertes laissent filtrer le son : mieux vaut l’utiliser pour contrôler un mix que pour enregistrer près d’un micro.",
+      "conditions": "Modèle neuf 2058X00130, différent du MKII. Fiche 3,5 mm et adaptateur 6,3 mm fournis. Le prix barré est la référence de B&H.",
+      "shipping_summary": "B&H affichait la livraison gratuite à Ashburn, en Virginie. Taxes, livraison en Corée du Sud et fin de l’offre non vérifiées."
+    }
   }
 }
