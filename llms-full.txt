@@ -1472,6 +1472,14 @@ Recorded price: 7700 KRW. Seller price observation dated 2026-11-18T02:28:37.655
 Delivery / activation countries with evidence: JP, KR.
 Discounts and historical-low claims are not established by this export.
 
+### Markko Pro · US Mac App Store
+Seller: Apple App Store US
+Product URL: https://apps.apple.com/us/app/markko-markdown-viewer/id6821996766?mt=12
+Product-link review: 2026-12-08T10:57:23Z (not a stock check)
+Recorded price: 11.99 USD. Seller price observation dated 2026-12-08T10:57:23Z.
+Delivery / activation countries with evidence: US.
+Discounts and historical-low claims are not established by this export.
+
 ### Sestava Pro · US App Store
 Seller: Apple App Store US
 Product URL: https://apps.apple.com/us/app/sestava-interval-timer/id6816159221
