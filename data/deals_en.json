@@ -1,11 +1,136 @@
 {
-  "generated_at": "2026-12-07T22:46:00Z",
+  "generated_at": "2026-12-08T00:26:55Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "logitech-g305-lightspeed-black-us-bh",
+      "region": "global",
+      "target": "en",
+      "category": "keyboard-mouse",
+      "category_label": "Keyboards & mice",
+      "title_raw": "Logitech G305 LIGHTSPEED wireless mouse · Black",
+      "product": "Logitech G305 LIGHTSPEED wireless mouse · Black",
+      "store": "B&H",
+      "storefront_country": "US",
+      "price": 29.99,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-08",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "Logitech G305 LIGHTSPEED black · 910-005280 · new retail package · B&H #1418029",
+      "shipping": "B&H showed delivery to Atlanta, Georgia and free delivery on orders over USD 49; this mouse alone is below that threshold. Korea delivery not verified.",
+      "briefing": [
+        "B&H item 1418029 / LOG305B, manufacturer 910-005280, black and new, showed in stock at USD 29.99 against the crossed-out B&H reference USD 49.99. Atlanta delivery was displayed, free on orders over USD 49. No coupon required for the shown price; tax, shipping charge for this item alone, Korea delivery and exact end time unverified."
+      ],
+      "source": {
+        "url": "https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html",
+        "label": "B&H exact product detail #1418029"
+      },
+      "disclosure": "Untracked seller link; seller comparison is not historical price.",
+      "link": {
+        "url": "https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html",
+        "tracked": false,
+        "label": "View product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "url": "https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html",
+        "product_match": true,
+        "checked_at": "2026-12-08T00:26:55Z",
+        "evidence": "B&H item 1418029 / LOG305B, manufacturer 910-005280, black and new, showed in stock at USD 29.99 against the crossed-out B&H reference USD 49.99. Atlanta delivery was displayed, free on orders over USD 49. No coupon required for the shown price; tax, shipping charge for this item alone, Korea delivery and exact end time unverified."
+      },
+      "price_review": {
+        "id": "logitech-g305-lightspeed-black-us-bh",
+        "product": "Logitech G305 LIGHTSPEED wireless mouse · Black",
+        "seller_url": "https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html",
+        "recorded_price": 29.99,
+        "verified_price": 29.99,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-08T00:26:55Z",
+        "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html",
+            "observed_at": "2026-12-08T00:26:55Z",
+            "result": "B&H item 1418029 / LOG305B, manufacturer 910-005280, black and new, showed in stock at USD 29.99 against the crossed-out B&H reference USD 49.99. Atlanta delivery was displayed, free on orders over USD 49. No coupon required for the shown price; tax, shipping charge for this item alone, Korea delivery and exact end time unverified."
+          }
+        ],
+        "limitations": [
+          "Seller comparison is not an independent prior price. No order placed."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "logitech-g305-lightspeed-black-us-bh",
+          "variant": "Logitech G305 LIGHTSPEED black · 910-005280 · new retail package · B&H #1418029",
+          "currency": "USD",
+          "source_url": "https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 29.99,
+          "reference_price": 49.99,
+          "current_checked_at": "2026-12-08T00:26:55Z",
+          "reference_observed_at": "2026-12-08T00:26:55Z",
+          "evidence": "B&H item 1418029 / LOG305B, manufacturer 910-005280, black and new, showed in stock at USD 29.99 against the crossed-out B&H reference USD 49.99. Atlanta delivery was displayed, free on orders over USD 49. No coupon required for the shown price; tax, shipping charge for this item alone, Korea delivery and exact end time unverified."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-08T00:26:55Z",
+        "price": 29.99,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html",
+        "evidence": "B&H item 1418029 / LOG305B, manufacturer 910-005280, black and new, showed in stock at USD 29.99 against the crossed-out B&H reference USD 49.99. Atlanta delivery was displayed, free on orders over USD 49. No coupon required for the shown price; tax, shipping charge for this item alone, Korea delivery and exact end time unverified."
+      },
+      "country_targeting": {
+        "countries": [
+          "US"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-08T00:26:55Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "B&H showed delivery to Atlanta, Georgia and free delivery on orders over USD 49; this mouse alone is below that threshold. Korea delivery not verified.",
+        "activation": "Connects through the USB receiver, not Bluetooth.",
+        "payment": "Public sale price; no card or coupon required. No checkout performed.",
+        "tax": "Final checkout tax and total unverified.",
+        "returns": "B&H shows extended returns through February 1, 2027, subject to terms.",
+        "evidence_url": "https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html",
+        "checked_at": "2026-12-08"
+      },
+      "image": {
+        "path": "/assets/deals/logitech-g304-lightspeed-black.webp",
+        "alt": "Black Logitech G305 LIGHTSPEED mouse on a wooden surface.",
+        "kind": "licensed_product_photo",
+        "credit": "Julien Sinan / Wikimedia Commons",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Une_souris_Logitech_G305..jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Une_souris_Logitech_G305..jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Une_souris_Logitech_G305..jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "rights_basis": "Photographer’s own work; CC BY-SA 4.0. Derivative retains this licence, source and author credited, with no affiliation.",
+        "processing": "Proportionate resizing and WebP encoding. EXIF removed. No crop.",
+        "source_sha1": "30b502fa4258870e43363a7b4339ee56bcbe2bcc",
+        "source_sha256": "d59e20ac3c9cc445dc4e122c14a3129e025741688ee376b8f0ba88258637f15b",
+        "sha256": "6f9167bac2ecd934fb0a1a614c464aff1d2276059267222a2e3f2760e6e84d2b",
+        "width": 900,
+        "height": 675,
+        "checked_at": "2026-11-24T09:50:55Z"
+      }
+    },
     {
       "id": "jbl-clip-5-black-us-bh",
       "region": "global",
@@ -9932,7 +10057,7 @@
     }
   },
   "stats": {
-    "feed": 49,
+    "feed": 50,
     "sources": 13
   }
 }

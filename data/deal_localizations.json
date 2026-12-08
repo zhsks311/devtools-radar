@@ -3615,5 +3615,49 @@
       "conditions": "JBLCLIP5BLKAM noire. Jusqu’à 12 heures en mode standard. Le prix barré est la référence de B&H ; fin et montant final non vérifiés.",
       "shipping_summary": "Livraison gratuite affichée pour Atlanta, en Géorgie. Livraison en Corée du Sud non vérifiée."
     }
+  },
+  "logitech-g305-lightspeed-black-us-bh": {
+    "en": {
+      "product": "Logitech G305 LIGHTSPEED wireless mouse · Black",
+      "summary": "A six-button wireless mouse with a USB receiver. It runs on one AA battery, so there’s no charging cable.",
+      "purpose": "A six-button wireless mouse with a USB receiver. It runs on one AA battery, so there’s no charging cable.",
+      "conditions": "Black 910-005280. Uses the USB receiver, not Bluetooth. The crossed-out price is B&H’s reference; end time and checkout total are unverified.",
+      "shipping_summary": "Atlanta delivery shown. Free shipping only on orders over $49; Korea delivery unverified."
+    },
+    "ko": {
+      "product": "로지텍 G305 LIGHTSPEED 무선 마우스 · 블랙",
+      "summary": "USB 수신기로 연결하는 6버튼 마우스예요. AA 건전지 1개를 써서 충전 케이블이 필요 없어요.",
+      "purpose": "USB 수신기로 연결하는 6버튼 마우스예요. AA 건전지 1개를 써서 충전 케이블이 필요 없어요.",
+      "conditions": "블랙 910-005280 기준. 블루투스는 지원하지 않아요. 삭선은 B&H 비교가예요. 행사 종료 시각과 최종 결제가는 미확인이에요.",
+      "shipping_summary": "애틀랜타 배송 기준, 주문액이 $49를 넘어야 무료배송이에요. 한국 직배송은 미확인이에요."
+    },
+    "zh": {
+      "product": "罗技 G305 LIGHTSPEED 无线鼠标 · 黑色",
+      "summary": "六键无线鼠标，通过 USB 接收器连接，使用一节 AA 电池。",
+      "purpose": "六键无线鼠标，通过 USB 接收器连接，使用一节 AA 电池。",
+      "conditions": "黑色 910-005280，不支持蓝牙。划线为 B&H 比较价；截止时间与最终结账金额未核实。",
+      "shipping_summary": "页面显示可配送至亚特兰大，订单满额超过 $49 免运费；未核实韩国直邮。"
+    },
+    "ja": {
+      "product": "ロジクール G305 LIGHTSPEED ワイヤレスマウス · ブラック",
+      "summary": "USBレシーバーでつながる6ボタンマウス。単3形電池1本で使えます。",
+      "purpose": "USBレシーバーでつながる6ボタンマウス。単3形電池1本で使えます。",
+      "conditions": "ブラックの910-005280。Bluetooth非対応。取り消し線はB&Hの比較価格で、終了時刻と決済額は未確認です。",
+      "shipping_summary": "米アトランタ向けに配送可と表示。送料無料は注文額が$49を超える場合のみ。韓国直送は未確認。"
+    },
+    "es": {
+      "product": "Ratón inalámbrico Logitech G305 LIGHTSPEED · negro",
+      "summary": "Ratón de seis botones con receptor USB. Funciona con una pila AA.",
+      "purpose": "Ratón de seis botones con receptor USB. Funciona con una pila AA.",
+      "conditions": "Negro 910-005280. Sin Bluetooth. El tachado es la referencia de B&H; fin y total de compra sin verificar.",
+      "shipping_summary": "Envío disponible a Atlanta. Gratis solo en pedidos de más de $49; envío a Corea del Sur sin verificar."
+    },
+    "fr": {
+      "product": "Souris sans fil Logitech G305 LIGHTSPEED · noire",
+      "summary": "Souris à six boutons avec récepteur USB. Elle fonctionne avec une pile AA.",
+      "purpose": "Souris à six boutons avec récepteur USB. Elle fonctionne avec une pile AA.",
+      "conditions": "Noire 910-005280, sans Bluetooth. Le prix barré est la référence de B&H ; fin et montant final non vérifiés.",
+      "shipping_summary": "Livraison affichée à Atlanta, gratuite uniquement sur les commandes de plus de 49 $ ; livraison en Corée du Sud non vérifiée."
+    }
   }
 }
