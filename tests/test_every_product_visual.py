@@ -16,7 +16,7 @@ class EveryProductVisualTest(unittest.TestCase):
     self.assertNotIn('<pre',card)
    for card in candidate_cards(lang):
     self.assertIn('<svg',card); self.assertRegex(card,r'class="product-summary">[^<]+</p>')
-  self.assertEqual(len(rows)+len(load_candidates()),105)
+  self.assertEqual(len(rows)+len(load_candidates()),106)
 
  def test_steam_kr_deep_rock_uses_verified_base_game_price_and_media(self):
   rows=json.loads(Path('data/deals.json').read_text())['feed']
@@ -208,6 +208,20 @@ class EveryProductVisualTest(unittest.TestCase):
   self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['US'])
   self.assertIsNone(seller_price_reference(d,now=datetime(2026,12,8,12,tzinfo=timezone.utc)))
   self.assertEqual(publication_deadline(d),datetime(2027,2,1,12,tzinfo=timezone.utc))
+  loc=json.loads(Path('data/deal_localizations.json').read_text())
+  for lang in site_i18n.LANGS:
+   self.assertIn(d['image']['path'],site_i18n.catalogue(lang,[d],loc))
+   self.assertIn('billing-unit',site_i18n.billing_label(d,lang))
+
+ def test_launchultra_korean_order_summary_is_not_a_paid_order(self):
+  from datetime import datetime, timezone
+  from tools.deal_prices import seller_price_reference
+  d=next(x for x in json.loads(Path('data/deals_en.json').read_text())['feed'] if x['id']=='launchultra-launch-kr-paddle')
+  self.assertTrue(publishable_link(d))
+  self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['KR'])
+  self.assertEqual(d['price'],5)
+  self.assertFalse(d['price_review']['billing']['checkout_verified'])
+  self.assertIsNone(seller_price_reference(d,now=datetime(2026,12,8,12,tzinfo=timezone.utc)))
   loc=json.loads(Path('data/deal_localizations.json').read_text())
   for lang in site_i18n.LANGS:
    self.assertIn(d['image']['path'],site_i18n.catalogue(lang,[d],loc))

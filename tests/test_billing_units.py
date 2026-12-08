@@ -14,7 +14,7 @@ class BillingUnitsTest(unittest.TestCase):
     card=site_i18n.catalogue(lang,[row],tr,now=CATALOG_AS_OF)
     self.assertRegex(card,r'<div class="price">[^<]+<span class="billing-unit">[^<]+</span></div>')
     self.assertLess(card.index('billing-unit">'),card.index('class="cta"'))
-  self.assertEqual(len(found),14)
+  self.assertEqual(len(found),15)
  def test_no_inferred_units_for_other_products(self):
   self.assertEqual(site_i18n.billing_label({'id':'unknown'},'en'),'')
   self.assertEqual(site_i18n.billing_label({'id':'proton-unknown'},'ko'),'')

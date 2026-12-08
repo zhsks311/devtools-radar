@@ -1,11 +1,126 @@
 {
-  "generated_at": "2026-12-08T10:57:23Z",
+  "generated_at": "2026-12-08T11:27:00Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "launchultra-launch-kr-paddle",
+      "region": "global",
+      "target": "en",
+      "category": "software",
+      "category_label": "Software",
+      "title_raw": "LaunchUltra · Korean Paddle checkout",
+      "product": "LaunchUltra · Korean Paddle checkout",
+      "store": "LaunchUltra · Paddle",
+      "storefront_country": null,
+      "price": 5.0,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-08",
+      "published_at": null,
+      "expires_at": null,
+      "campaign_end_date": "2026-12-31",
+      "price_source": "retailer_product_page",
+      "price_variant": "Two Macs · one-time launch purchase · Korea checkout total including VAT",
+      "shipping": "Digital license",
+      "briefing": [
+        "Official pricing lists a USD 5 launch offer through December 31, 2026, for a one-time license covering two Macs and 1.x updates.",
+        "The public Paddle order summary displayed Korea, quantity 1, LaunchUltra license (2 Macs), subtotal USD 9.09, discount USD 4.55, VAT USD 0.46, and total USD 5.00 including VAT. No email, payment details or purchase submitted.",
+        "The advertised USD 10 standard price is a launch comparison, not independently verified past price history. The seller does not give a cutoff hour or timezone."
+      ],
+      "source": {
+        "label": "LaunchUltra official product pricing and Paddle order summary",
+        "url": "https://launchultra.app/ko/#pricing"
+      },
+      "disclosure": "Independent editorial listing; untracked seller link. No purchase or personal data submitted.",
+      "link": {
+        "url": "https://launchultra.app/ko/#pricing",
+        "tracked": false,
+        "label": "View LaunchUltra pricing",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-08T11:27:00Z",
+        "url": "https://launchultra.app/ko/#pricing",
+        "product_match": true,
+        "evidence": "The public Paddle order summary displayed Korea, quantity 1, LaunchUltra license (2 Macs), subtotal USD 9.09, discount USD 4.55, VAT USD 0.46, and total USD 5.00 including VAT. No email, payment details or purchase submitted."
+      },
+      "price_review": {
+        "id": "launchultra-launch-kr-paddle",
+        "product": "LaunchUltra · Korean Paddle checkout",
+        "seller_url": "https://launchultra.app/ko/#pricing",
+        "recorded_price": 5,
+        "verified_price": 5,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-08T11:27:00Z",
+        "evidence": [
+          {
+            "url": "https://launchultra.app/ko/#pricing",
+            "observed_at": "2026-12-08T11:27:00Z",
+            "result": "Official pricing lists a USD 5 launch offer through December 31, 2026, for a one-time license covering two Macs and 1.x updates."
+          },
+          {
+            "url": "https://launchultra.app/ko/#pricing",
+            "observed_at": "2026-12-08T11:27:00Z",
+            "result": "The public Paddle order summary displayed Korea, quantity 1, LaunchUltra license (2 Macs), subtotal USD 9.09, discount USD 4.55, VAT USD 0.46, and total USD 5.00 including VAT. No email, payment details or purchase submitted."
+          },
+          {
+            "url": "https://launchultra.app/ko/#pricing",
+            "observed_at": "2026-12-08T11:27:00Z",
+            "result": "The advertised USD 10 standard price is a launch comparison, not independently verified past price history. The seller does not give a cutoff hour or timezone."
+          }
+        ],
+        "limitations": [
+          "Order summary observed without entering details. Actual charge and card conversion fees can differ.",
+          "Future advertised price is not independently verified former pricing."
+        ],
+        "billing": {
+          "type": "one_time",
+          "initial_total": 5,
+          "currency": "USD",
+          "checkout_verified": false
+        }
+      },
+      "latest_offer_check": {
+        "status": "seller_text_observed",
+        "observed_at": "2026-12-08T11:27:00Z",
+        "price": 5,
+        "currency": "USD",
+        "source_url": "https://launchultra.app/ko/#pricing",
+        "evidence": "The public Paddle order summary displayed Korea, quantity 1, LaunchUltra license (2 Macs), subtotal USD 9.09, discount USD 4.55, VAT USD 0.46, and total USD 5.00 including VAT. No email, payment details or purchase submitted."
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "KR"
+        ],
+        "status": "verified_activation",
+        "delivery": "Digital license.",
+        "activation": "Requires macOS 26 Tahoe or later. For two Macs; 1.x updates included.",
+        "payment": "Korea was selected in the Paddle order summary. Payment not submitted; other countries not checked.",
+        "tax": "Korea: USD 5.00 including USD 0.46 VAT was shown; card conversion fees not tested.",
+        "returns": "Seller advertises a 30-day money-back guarantee. See their refund policy.",
+        "evidence_url": "https://launchultra.app/ko/#pricing",
+        "checked_at": "2026-12-08"
+      },
+      "image": {
+        "kind": "official_product_ui",
+        "path": "/assets/deals/launchultra-press.webp",
+        "alt": "LaunchUltra full-screen grid of Mac apps and its search bar.",
+        "credit": "LaunchUltra press kit",
+        "credit_url": "https://launchultra.app/press/",
+        "source_page": "https://launchultra.app/press/",
+        "source_url": "https://launchultra.app/images/press/launchultra-full-screen.jpg",
+        "rights_basis": "The developer expressly permits using these press materials in articles and reviews. Editorial illustration with an untracked link; resized without cropping.",
+        "sha256": "ea6c7bc91e91bed80358b311c460937f261c196ff2a97a7017bc7052920da8b2"
+      }
+    },
     {
       "id": "markko-pro-launch-us-app-store",
       "region": "global",
@@ -10779,7 +10894,7 @@
     }
   },
   "stats": {
-    "feed": 56,
+    "feed": 57,
     "sources": 13
   }
 }

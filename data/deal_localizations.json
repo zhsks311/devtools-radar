@@ -3923,5 +3923,49 @@
       "conditions": "Un achat intégré unique. Prix de lancement jusqu’au 31 janvier 2027. Nécessite macOS 14 ou ultérieur.",
       "shipping_summary": "Tarif américain. L’App Store sud-coréen affiche 19 000 ₩ et l’allemand 12,99 €."
     }
+  },
+  "launchultra-launch-kr-paddle": {
+    "en": {
+      "product": "LaunchUltra · Launchpad for Mac",
+      "summary": "Brings back the full-screen Launchpad grid and lets you group apps into folders. It can import your old layout.",
+      "purpose": "Brings back the full-screen Launchpad grid and lets you group apps into folders. It can import your old layout.",
+      "conditions": "Pay once for two Macs and 1.x updates. macOS 26 or later. Launch price through Dec 31, 2026; the maker lists $10 after.",
+      "shipping_summary": "Korean Paddle order summary: $5.00 including VAT. No payment was submitted."
+    },
+    "ko": {
+      "product": "LaunchUltra · 맥 런치패드 복원",
+      "summary": "맥에서 앱을 전체 화면 격자로 열고 폴더로 정리할 수 있어요. 예전 런치패드 배치도 가져올 수 있어요.",
+      "purpose": "맥에서 앱을 전체 화면 격자로 열고 폴더로 정리할 수 있어요. 예전 런치패드 배치도 가져올 수 있어요.",
+      "conditions": "맥 2대에 쓰는 1회 결제예요. 1.x 업데이트 포함, macOS 26 이상. 12월 31일까지 출시가, 이후 개발사 안내가는 $10이에요.",
+      "shipping_summary": "한국으로 설정한 Paddle 주문 화면에서 부가세 포함 $5.00을 확인했어요. 실제 결제는 하지 않았어요."
+    },
+    "zh": {
+      "product": "LaunchUltra · Mac 启动台",
+      "summary": "恢复全屏应用网格，支持文件夹并能导入旧版启动台布局。",
+      "purpose": "恢复全屏应用网格，支持文件夹并能导入旧版启动台布局。",
+      "conditions": "一次付费，两台 Mac，含 1.x 更新。需 macOS 26 或更高版本。首发价至 12 月 31 日，之后官方标价 10 美元。",
+      "shipping_summary": "Paddle 韩国订单摘要显示 5.00 美元，含增值税。未付款。"
+    },
+    "ja": {
+      "product": "LaunchUltra · MacのLaunchpad",
+      "summary": "アプリを全画面のグリッドで開き、フォルダで整理できます。以前のLaunchpadの配置も取り込めます。",
+      "purpose": "アプリを全画面のグリッドで開き、フォルダで整理できます。以前のLaunchpadの配置も取り込めます。",
+      "conditions": "2台のMacで使える買い切り。1.xアップデート込み、macOS 26以降。発売記念価格は12月31日まで、その後の案内価格は10ドル。",
+      "shipping_summary": "韓国を選んだPaddleの注文概要は税込5.00ドル。支払いは実行していません。"
+    },
+    "es": {
+      "product": "LaunchUltra · Launchpad para Mac",
+      "summary": "Recupera la cuadrícula de apps de pantalla completa, con carpetas e importación de tu diseño anterior.",
+      "purpose": "Recupera la cuadrícula de apps de pantalla completa, con carpetas e importación de tu diseño anterior.",
+      "conditions": "Pago único para dos Mac, con actualizaciones 1.x. Requiere macOS 26. Precio de lanzamiento hasta el 31 de diciembre; después el fabricante anuncia $10.",
+      "shipping_summary": "Resumen de Paddle para Corea del Sur: $5.00 con IVA. No se efectuó ningún pago."
+    },
+    "fr": {
+      "product": "LaunchUltra · Launchpad pour Mac",
+      "summary": "Restaure la grille plein écran, avec des dossiers et la possibilité de récupérer votre ancienne disposition.",
+      "purpose": "Restaure la grille plein écran, avec des dossiers et la possibilité de récupérer votre ancienne disposition.",
+      "conditions": "Paiement unique pour deux Mac et mises à jour 1.x. macOS 26 minimum. Prix de lancement jusqu’au 31 décembre, puis 10 $ annoncés par l’éditeur.",
+      "shipping_summary": "Le récapitulatif Paddle pour la Corée du Sud affiche 5,00 $ TTC. Aucun paiement effectué."
+    }
   }
 }

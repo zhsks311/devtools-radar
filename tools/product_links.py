@@ -59,6 +59,9 @@ def direct_product_url(url):
     if u.hostname == 'www.mailerlite.com':
         # Reviewed Power plan on the official campaign, not a generic pricing or signup page.
         return url == 'https://www.mailerlite.com/black-friday-deal'
+    if u.hostname == 'launchultra.app':
+        # Single app; exact official pricing section tested for the two-Mac license.
+        return url == 'https://launchultra.app/ko/#pricing'
     if u.hostname == 'new.dropshare.app':
         # Reviewed exact macOS product pricing section, not generic home.
         return url == 'https://new.dropshare.app/#pricing'

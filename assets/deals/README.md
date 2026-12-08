@@ -69,3 +69,5 @@ Retrieved 2026-11-10. These assets are used only to illustrate the corresponding
 - `sestava-pro-press.webp`: [Sestava press kit](https://sestava.app/press/), [original iPhone screenshot](https://sestava.app/press/sestava-run.png). Proportionate resize, no crop; converted to WebP. Untracked editorial listing only.
 
 - `markko-pro-press.webp`: [Markko press kit](https://markko.app/press/), [original app screenshot](https://markko.app/press/markko-01-viewer.png). Developer permits editorial use. Proportionate resize, no crop; converted to WebP. Untracked editorial listing only.
+
+- `launchultra-press.webp`: [LaunchUltra press kit](https://launchultra.app/press/), [original app screenshot](https://launchultra.app/images/press/launchultra-full-screen.jpg). Developer permits use in articles/reviews. Proportionate resize, no crop; converted to WebP. Untracked editorial listing.
