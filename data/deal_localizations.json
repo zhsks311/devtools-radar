@@ -3879,5 +3879,49 @@
       "conditions": "Un achat intégré unique. Prix de lancement américain jusqu’au 31 décembre, puis 7,99 $ à partir du 1er janvier selon l’éditeur. iOS 27 minimum ; watchOS 27 pour la montre.",
       "shipping_summary": "Prix américain. L’App Store coréen affiche 9 900 ₩ ; son prix futur n’est pas confirmé."
     }
+  },
+  "markko-pro-launch-us-app-store": {
+    "en": {
+      "product": "Markko Pro · US Mac App Store",
+      "summary": "A Mac viewer for reviewing Markdown without editing the file. Use it to follow live changes and leave comments; Pro adds Mermaid, math and PDF/HTML export.",
+      "purpose": "A Mac viewer for reviewing Markdown without editing the file. Use it to follow live changes and leave comments; Pro adds Mermaid, math and PDF/HTML export.",
+      "conditions": "One in-app payment. Launch price through January 31, 2027. Requires macOS 14 or later.",
+      "shipping_summary": "US price. South Korea lists ₩19,000 and Germany €12.99 separately."
+    },
+    "ko": {
+      "product": "Markko Pro 마크다운 뷰어 · 미국 앱스토어",
+      "summary": "AI가 작성한 마크다운을 원본 수정 없이 읽고 코멘트를 남기는 맥 앱이에요. Pro는 Mermaid 다이어그램, 수식, PDF·HTML 내보내기를 지원해요.",
+      "purpose": "AI가 작성한 마크다운을 원본 수정 없이 읽고 코멘트를 남기는 맥 앱이에요. Pro는 Mermaid 다이어그램, 수식, PDF·HTML 내보내기를 지원해요.",
+      "conditions": "앱에서 한 번 결제해요. 출시가는 2027년 1월 31일까지예요. macOS 14 이상이 필요해요.",
+      "shipping_summary": "미국 맥 앱스토어 기준이에요. 같은 Pro 이용권은 한국 스토어 19,000원, 독일 스토어 €12.99로 표시돼요."
+    },
+    "zh": {
+      "product": "Markko Pro Markdown 阅读器 · 美国 App Store",
+      "summary": "在 Mac 上阅读 Markdown、实时查看修改并添加评论，不改动原文件。Pro 支持 Mermaid、公式及 PDF 和 HTML 导出。",
+      "purpose": "在 Mac 上阅读 Markdown、实时查看修改并添加评论，不改动原文件。Pro 支持 Mermaid、公式及 PDF 和 HTML 导出。",
+      "conditions": "应用内一次付费。首发价至 2027 年 1 月 31 日。需要 macOS 14 或更高版本。",
+      "shipping_summary": "这是美国商店价格。韩国商店为 19,000 韩元，德国商店为 12.99 欧元。"
+    },
+    "ja": {
+      "product": "Markko Pro Markdownビューア · 米国 App Store",
+      "summary": "MacでMarkdownの変更を追いながら、原本を変えずにコメントできます。ProはMermaid、数式、PDF・HTML書き出しに対応します。",
+      "purpose": "MacでMarkdownの変更を追いながら、原本を変えずにコメントできます。ProはMermaid、数式、PDF・HTML書き出しに対応します。",
+      "conditions": "アプリ内で一度だけ支払い。発売記念価格は2027年1月31日まで。macOS 14以降が必要です。",
+      "shipping_summary": "米国ストアの価格です。韓国は19,000ウォン、ドイツは12.99ユーロです。"
+    },
+    "es": {
+      "product": "Markko Pro · Mac App Store de EE. UU.",
+      "summary": "Visor de Markdown para Mac con recarga en directo y comentarios sin alterar el original. Pro añade Mermaid, fórmulas y exportación a PDF y HTML.",
+      "purpose": "Visor de Markdown para Mac con recarga en directo y comentarios sin alterar el original. Pro añade Mermaid, fórmulas y exportación a PDF y HTML.",
+      "conditions": "Un pago dentro de la app. Precio de lanzamiento hasta el 31 de enero de 2027. Requiere macOS 14 o posterior.",
+      "shipping_summary": "Precio de EE. UU. Corea del Sur muestra ₩19,000 y Alemania, €12.99."
+    },
+    "fr": {
+      "product": "Markko Pro · Mac App Store américain",
+      "summary": "Un lecteur Markdown pour Mac qui suit les changements et permet de commenter sans modifier le fichier. Pro ajoute Mermaid, les formules et les exports PDF et HTML.",
+      "purpose": "Un lecteur Markdown pour Mac qui suit les changements et permet de commenter sans modifier le fichier. Pro ajoute Mermaid, les formules et les exports PDF et HTML.",
+      "conditions": "Un achat intégré unique. Prix de lancement jusqu’au 31 janvier 2027. Nécessite macOS 14 ou ultérieur.",
+      "shipping_summary": "Tarif américain. L’App Store sud-coréen affiche 19 000 ₩ et l’allemand 12,99 €."
+    }
   }
 }

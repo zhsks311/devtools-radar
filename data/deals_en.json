@@ -1,11 +1,132 @@
 {
-  "generated_at": "2026-12-08T09:36:00Z",
+  "generated_at": "2026-12-08T10:57:23Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "markko-pro-launch-us-app-store",
+      "region": "global",
+      "target": "en",
+      "category": "software",
+      "category_label": "Software",
+      "title_raw": "Markko Pro · US Mac App Store",
+      "product": "Markko Pro · US Mac App Store",
+      "store": "Apple App Store US",
+      "storefront_country": "US",
+      "price": 11.99,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-08",
+      "published_at": null,
+      "expires_at": null,
+      "campaign_end_date": "2027-01-31",
+      "price_source": "retailer_product_page",
+      "price_variant": "Markko Pro · US Mac App Store · one-time in-app launch price",
+      "shipping": "Digital in-app purchase",
+      "briefing": [
+        "The US Mac App Store lists Markko Pro as a USD 11.99 in-app purchase and states the launch price runs through January 31, 2027. No purchase performed.",
+        "The developer confirms January 31, 2027 as the launch-price end date; cutoff time and timezone are not stated. Its EUR pricing does not establish a future US price.",
+        "The Korean Mac App Store lists the same Markko Pro unlock at KRW 19,000; no future Korean price verified.",
+        "The German Mac App Store lists the same Markko Pro unlock at EUR 12.99; the maker lists EUR 19.99 as planned after launch, not former pricing."
+      ],
+      "source": {
+        "label": "US Mac App Store · Markko Pro in-app purchase",
+        "url": "https://apps.apple.com/us/app/markko-markdown-viewer/id6821996766?mt=12"
+      },
+      "disclosure": "Independent editorial listing. Untracked App Store link; no purchase made.",
+      "link": {
+        "url": "https://apps.apple.com/us/app/markko-markdown-viewer/id6821996766?mt=12",
+        "tracked": false,
+        "label": "View Markko on the Mac App Store",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-08T10:57:23Z",
+        "url": "https://apps.apple.com/us/app/markko-markdown-viewer/id6821996766?mt=12",
+        "product_match": true,
+        "evidence": "The US Mac App Store lists Markko Pro as a USD 11.99 in-app purchase and states the launch price runs through January 31, 2027. No purchase performed."
+      },
+      "price_review": {
+        "id": "markko-pro-launch-us-app-store",
+        "product": "Markko Pro · US Mac App Store",
+        "seller_url": "https://apps.apple.com/us/app/markko-markdown-viewer/id6821996766?mt=12",
+        "recorded_price": 11.99,
+        "verified_price": 11.99,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-08T10:57:23Z",
+        "evidence": [
+          {
+            "url": "https://apps.apple.com/us/app/markko-markdown-viewer/id6821996766?mt=12",
+            "observed_at": "2026-12-08T10:57:23Z",
+            "result": "The US Mac App Store lists Markko Pro as a USD 11.99 in-app purchase and states the launch price runs through January 31, 2027. No purchase performed."
+          },
+          {
+            "url": "https://markko.app/press/",
+            "observed_at": "2026-12-08T10:57:23Z",
+            "result": "The developer confirms January 31, 2027 as the launch-price end date; cutoff time and timezone are not stated. Its EUR pricing does not establish a future US price."
+          },
+          {
+            "url": "https://apps.apple.com/kr/app/markko-markdown-viewer/id6821996766?mt=12",
+            "observed_at": "2026-12-08T10:57:23Z",
+            "result": "The Korean Mac App Store lists the same Markko Pro unlock at KRW 19,000; no future Korean price verified."
+          },
+          {
+            "url": "https://apps.apple.com/de/app/markko-markdown-viewer/id6821996766?mt=12",
+            "observed_at": "2026-12-08T10:57:23Z",
+            "result": "The German Mac App Store lists the same Markko Pro unlock at EUR 12.99; the maker lists EUR 19.99 as planned after launch, not former pricing."
+          }
+        ],
+        "limitations": [
+          "No prior or future US comparison price verified.",
+          "Final checkout and tax not tested."
+        ],
+        "billing": {
+          "type": "one_time",
+          "initial_total": 11.99,
+          "currency": "USD",
+          "checkout_verified": false
+        }
+      },
+      "latest_offer_check": {
+        "status": "seller_text_observed",
+        "observed_at": "2026-12-08T10:57:23Z",
+        "price": 11.99,
+        "currency": "USD",
+        "source_url": "https://apps.apple.com/us/app/markko-markdown-viewer/id6821996766?mt=12",
+        "evidence": "The US Mac App Store lists Markko Pro as a USD 11.99 in-app purchase and states the launch price runs through January 31, 2027. No purchase performed."
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "verified_activation",
+        "delivery": "Digital in-app purchase.",
+        "activation": "This price applies to the US Mac App Store. Requires macOS 14 or later.",
+        "payment": "US Apple storefront required for this price. Korea lists KRW 19,000 and Germany EUR 12.99 separately.",
+        "tax": "Final tax and total not tested.",
+        "returns": "Refunds are handled by Apple; not guaranteed.",
+        "evidence_url": "https://apps.apple.com/us/app/markko-markdown-viewer/id6821996766?mt=12",
+        "checked_at": "2026-12-08"
+      },
+      "image": {
+        "kind": "official_product_ui",
+        "path": "/assets/deals/markko-pro-press.webp",
+        "alt": "Markko viewer showing a Markdown document with an outline in the left sidebar.",
+        "credit": "Markko press kit",
+        "credit_url": "https://markko.app/press/",
+        "source_page": "https://markko.app/press/",
+        "source_url": "https://markko.app/press/markko-01-viewer.png",
+        "rights_basis": "The developer expressly permits using these press screenshots to write about Markko. Editorial illustration with an untracked link; resized without cropping.",
+        "sha256": "76b6c722aeefd250031669b3c9eb82d9722f170e419c3e274d3aa16bef60418f"
+      }
+    },
     {
       "id": "sestava-pro-launch-us-app-store",
       "region": "global",
@@ -10658,7 +10779,7 @@
     }
   },
   "stats": {
-    "feed": 55,
+    "feed": 56,
     "sources": 13
   }
 }
