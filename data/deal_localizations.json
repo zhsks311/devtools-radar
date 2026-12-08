@@ -3967,5 +3967,49 @@
       "conditions": "Paiement unique pour deux Mac et mises à jour 1.x. macOS 26 minimum. Prix de lancement jusqu’au 31 décembre, puis 10 $ annoncés par l’éditeur.",
       "shipping_summary": "Le récapitulatif Paddle pour la Corée du Sud affiche 5,00 $ TTC. Aucun paiement effectué."
     }
+  },
+  "hollow-knight-steam-kr": {
+    "en": {
+      "product": "Hollow Knight · Steam base game",
+      "summary": "Explore the ruined insect kingdom of Hallownest, opening new routes as you learn abilities and take on its bosses.",
+      "purpose": "Explore the ruined insect kingdom of Hallownest, opening new routes as you learn abilities and take on its bosses.",
+      "conditions": "Base game, not Silksong or the soundtrack bundle. Korean is supported. Steam lists Dec 14, 2026 as the end date without a cutoff time.",
+      "shipping_summary": "Korean Steam storefront: ₩8,250, no code. Steam account required; purchase not tested."
+    },
+    "ko": {
+      "product": "할로우 나이트 · 스팀 본편",
+      "summary": "몰락한 곤충 왕국을 탐험하는 2D 액션 게임이에요. 새 기술을 익혀 막혔던 길을 열고 보스에 도전할 수 있어요.",
+      "purpose": "몰락한 곤충 왕국을 탐험하는 2D 액션 게임이에요. 새 기술을 익혀 막혔던 길을 열고 보스에 도전할 수 있어요.",
+      "conditions": "실크송이나 사운드트랙 묶음이 아닌 본편이에요. 한국어를 지원하고, 스팀에 표시된 할인 종료일은 12월 14일이에요. 종료 시각은 표시되지 않았어요.",
+      "shipping_summary": "한국 스팀 표시가 8,250원. 쿠폰 없이 적용되고 스팀 계정이 필요해요. 실제 결제는 하지 않았어요."
+    },
+    "zh": {
+      "product": "空洞骑士 · Steam 本体",
+      "summary": "在衰落的昆虫王国中探索，学习新能力、打开新路线并挑战首领。",
+      "purpose": "在衰落的昆虫王国中探索，学习新能力、打开新路线并挑战首领。",
+      "conditions": "仅含本体，不是《丝之歌》或原声合集。支持韩语。Steam 显示 12 月 14 日结束，未注明具体时刻。",
+      "shipping_summary": "韩国 Steam 商店显示 ₩8,250，无需优惠码。需 Steam 账户，未实际购买。"
+    },
+    "ja": {
+      "product": "Hollow Knight · Steam本編",
+      "summary": "滅びた虫の王国を探索。新しい能力を覚えて道を開き、ボスに挑みます。",
+      "purpose": "滅びた虫の王国を探索。新しい能力を覚えて道を開き、ボスに挑みます。",
+      "conditions": "『Silksong』やサントラのセットではなく本編です。韓国語対応。Steamの表示は12月14日までで、終了時刻は未掲載。",
+      "shipping_summary": "韓国Steamストアで8,250ウォン。コード不要、Steamアカウントが必要。購入はしていません。"
+    },
+    "es": {
+      "product": "Hollow Knight · juego base de Steam",
+      "summary": "Explora un reino de insectos en ruinas, aprende habilidades para abrir rutas y enfréntate a sus jefes.",
+      "purpose": "Explora un reino de insectos en ruinas, aprende habilidades para abrir rutas y enfréntate a sus jefes.",
+      "conditions": "Juego base, no Silksong ni el paquete de bandas sonoras. Disponible en coreano. Steam indica el 14 de diciembre como cierre, sin hora.",
+      "shipping_summary": "Steam Corea: ₩8.250 sin código. Se necesita cuenta de Steam; no se probó el pago."
+    },
+    "fr": {
+      "product": "Hollow Knight · jeu de base sur Steam",
+      "summary": "Explorez un royaume d’insectes en ruine, débloquez des passages grâce à de nouveaux pouvoirs et affrontez ses boss.",
+      "purpose": "Explorez un royaume d’insectes en ruine, débloquez des passages grâce à de nouveaux pouvoirs et affrontez ses boss.",
+      "conditions": "Jeu de base, ni Silksong ni le lot de bandes-son. Disponible en coréen. Steam affiche le 14 décembre sans indiquer l’heure de fin.",
+      "shipping_summary": "Steam Corée : 8 250 ₩, sans code. Compte Steam requis ; paiement non testé."
+    }
   }
 }
