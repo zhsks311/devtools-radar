@@ -3791,5 +3791,49 @@
       "conditions": "Un seul achat intégré, sans code ni abonnement. L’éditeur indique 79,99 $ comme prix habituel aux États-Unis. Offre jusqu’au 1er janvier 2027, heure non publiée. iOS 18 minimum.",
       "shipping_summary": "Prix de l’App Store américain ; prix coréen et taxes finales non vérifiés."
     }
+  },
+  "wacom-intuos-pro-medium-2025-us-bh": {
+    "en": {
+      "product": "Wacom Intuos Pro (2025) · Medium",
+      "summary": "A screenless pen tablet for drawing and photo retouching. It includes the battery-free Pro Pen 3 and connects over USB or Bluetooth.",
+      "purpose": "A screenless pen tablet for drawing and photo retouching. It includes the battery-free Pro Pen 3 and connects over USB or Bluetooth.",
+      "conditions": "New 2025 Medium PTK670K0A, not the older PTH660. Crossed-out price is B&H’s own comparison. No code; offer end and final tax unverified.",
+      "shipping_summary": "Free shipping shown to Atlanta, Georgia. Korea delivery unverified; no sales or export to China, Hong Kong, Russia or Venezuela."
+    },
+    "ko": {
+      "product": "와콤 인튜어스 프로 (2025) · 중형",
+      "summary": "그림을 그리거나 사진을 보정할 때 쓰는 화면 없는 펜 타블렛이에요. 충전이 필요 없는 프로 펜 3가 들어 있고 USB나 블루투스로 연결해요.",
+      "purpose": "그림을 그리거나 사진을 보정할 때 쓰는 화면 없는 펜 타블렛이에요. 충전이 필요 없는 프로 펜 3가 들어 있고 USB나 블루투스로 연결해요.",
+      "conditions": "신품 2025년형 중형 PTK670K0A예요. 이전 PTH660과 달라요. 삭선은 B&H 비교가예요. 쿠폰 불필요, 종료일과 최종 세금은 미확인이에요.",
+      "shipping_summary": "미국 애틀랜타 무료배송 표시. 한국 직배송은 미확인이며 중국·홍콩·러시아·베네수엘라는 판매·수출 제한이에요."
+    },
+    "zh": {
+      "product": "Wacom 影拓 Pro（2025）· 中号",
+      "summary": "用于绘画和修图的无屏数位板，附免充电 Pro Pen 3，支持 USB 或蓝牙连接。",
+      "purpose": "用于绘画和修图的无屏数位板，附免充电 Pro Pen 3，支持 USB 或蓝牙连接。",
+      "conditions": "全新 2025 年中号 PTK670K0A，不是旧款 PTH660。划线为 B&H 的比较价。无需优惠码，截止日期及最终税费未核实。",
+      "shipping_summary": "页面显示可免费送往美国亚特兰大。未核实韩国直邮；不向中国、香港、俄罗斯及委内瑞拉销售或出口。"
+    },
+    "ja": {
+      "product": "ワコム Intuos Pro (2025) · Medium",
+      "summary": "イラストや写真補正に使う画面なしのペンタブレット。充電不要のPro Pen 3が付属し、USBまたはBluetoothで接続できます。",
+      "purpose": "イラストや写真補正に使う画面なしのペンタブレット。充電不要のPro Pen 3が付属し、USBまたはBluetoothで接続できます。",
+      "conditions": "新品の2025年型Medium PTK670K0A。旧型PTH660とは異なります。取り消し線はB&Hの比較価格。クーポン不要、終了日と税額は未確認。",
+      "shipping_summary": "米国アトランタへの送料無料表示。韓国への直送は未確認。中国、香港、ロシア、ベネズエラへの販売・輸出は不可。"
+    },
+    "es": {
+      "product": "Tableta Wacom Intuos Pro (2025) · Mediana",
+      "summary": "Tableta sin pantalla para dibujar y retocar fotos. Incluye el Pro Pen 3 sin batería y se conecta por USB o Bluetooth.",
+      "purpose": "Tableta sin pantalla para dibujar y retocar fotos. Incluye el Pro Pen 3 sin batería y se conecta por USB o Bluetooth.",
+      "conditions": "PTK670K0A mediana, nueva, de 2025; no es la PTH660 anterior. El precio tachado es la referencia de B&H. Sin código; fin e impuestos finales sin verificar.",
+      "shipping_summary": "Envío gratis indicado a Atlanta. Envío a Corea del Sur sin verificar. No se vende ni exporta a China, Hong Kong, Rusia ni Venezuela."
+    },
+    "fr": {
+      "product": "Tablette Wacom Intuos Pro (2025) · Medium",
+      "summary": "Tablette sans écran pour dessiner et retoucher des photos. Le Pro Pen 3 sans batterie est inclus et la tablette se connecte en USB ou Bluetooth.",
+      "purpose": "Tablette sans écran pour dessiner et retoucher des photos. Le Pro Pen 3 sans batterie est inclus et la tablette se connecte en USB ou Bluetooth.",
+      "conditions": "PTK670K0A Medium neuve, édition 2025. À ne pas confondre avec la PTH660. Le prix barré est la référence de B&H. Sans code ; fin et taxes finales non vérifiées.",
+      "shipping_summary": "Livraison gratuite affichée vers Atlanta. Envoi en Corée du Sud non vérifié. Vente et exportation exclues vers la Chine, Hong Kong, la Russie et le Venezuela."
+    }
   }
 }

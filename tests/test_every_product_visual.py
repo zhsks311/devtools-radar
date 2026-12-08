@@ -16,7 +16,7 @@ class EveryProductVisualTest(unittest.TestCase):
     self.assertNotIn('<pre',card)
    for card in candidate_cards(lang):
     self.assertIn('<svg',card); self.assertRegex(card,r'class="product-summary">[^<]+</p>')
-  self.assertEqual(len(rows)+len(load_candidates()),102)
+  self.assertEqual(len(rows)+len(load_candidates()),103)
 
  def test_steam_kr_deep_rock_uses_verified_base_game_price_and_media(self):
   rows=json.loads(Path('data/deals.json').read_text())['feed']
@@ -170,3 +170,15 @@ class EveryProductVisualTest(unittest.TestCase):
   for lang in site_i18n.LANGS:
    self.assertIn(d['image']['path'],site_i18n.catalogue(lang,[d],loc))
    self.assertIn('billing-unit',site_i18n.billing_label(d,lang))
+
+ def test_wacom_medium_official_press_photo_and_matched_terms(self):
+  d=next(x for x in json.loads(Path('data/deals_en.json').read_text())['feed'] if x['id']=='wacom-intuos-pro-medium-2025-us-bh')
+  self.assertTrue(publishable_link(d))
+  self.assertEqual(d['price'],299.95)
+  self.assertEqual(d['price_review']['seller_reference']['reference_price'],379.95)
+  self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['US'])
+  self.assertEqual(d['image']['kind'],'official_product_photo')
+  loc=json.loads(Path('data/deal_localizations.json').read_text())
+  for lang in site_i18n.LANGS:
+   self.assertIn('PTK670K0A',loc[d['id']][lang]['conditions'])
+   self.assertIn(d['image']['path'],site_i18n.catalogue(lang,[d],loc))

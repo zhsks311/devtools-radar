@@ -1,11 +1,132 @@
 {
-  "generated_at": "2026-12-08T04:56:40Z",
+  "generated_at": "2026-12-08T07:18:13Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "wacom-intuos-pro-medium-2025-us-bh",
+      "region": "global",
+      "target": "en",
+      "category": "hardware",
+      "category_label": "Hardware",
+      "title_raw": "Wacom Intuos Pro (2025) · Medium",
+      "product": "Wacom Intuos Pro (2025) · Medium",
+      "store": "B&H",
+      "storefront_country": "US",
+      "price": 299.95,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-08",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "Wacom Intuos Pro 2025 · Medium · PTK670K0A · new · B&H #1875527",
+      "shipping": "B&H showed free shipping to Atlanta, Georgia. South Korea delivery and final taxes unverified. B&H blocks sales or export to China, Hong Kong, Russia and Venezuela.",
+      "briefing": [
+        "B&H #1875527 lists new PTK670K0A (2025 Medium) in stock at USD 299.95 against its displayed USD 379.95 reference, with free delivery shown to Atlanta, Georgia and no coupon required. No checkout performed. Offer end not stated."
+      ],
+      "source": {
+        "url": "https://www.bhphotovideo.com/c/product/1875527-REG/wacom_ptk670k0a_intuos_pro_creative_pen.html",
+        "label": "B&H detail · Wacom PTK670K0A"
+      },
+      "disclosure": "Untracked seller link; seller comparison is not historical price.",
+      "link": {
+        "url": "https://www.bhphotovideo.com/c/product/1875527-REG/wacom_ptk670k0a_intuos_pro_creative_pen.html",
+        "tracked": false,
+        "label": "View product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "url": "https://www.bhphotovideo.com/c/product/1875527-REG/wacom_ptk670k0a_intuos_pro_creative_pen.html",
+        "product_match": true,
+        "checked_at": "2026-12-08T07:05:00Z",
+        "evidence": "B&H #1875527 lists new PTK670K0A (2025 Medium) in stock at USD 299.95 against its displayed USD 379.95 reference, with free delivery shown to Atlanta, Georgia and no coupon required. No checkout performed. Offer end not stated."
+      },
+      "price_review": {
+        "id": "wacom-intuos-pro-medium-2025-us-bh",
+        "product": "Wacom Intuos Pro (2025) · Medium",
+        "seller_url": "https://www.bhphotovideo.com/c/product/1875527-REG/wacom_ptk670k0a_intuos_pro_creative_pen.html",
+        "recorded_price": 299.95,
+        "verified_price": 299.95,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-08T07:05:00Z",
+        "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1875527-REG/wacom_ptk670k0a_intuos_pro_creative_pen.html",
+            "observed_at": "2026-12-08T07:05:00Z",
+            "result": "B&H #1875527 lists new PTK670K0A (2025 Medium) in stock at USD 299.95 against its displayed USD 379.95 reference, with free delivery shown to Atlanta, Georgia and no coupon required. No checkout performed. Offer end not stated."
+          }
+        ],
+        "limitations": [
+          "Seller comparison is not an independent prior price. No order placed."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "wacom-intuos-pro-medium-2025-us-bh",
+          "variant": "Wacom Intuos Pro 2025 · Medium · PTK670K0A · new · B&H #1875527",
+          "currency": "USD",
+          "source_url": "https://www.bhphotovideo.com/c/product/1875527-REG/wacom_ptk670k0a_intuos_pro_creative_pen.html",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 299.95,
+          "reference_price": 379.95,
+          "current_checked_at": "2026-12-08T07:05:00Z",
+          "reference_observed_at": "2026-12-08T07:05:00Z",
+          "evidence": "B&H #1875527 lists new PTK670K0A (2025 Medium) in stock at USD 299.95 against its displayed USD 379.95 reference, with free delivery shown to Atlanta, Georgia and no coupon required. No checkout performed. Offer end not stated."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-08T07:05:00Z",
+        "price": 299.95,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/1875527-REG/wacom_ptk670k0a_intuos_pro_creative_pen.html",
+        "evidence": "B&H #1875527 lists new PTK670K0A (2025 Medium) in stock at USD 299.95 against its displayed USD 379.95 reference, with free delivery shown to Atlanta, Georgia and no coupon required. No checkout performed. Offer end not stated."
+      },
+      "country_targeting": {
+        "countries": [
+          "US"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-08T07:05:00Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "B&H showed free shipping to Atlanta, Georgia. South Korea delivery and final taxes unverified. B&H blocks sales or export to China, Hong Kong, Russia and Venezuela.",
+        "activation": "Windows 10+ or macOS 13+; USB or Bluetooth. No display built into the tablet.",
+        "payment": "Public sale price; no card or coupon required. No checkout performed.",
+        "tax": "Final checkout tax and total unverified.",
+        "returns": "B&H shows extended returns through February 1, 2027, subject to terms.",
+        "evidence_url": "https://www.bhphotovideo.com/c/product/1875527-REG/wacom_ptk670k0a_intuos_pro_creative_pen.html",
+        "checked_at": "2026-12-08"
+      },
+      "image": {
+        "path": "/assets/deals/wacom-intuos-pro-medium-2025-press.webp",
+        "alt": "Wacom Intuos Pro 2025 Medium pen tablet, included stylus, and product packaging.",
+        "kind": "official_product_photo",
+        "credit": "Wacom press kit",
+        "credit_url": "https://wacom.app.box.com/v/2025IntuosProPressKit/file/1767588260798",
+        "source_page": "https://www.prnewswire.com/news-releases/wacom-redesigns-its-flagship-intuos-pro-pen-tablet-to-deliver-an-exceptional-workflow-302374882.html",
+        "source_url": "https://wacom.app.box.com/v/2025IntuosProPressKit/file/1767588260798",
+        "rights_basis": "Wacom’s press release supplies the exact Medium image through its public press kit; used as editorial illustration on an independently written, untracked offer listing.",
+        "processing": "Proportionately resized and converted to WebP; metadata omitted. No crop.",
+        "source_sha256": "7091994b5984fa56342748557286981f6e06ad3bef6fd6f7475fa7f8d637098c",
+        "sha256": "edec60af7aa9e8ba29cd6fc2a65e19f4ec8f7170fafae4b238389f29879afbc8",
+        "width": 900,
+        "height": 643
+      }
+    },
     {
       "id": "fardel-pro-lifetime-us-app-store",
       "region": "global",
@@ -10422,7 +10543,7 @@
     }
   },
   "stats": {
-    "feed": 53,
+    "feed": 54,
     "sources": 13
   }
 }
