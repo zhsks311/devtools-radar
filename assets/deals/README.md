@@ -72,4 +72,4 @@ Retrieved 2026-11-10. These assets are used only to illustrate the corresponding
 
 - `launchultra-press.webp`: [LaunchUltra press kit](https://launchultra.app/press/), [original app screenshot](https://launchultra.app/images/press/launchultra-full-screen.jpg). Developer permits use in articles/reviews. Proportionate resize, no crop; converted to WebP. Untracked editorial listing.
 
-- `hollow-knight-city-of-tears.webp`: Team Cherry, [Hollow Knight press kit](https://drive.google.com/drive/folders/1SPCRaalJJepKYOQ4fdxZEzqNukJiUQCo), [Screenshots](https://drive.google.com/drive/folders/1pbff5vOu-IE55URJ642F9hK45pocQA2j), City_of_Tears.jpg. Public press image for editorial coverage of the game, not a general open license. Resized without cropping; converted to WebP.
+- `hollow-knight-city-of-tears-fba7d8.webp`: Team Cherry, [Hollow Knight press kit](https://drive.google.com/drive/folders/1SPCRaalJJepKYOQ4fdxZEzqNukJiUQCo), [Screenshots](https://drive.google.com/drive/folders/1pbff5vOu-IE55URJ642F9hK45pocQA2j), City_of_Tears.jpg. Public press image for editorial coverage of the game, not a general open license. Resized without cropping; converted to WebP.
