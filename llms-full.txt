@@ -1472,6 +1472,14 @@ Recorded price: 7700 KRW. Seller price observation dated 2026-11-18T02:28:37.655
 Delivery / activation countries with evidence: JP, KR.
 Discounts and historical-low claims are not established by this export.
 
+### Sestava Pro · US App Store
+Seller: Apple App Store US
+Product URL: https://apps.apple.com/us/app/sestava-interval-timer/id6816159221
+Product-link review: 2026-12-08T09:36:00Z (not a stock check)
+Recorded price: 5.99 USD. Seller price observation dated 2026-12-08T09:36:00Z.
+Delivery / activation countries with evidence: US.
+Discounts and historical-low claims are not established by this export.
+
 ### Wacom Intuos Pro (2025) · Medium
 Seller: B&H
 Product URL: https://www.bhphotovideo.com/c/product/1875527-REG/wacom_ptk670k0a_intuos_pro_creative_pen.html
