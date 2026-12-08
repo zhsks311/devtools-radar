@@ -61,3 +61,5 @@ Retrieved 2026-11-10. These assets are used only to illustrate the corresponding
 - `akg-k240-studio-commons.webp`: [AKG K240 headphones.jpg](https://commons.wikimedia.org/wiki/File:AKG_K240_headphones.jpg) by Jud McCranie, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized proportionately and encoded as WebP; metadata removed. This derivative retains the same license.
 
 - `logitech-g502-hero-commons.webp`: [Logitech G502 Hero.jpg](https://commons.wikimedia.org/wiki/File:Logitech_G502_Hero.jpg) by Panthermail, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized proportionately and encoded as WebP; metadata removed. This derivative retains the same license.
+
+- `fardel-trip-planner-press.webp`: [Fardel official press kit](https://fardelapp.com/press/), [original iPhone trip overview](https://fardelapp.com/img/en/01-today-720.e4efcd64b9.webp), bytes unchanged. [Fardel supplies these screenshots for articles](https://fardelapp.com/about/). Untracked editorial listing only.
