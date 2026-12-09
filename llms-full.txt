@@ -1504,6 +1504,14 @@ Recorded price: 7700 KRW. Seller price observation dated 2026-11-18T02:28:37.655
 Delivery / activation countries with evidence: JP, KR.
 Discounts and historical-low claims are not established by this export.
 
+### Logitech MX Brio 4K webcam · black
+Seller: B&H
+Product URL: https://www.bhphotovideo.com/c/product/1835811-REG/logitech_960_001558_mx_brio_4k_webcam.html
+Product-link review: 2026-12-09T15:06:59Z (not a stock check)
+Recorded price: 169.99 USD. Seller price observation dated 2026-12-09T15:06:59Z.
+Delivery / activation countries with evidence: US.
+Discounts and historical-low claims are not established by this export.
+
 ### Sennheiser Profile Wireless · 2-person kit
 Seller: B&H
 Product URL: https://www.bhphotovideo.com/c/product/1857845-REG/sennheiser_700266_profile_2_person_clip_on_wireless.html
