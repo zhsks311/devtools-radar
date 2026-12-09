@@ -1504,6 +1504,14 @@ Recorded price: 7700 KRW. Seller price observation dated 2026-11-18T02:28:37.655
 Delivery / activation countries with evidence: JP, KR.
 Discounts and historical-low claims are not established by this export.
 
+### Dropzone 5 Pro · lifetime for Mac
+Seller: Aptonic · Paddle
+Product URL: https://aptonic.com/
+Product-link review: 2026-12-09T16:05:25Z (not a stock check)
+Recorded price: 47093 KRW. Seller price observation dated 2026-12-09T16:05:25Z.
+Delivery / activation countries with evidence: KR.
+Discounts and historical-low claims are not established by this export.
+
 ### Logitech MX Brio 4K webcam · black
 Seller: B&H
 Product URL: https://www.bhphotovideo.com/c/product/1835811-REG/logitech_960_001558_mx_brio_4k_webcam.html
