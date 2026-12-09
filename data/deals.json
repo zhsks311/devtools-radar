@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:46:00Z",
+  "generated_at": "2026-12-09T02:56:48Z",
   "site": {
     "name": "DevTeardown KR",
     "url": "https://devteardown.com/ko/",
@@ -7,6 +7,125 @@
   },
   "disclosure": "제휴 여부는 각 상품 기록을 확인하세요. 복구한 한국 상품 3건은 제휴 추적 없는 판매자 직접 링크이며, 보류 기록은 현재 판매 조건을 검증하지 못했습니다.",
   "feed": [
+    {
+      "id": "laytr-founding-patron-kr-app-store",
+      "region": "kr",
+      "target": "ko",
+      "category": "software",
+      "category_label": "Software",
+      "title_raw": "Laytr Founding Patron · Korea App Store",
+      "product": "Laytr Founding Patron · Korea App Store",
+      "store": "Apple App Store KR",
+      "storefront_country": "KR",
+      "price": 44000,
+      "currency": "KRW",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-09",
+      "published_at": null,
+      "expires_at": null,
+      "campaign_end_date": "2026-12-31",
+      "price_source": "retailer_product_page",
+      "price_variant": "Laytr · Founding Patron one-time in-app purchase · Korean Apple App Store",
+      "shipping": "Digital in-app purchase",
+      "briefing": [
+        "The Korean App Store (app 6803512999) lists Founding Patron at KRW 44,000 and a separately named Lifetime IAP at KRW 66,000. The developer identifies the launch offer as a one-time Lifetime purchase, without renewal. In-app checkout, tax breakdown and account eligibility were not tested.",
+        "The developer states the one-time Lifetime launch offer ends December 31, 2026 and that local prices vary by storefront. Exact cutoff time and time zone are not stated.",
+        "The US App Store separately lists Founding Patron USD 24.99 and Lifetime USD 39.99. Do not substitute US pricing for Korean pricing."
+      ],
+      "source": {
+        "label": "Apple App Store KR · Founding Patron IAP",
+        "url": "https://apps.apple.com/kr/app/laytr-save-read-later/id6803512999"
+      },
+      "disclosure": "Independent editorial listing. Untracked App Store link; no purchase made.",
+      "link": {
+        "url": "https://apps.apple.com/kr/app/laytr-save-read-later/id6803512999",
+        "tracked": false,
+        "label": "View Laytr on the App Store",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-09T02:56:48Z",
+        "url": "https://apps.apple.com/kr/app/laytr-save-read-later/id6803512999",
+        "product_match": true,
+        "evidence": "The Korean App Store (app 6803512999) lists Founding Patron at KRW 44,000 and a separately named Lifetime IAP at KRW 66,000. The developer identifies the launch offer as a one-time Lifetime purchase, without renewal. In-app checkout, tax breakdown and account eligibility were not tested."
+      },
+      "price_review": {
+        "id": "laytr-founding-patron-kr-app-store",
+        "product": "Laytr Founding Patron · Korea App Store",
+        "seller_url": "https://apps.apple.com/kr/app/laytr-save-read-later/id6803512999",
+        "recorded_price": 44000,
+        "verified_price": 44000,
+        "currency": "KRW",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-09T02:56:48Z",
+        "evidence": [
+          {
+            "url": "https://apps.apple.com/kr/app/laytr-save-read-later/id6803512999",
+            "observed_at": "2026-12-09T02:56:48Z",
+            "result": "The Korean App Store (app 6803512999) lists Founding Patron at KRW 44,000 and a separately named Lifetime IAP at KRW 66,000. The developer identifies the launch offer as a one-time Lifetime purchase, without renewal. In-app checkout, tax breakdown and account eligibility were not tested."
+          },
+          {
+            "url": "https://laytr.app/#pricing",
+            "observed_at": "2026-12-09T02:56:48Z",
+            "result": "The developer states the one-time Lifetime launch offer ends December 31, 2026 and that local prices vary by storefront. Exact cutoff time and time zone are not stated."
+          },
+          {
+            "url": "https://apps.apple.com/us/app/laytr-save-read-later/id6803512999",
+            "observed_at": "2026-12-09T02:56:48Z",
+            "result": "The US App Store separately lists Founding Patron USD 24.99 and Lifetime USD 39.99. Do not substitute US pricing for Korean pricing."
+          }
+        ],
+        "limitations": [
+          "The separate Lifetime IAP is not a verified price previously paid for Founding Patron.",
+          "Final in-app checkout and taxes were not tested."
+        ],
+        "billing": {
+          "type": "one_time",
+          "initial_total": 44000,
+          "currency": "KRW",
+          "checkout_verified": false
+        }
+      },
+      "latest_offer_check": {
+        "status": "seller_text_observed",
+        "observed_at": "2026-12-09T02:56:48Z",
+        "price": 44000,
+        "currency": "KRW",
+        "source_url": "https://apps.apple.com/kr/app/laytr-save-read-later/id6803512999",
+        "evidence": "The Korean App Store (app 6803512999) lists Founding Patron at KRW 44,000 and a separately named Lifetime IAP at KRW 66,000. The developer identifies the launch offer as a one-time Lifetime purchase, without renewal. In-app checkout, tax breakdown and account eligibility were not tested."
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "KR"
+        ],
+        "status": "verified_activation",
+        "delivery": "Digital in-app purchase from Apple.",
+        "activation": "Korean App Store. iOS/iPadOS 17 or later; macOS 15 or later according to Apple. Korean app interface is not listed.",
+        "payment": "Founding Patron one-time purchase in the Korean Apple App Store. Separately advertised US price is not the Korean price.",
+        "tax": "Final in-app amount not tested.",
+        "returns": "Apple handles refund requests; approval is not guaranteed.",
+        "evidence_url": "https://apps.apple.com/kr/app/laytr-save-read-later/id6803512999",
+        "checked_at": "2026-12-09"
+      },
+      "image": {
+        "kind": "official_product_ui",
+        "path": "/assets/deals/laytr-now-cd6fd4.webp",
+        "alt": "Laytr on iPhone showing a saved article resurfacing in the Now tab.",
+        "credit": "Waitery · Laytr press kit",
+        "credit_url": "https://laytr.app/press",
+        "source_page": "https://laytr.app/press",
+        "source_url": "https://laytr.app/assets/screens/now-light-660.webp",
+        "rights_basis": "The developer clears its supplied press screenshots for editorial use. Independent editorial listing with untracked links. The WebP linked by the official press kit page is used without modification.",
+        "source_sha256": "cd6fd491688c56a92d3ca34b701e401ecc7ae9a1dbe28b135607e17da3c322b0",
+        "sha256": "cd6fd491688c56a92d3ca34b701e401ecc7ae9a1dbe28b135607e17da3c322b0",
+        "width": 660,
+        "height": 1434,
+        "checked_at": "2026-12-09T02:56:48Z"
+      }
+    },
     {
       "id": "hollow-knight-steam-kr",
       "region": "kr",
@@ -8669,10 +8788,10 @@
     "label": "쿠팡 골드박스 — 매일 오전 7시 특가"
   },
   "stats": {
-    "feed": 45,
+    "feed": 46,
     "tracked_links": 0,
     "search_fallback": 0,
-    "verified_product_links": 27,
+    "verified_product_links": 28,
     "held_product_links": 18,
     "historical_tracked_links": 14
   }

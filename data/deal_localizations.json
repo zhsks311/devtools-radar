@@ -4011,5 +4011,49 @@
       "conditions": "Jeu de base, ni Silksong ni le lot de bandes-son. Disponible en coréen. Steam affiche le 14 décembre sans indiquer l’heure de fin.",
       "shipping_summary": "Steam Corée : 8 250 ₩, sans code. Compte Steam requis ; paiement non testé."
     }
+  },
+  "laytr-founding-patron-kr-app-store": {
+    "en": {
+      "product": "Laytr · lifetime launch offer",
+      "summary": "Save links, screenshots or PDFs and pick a day for Laytr to bring them back. Apple devices can sync through your own iCloud.",
+      "purpose": "Save links, screenshots or PDFs and pick a day for Laytr to bring them back. Apple devices can sync through your own iCloud.",
+      "conditions": "Founding Patron is a one-time purchase with no renewal. The maker lists December 31 as the launch offer end date, with no exact time. iOS 17+ or macOS 15+.",
+      "shipping_summary": "Korean App Store: ₩44,000 for Founding Patron. The US store separately lists $24.99. No purchase made."
+    },
+    "ko": {
+      "product": "Laytr · 평생 이용권 출시가",
+      "summary": "링크나 스크린샷, PDF를 저장하고 다시 보고 싶은 날을 정해두면 그날 앱 첫 화면에 띄워줘요. 아이폰과 맥은 iCloud로 동기화할 수 있어요.",
+      "purpose": "링크나 스크린샷, PDF를 저장하고 다시 보고 싶은 날을 정해두면 그날 앱 첫 화면에 띄워줘요. 아이폰과 맥은 iCloud로 동기화할 수 있어요.",
+      "conditions": "앱에서 Founding Patron을 한 번 결제하면 갱신되지 않아요. 개발사 안내는 12월 31일까지이며 종료 시각은 미공개예요. iOS 17 또는 macOS 15 이상이 필요하고 한국어 UI는 지원 목록에 없어요.",
+      "shipping_summary": "한국 앱스토어 표시가 44,000원. 미국 스토어는 별도로 $24.99예요. 실제 결제는 하지 않았어요."
+    },
+    "zh": {
+      "product": "Laytr · 终身版首发价",
+      "summary": "保存链接、截图或 PDF，选个日子，Laytr 会在那天把它们放到首页。Apple 设备可通过自己的 iCloud 同步。",
+      "purpose": "保存链接、截图或 PDF，选个日子，Laytr 会在那天把它们放到首页。Apple 设备可通过自己的 iCloud 同步。",
+      "conditions": "Founding Patron 一次付费，无需续订。开发者标注首发价截至 12 月 31 日，未公布具体时间。需 iOS 17 或 macOS 15 以上。",
+      "shipping_summary": "韩国 App Store：₩44,000。美国区另标 $24.99。未实际付款。"
+    },
+    "ja": {
+      "product": "Laytr · 買い切り版の発売価格",
+      "summary": "リンクやスクリーンショット、PDFを保存して日付を選ぶと、その日にアプリの先頭に表示されます。Apple端末間はiCloudで同期できます。",
+      "purpose": "リンクやスクリーンショット、PDFを保存して日付を選ぶと、その日にアプリの先頭に表示されます。Apple端末間はiCloudで同期できます。",
+      "conditions": "Founding Patronは買い切りで、自動更新はありません。開発元の案内では12月31日までで、終了時刻は未掲載です。iOS 17またはmacOS 15以降。",
+      "shipping_summary": "韓国App Storeは₩44,000。米国ストアは別途$24.99。購入はしていません。"
+    },
+    "es": {
+      "product": "Laytr · precio de lanzamiento de por vida",
+      "summary": "Guarda enlaces, capturas o PDF y elige un día para volver a verlos. Los dispositivos Apple pueden sincronizarse con tu iCloud.",
+      "purpose": "Guarda enlaces, capturas o PDF y elige un día para volver a verlos. Los dispositivos Apple pueden sincronizarse con tu iCloud.",
+      "conditions": "Founding Patron se paga una vez, sin renovación. Según el creador, termina el 31 de diciembre, sin hora indicada. iOS 17 o macOS 15 en adelante.",
+      "shipping_summary": "App Store de Corea: ₩44.000. En EE. UU. figura aparte a $24,99. No se realizó ninguna compra."
+    },
+    "fr": {
+      "product": "Laytr · offre de lancement à vie",
+      "summary": "Enregistrez des liens, des captures ou des PDF, puis choisissez le jour où Laytr les remettra en avant. Vos appareils Apple peuvent se synchroniser via iCloud.",
+      "purpose": "Enregistrez des liens, des captures ou des PDF, puis choisissez le jour où Laytr les remettra en avant. Vos appareils Apple peuvent se synchroniser via iCloud.",
+      "conditions": "Founding Patron se paie une seule fois, sans renouvellement. Le créateur annonce une fin le 31 décembre, sans préciser l’heure. iOS 17 ou macOS 15 au minimum.",
+      "shipping_summary": "App Store coréen : 44 000 ₩. Le prix américain est de 24,99 $ séparément. Aucun achat effectué."
+    }
   }
 }
