@@ -4055,5 +4055,49 @@
       "conditions": "Founding Patron se paie une seule fois, sans renouvellement. Le créateur annonce une fin le 31 décembre, sans préciser l’heure. iOS 17 ou macOS 15 au minimum.",
       "shipping_summary": "App Store coréen : 44 000 ₩. Le prix américain est de 24,99 $ séparément. Aucun achat effectué."
     }
+  },
+  "dumpster-gang-steam-kr": {
+    "en": {
+      "product": "Dumpster Gang · Steam base game",
+      "summary": "Play as a raccoon, raid homes and haul the loot away in your dumpster. Go solo or play online with up to three friends.",
+      "purpose": "Play as a raccoon, raid homes and haul the loot away in your dumpster. Go solo or play online with up to three friends.",
+      "conditions": "Windows PC base game, not a bundle. Korean interface and subtitles. Steam shows December 17 as the end date, without a cutoff time.",
+      "shipping_summary": "Steam Korea: ₩10,620, no code. Steam account required; no purchase made."
+    },
+    "ko": {
+      "product": "덤스터 갱 · 스팀 본편",
+      "summary": "라쿤이 되어 집에 숨어들고 훔친 물건을 쓰레기통에 실어 도망치는 게임이에요. 혼자 하거나 친구와 최대 4명이 온라인으로 할 수 있어요.",
+      "purpose": "라쿤이 되어 집에 숨어들고 훔친 물건을 쓰레기통에 실어 도망치는 게임이에요. 혼자 하거나 친구와 최대 4명이 온라인으로 할 수 있어요.",
+      "conditions": "윈도우용 본편으로, 묶음 상품이 아니에요. 한국어 UI와 자막을 지원해요. 스팀 표시 기준 12월 17일까지이며 종료 시각은 미공개예요.",
+      "shipping_summary": "한국 스팀 10,620원. 쿠폰 없이 적용돼요. 스팀 계정이 필요하고 실제 결제는 하지 않았어요."
+    },
+    "zh": {
+      "product": "浣熊模拟器 Dumpster Gang · Steam 本体",
+      "summary": "扮演浣熊潜入民宅，用垃圾箱运走战利品。可单人玩，也可在线合作，最多四人。",
+      "purpose": "扮演浣熊潜入民宅，用垃圾箱运走战利品。可单人玩，也可在线合作，最多四人。",
+      "conditions": "Windows 本体，不是合集。支持韩语界面和字幕。Steam 标注 12 月 17 日截止，未注明具体时间。",
+      "shipping_summary": "韩国 Steam 标价 10,620 韩元，无需优惠码。需 Steam 账号，未实际购买。"
+    },
+    "ja": {
+      "product": "Dumpster Gang · Steam本編",
+      "summary": "アライグマになって民家に忍び込み、戦利品をゴミ箱に積んで逃げるゲーム。1人でも、オンラインで最大4人でも遊べます。",
+      "purpose": "アライグマになって民家に忍び込み、戦利品をゴミ箱に積んで逃げるゲーム。1人でも、オンラインで最大4人でも遊べます。",
+      "conditions": "Windows用の本編で、バンドルではありません。韓国語UI・字幕対応。Steamの表示は12月17日までで、終了時刻は未掲載。",
+      "shipping_summary": "韓国Steamで10,620ウォン。コード不要。Steamアカウントが必要で、購入は行っていません。"
+    },
+    "es": {
+      "product": "Dumpster Gang · juego base de Steam",
+      "summary": "Métete en casas como un mapache y escapa con el botín en tu contenedor. Juega en solitario o en línea con hasta cuatro personas.",
+      "purpose": "Métete en casas como un mapache y escapa con el botín en tu contenedor. Juega en solitario o en línea con hasta cuatro personas.",
+      "conditions": "Juego base para Windows, no un paquete. Interfaz y subtítulos en coreano. Steam indica el 17 de diciembre como último día, sin hora.",
+      "shipping_summary": "Steam Corea: 10.620 ₩ sin código. Se necesita cuenta de Steam; no se probó el pago."
+    },
+    "fr": {
+      "product": "Dumpster Gang · jeu de base sur Steam",
+      "summary": "Incarnez un raton laveur, infiltrez des maisons et emportez votre butin dans une benne. Jouez seul ou à quatre en ligne.",
+      "purpose": "Incarnez un raton laveur, infiltrez des maisons et emportez votre butin dans une benne. Jouez seul ou à quatre en ligne.",
+      "conditions": "Jeu de base pour Windows, hors lot. Interface et sous-titres en coréen. Steam indique le 17 décembre sans préciser l’heure de fin.",
+      "shipping_summary": "Steam Corée : 10 620 ₩ sans code. Compte Steam requis ; paiement non testé."
+    }
   }
 }

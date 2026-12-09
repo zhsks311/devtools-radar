@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:56:48Z",
+  "generated_at": "2026-12-09T07:46:38Z",
   "site": {
     "name": "DevTeardown KR",
     "url": "https://devteardown.com/ko/",
@@ -7,6 +7,132 @@
   },
   "disclosure": "제휴 여부는 각 상품 기록을 확인하세요. 복구한 한국 상품 3건은 제휴 추적 없는 판매자 직접 링크이며, 보류 기록은 현재 판매 조건을 검증하지 못했습니다.",
   "feed": [
+    {
+      "id": "dumpster-gang-steam-kr",
+      "region": "kr",
+      "target": "ko",
+      "category": "gaming",
+      "category_label": "Gaming",
+      "title_raw": "Dumpster Gang · Steam base game",
+      "product": "Dumpster Gang · Steam base game",
+      "store": "Steam (Korea)",
+      "storefront_country": "KR",
+      "price": 10620,
+      "currency": "KRW",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-09",
+      "published_at": null,
+      "expires_at": null,
+      "campaign_end_date": "2026-12-17",
+      "price_source": "retailer_product_page",
+      "price_variant": "Steam app 2870790 · package 1023805 · base game · Korean storefront",
+      "shipping": "Digital download through Steam; no shipping charge.",
+      "briefing": [
+        "Signed-out Korean Steam product page and Steam appdetails both show the base game at KRW 10,620, down from KRW 12,500. Steam displays December 17, 2026 as the end date and shows Add to Cart for package 1023805. No code or checkout performed."
+      ],
+      "source": {
+        "url": "https://store.steampowered.com/app/2870790/?cc=kr&l=koreana",
+        "label": "Steam Korea · app 2870790"
+      },
+      "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+      "link": {
+        "url": "https://store.steampowered.com/app/2870790/?cc=kr&l=koreana",
+        "tracked": false,
+        "label": "View actual product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-09T07:46:38Z",
+        "url": "https://store.steampowered.com/app/2870790/?cc=kr&l=koreana",
+        "product_match": true,
+        "evidence": "Signed-out Korean Steam product page and Steam appdetails both show the base game at KRW 10,620, down from KRW 12,500. Steam displays December 17, 2026 as the end date and shows Add to Cart for package 1023805. No code or checkout performed."
+      },
+      "price_review": {
+        "id": "dumpster-gang-steam-kr",
+        "product": "Dumpster Gang · Steam base game",
+        "seller_url": "https://store.steampowered.com/app/2870790/?cc=kr&l=koreana",
+        "recorded_price": 10620,
+        "verified_price": 10620,
+        "currency": "KRW",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-09T07:46:38Z",
+        "evidence": [
+          {
+            "url": "https://store.steampowered.com/app/2870790/?cc=kr&l=koreana",
+            "observed_at": "2026-12-09T07:46:38Z",
+            "result": "Signed-out Korean Steam product page and Steam appdetails both show the base game at KRW 10,620, down from KRW 12,500. Steam displays December 17, 2026 as the end date and shows Add to Cart for package 1023805. No code or checkout performed."
+          },
+          {
+            "url": "https://store.steampowered.com/api/appdetails?appids=2870790&cc=kr",
+            "observed_at": "2026-12-09T07:46:38Z",
+            "result": "Signed-out Korean Steam product page and Steam appdetails both show the base game at KRW 10,620, down from KRW 12,500. Steam displays December 17, 2026 as the end date and shows Add to Cart for package 1023805. No code or checkout performed."
+          }
+        ],
+        "limitations": [
+          "Exact cutoff time and checkout unverified. Seller comparison does not establish an all-time low."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "dumpster-gang-steam-kr",
+          "variant": "Steam app 2870790 · package 1023805 · base game · Korean storefront",
+          "currency": "KRW",
+          "source_url": "https://store.steampowered.com/app/2870790/?cc=kr&l=koreana",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 10620,
+          "reference_price": 12500,
+          "current_checked_at": "2026-12-09T07:46:38Z",
+          "reference_observed_at": "2026-12-09T07:46:38Z",
+          "evidence": "Signed-out Korean Steam product page and Steam appdetails both show the base game at KRW 10,620, down from KRW 12,500. Steam displays December 17, 2026 as the end date and shows Add to Cart for package 1023805. No code or checkout performed."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-09T07:46:38Z",
+        "price": 10620,
+        "currency": "KRW",
+        "source_url": "https://store.steampowered.com/app/2870790/?cc=kr&l=koreana",
+        "evidence": "Signed-out Korean Steam product page and Steam appdetails both show the base game at KRW 10,620, down from KRW 12,500. Steam displays December 17, 2026 as the end date and shows Add to Cart for package 1023805. No code or checkout performed."
+      },
+      "country_targeting": {
+        "countries": [
+          "KR"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "digital",
+        "reviewed_at": "2026-12-09T07:46:38Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [],
+        "status": "activation_unverified",
+        "delivery": "Digital download through Steam; no shipping charge.",
+        "activation": "Steam account required. Windows PC, base game. Korean interface and subtitles listed. Account-specific purchase eligibility not tested.",
+        "payment": "Korean storefront price, not final checkout.",
+        "tax": "Final checkout not tested.",
+        "returns": "Subject to Steam refund policy.",
+        "evidence_url": "https://store.steampowered.com/app/2870790/?cc=kr&l=koreana",
+        "checked_at": "2026-12-09"
+      },
+      "image": {
+        "path": "/assets/deals/dumpster-gang-press-01-a90792.webp",
+        "kind": "official_product_ui",
+        "alt": "Dumpster Gang gameplay with raccoons near a cage and a patrolling exterminator.",
+        "credit": "Coyote House Games · Dumpster Gang press kit",
+        "credit_url": "https://playdumpstergang.com/press-kit",
+        "source_page": "https://playdumpstergang.com/press-kit",
+        "source_url": "https://playdumpstergang.com/img/screenshots/dumpster-gang-screenshots.zip",
+        "rights_basis": "Screenshot 01.png from the publisher’s public downloadable press kit, used to illustrate this independent editorial listing with an untracked store link; not an open license.",
+        "processing": "Resized proportionally and encoded as WebP without cropping.",
+        "source_sha256": "256a7ee9c443c691e0ff3c3edc8259532846f58b57204013453c7d45f619013a",
+        "sha256": "a90792ef34ea7cfac8d7dec8984c5a03f721fd133cd7892526730eb5e63fa265",
+        "width": 960,
+        "height": 540,
+        "checked_at": "2026-12-09T07:46:38Z"
+      }
+    },
     {
       "id": "laytr-founding-patron-kr-app-store",
       "region": "kr",
@@ -8788,10 +8914,10 @@
     "label": "쿠팡 골드박스 — 매일 오전 7시 특가"
   },
   "stats": {
-    "feed": 46,
+    "feed": 47,
     "tracked_links": 0,
     "search_fallback": 0,
-    "verified_product_links": 28,
+    "verified_product_links": 29,
     "held_product_links": 18,
     "historical_tracked_links": 14
   }
