@@ -26,6 +26,7 @@ DETAIL_ROUTES = {
     'apps.apple.com': r'/[a-z]{2}/app/[a-z0-9-]+/id[0-9]+/?', # Exact App Store app ID; reviewed IAP tier separately.
     'www.chronoid.app': r'/pricing/?',  # Exact reviewed Lifetime offer on single-product pricing page.
     'store.steampowered.com': r'/app/(?:[0-9]+|367520/hollow_knight)/?',  # Individual game, never Steam search/category.
+    'store.nintendo.co.kr': r'/70010000042188/?',  # Reviewed Korean Switch digital base-game SKU.
     'www.hostinger.com': r'/web-hosting/?',  # Reviewed Premium tier and 48-month term; no generic campaign/search.
     'www.adobe.com': r'/kr/creativecloud\.html',  # Exact Creative Cloud suite product, not general plans/search.
     'proton.me': r'/(?:mail|drive|pass)/black-friday/?',  # Product-specific official offers; exact tier reviewed separately.

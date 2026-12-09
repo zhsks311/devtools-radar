@@ -4099,5 +4099,49 @@
       "conditions": "Jeu de base pour Windows, hors lot. Interface et sous-titres en coréen. Steam indique le 17 décembre sans préciser l’heure de fin.",
       "shipping_summary": "Steam Corée : 10 620 ₩ sans code. Compte Steam requis ; paiement non testé."
     }
+  },
+  "digimon-survive-nintendo-kr": {
+    "en": {
+      "product": "Digimon Survive · Nintendo Switch download",
+      "summary": "Follow a lost school group through a strange world. Dialogue choices change the story; recruit and evolve Digimon for turn-based battles.",
+      "purpose": "Follow a lost school group through a strange world. Dialogue choices change the story; recruit and evolve Digimon for turn-based battles.",
+      "conditions": "Single-player Switch base game. Korean and Chinese supported. The store lists December 13 at 23:59 KST as the cutoff.",
+      "shipping_summary": "₩5,990 on the Korean Nintendo Store, without a coupon. An adult Nintendo Account set to South Korea is required. No purchase made."
+    },
+    "ko": {
+      "product": "디지몬 서바이브 · 닌텐도 스위치 다운로드판",
+      "summary": "낯선 세계에 떨어진 아이들과 디지몬이 집으로 돌아가는 이야기예요. 대화에서 내린 선택이 이야기를 바꾸고, 전투에선 디지몬을 영입하고 진화시킬 수 있어요.",
+      "purpose": "낯선 세계에 떨어진 아이들과 디지몬이 집으로 돌아가는 이야기예요. 대화에서 내린 선택이 이야기를 바꾸고, 전투에선 디지몬을 영입하고 진화시킬 수 있어요.",
+      "conditions": "스위치용 1인 플레이 본편이에요. 한국어·중국어를 지원해요. 할인은 12월 13일 밤 11시 59분(한국 시간)까지예요.",
+      "shipping_summary": "한국 닌텐도 스토어에서 쿠폰 없이 5,990원. 국가가 대한민국으로 설정된 성인 닌텐도 어카운트가 필요해요. 실제 결제는 하지 않았어요."
+    },
+    "zh": {
+      "product": "数码宝贝 绝境求生 · Switch 下载版",
+      "summary": "跟随误入异世界的学生寻找归途。对话选择会改变剧情，还能招募和进化数码宝贝来参加回合制战斗。",
+      "purpose": "跟随误入异世界的学生寻找归途。对话选择会改变剧情，还能招募和进化数码宝贝来参加回合制战斗。",
+      "conditions": "Switch 单人游戏本体，支持韩语和中文。商店显示优惠于韩国时间 12 月 13 日 23:59 结束。",
+      "shipping_summary": "韩国任天堂商店售价 5,990 韩元，无需优惠码。需要地区设为韩国的成年账号，未实际付款。"
+    },
+    "ja": {
+      "product": "デジモンサヴァイブ · Switchダウンロード版",
+      "summary": "異世界に迷い込んだ子どもたちの帰り道を描く作品。会話の選択で物語が変わり、デジモンを仲間にして進化させ、ターン制のバトルに挑みます。",
+      "purpose": "異世界に迷い込んだ子どもたちの帰り道を描く作品。会話の選択で物語が変わり、デジモンを仲間にして進化させ、ターン制のバトルに挑みます。",
+      "conditions": "Switch用の1人プレイ本編。韓国語と中国語に対応。セールは韓国時間12月13日23:59まで。",
+      "shipping_summary": "韓国ニンテンドーストアで5,990ウォン。クーポン不要。韓国設定の成人アカウントが必要で、購入は未実施です。"
+    },
+    "es": {
+      "product": "Digimon Survive · descarga para Nintendo Switch",
+      "summary": "Acompaña a unos estudiantes perdidos en otro mundo. Tus decisiones cambian la historia y puedes reclutar y evolucionar Digimon para combatir por turnos.",
+      "purpose": "Acompaña a unos estudiantes perdidos en otro mundo. Tus decisiones cambian la historia y puedes reclutar y evolucionar Digimon para combatir por turnos.",
+      "conditions": "Juego base para una persona. Compatible con coreano y chino. La oferta termina el 13 de diciembre a las 23:59, hora de Corea.",
+      "shipping_summary": "5.990 ₩ en Nintendo Store Corea sin cupón. Se requiere una cuenta de adulto configurada en Corea del Sur. No se realizó la compra."
+    },
+    "fr": {
+      "product": "Digimon Survive · téléchargement Nintendo Switch",
+      "summary": "Suivez des élèves perdus dans un autre monde. Vos choix modifient le récit, et vous pouvez recruter et faire évoluer des Digimon pour les combats au tour par tour.",
+      "purpose": "Suivez des élèves perdus dans un autre monde. Vos choix modifient le récit, et vous pouvez recruter et faire évoluer des Digimon pour les combats au tour par tour.",
+      "conditions": "Jeu de base en solo, en coréen et en chinois. L’offre se termine le 13 décembre à 23 h 59, heure coréenne.",
+      "shipping_summary": "5 990 ₩ sur le Nintendo Store coréen, sans code. Compte adulte réglé sur la Corée du Sud requis. Aucun achat effectué."
+    }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:46:38Z",
+  "generated_at": "2026-12-09T11:37:03Z",
   "site": {
     "name": "DevTeardown KR",
     "url": "https://devteardown.com/ko/",
@@ -7,6 +7,126 @@
   },
   "disclosure": "제휴 여부는 각 상품 기록을 확인하세요. 복구한 한국 상품 3건은 제휴 추적 없는 판매자 직접 링크이며, 보류 기록은 현재 판매 조건을 검증하지 못했습니다.",
   "feed": [
+    {
+      "id": "digimon-survive-nintendo-kr",
+      "region": "kr",
+      "target": "ko",
+      "category": "gaming",
+      "category_label": "Gaming",
+      "title_raw": "Digimon Survive · Nintendo Switch download",
+      "product": "Digimon Survive · Nintendo Switch download",
+      "store": "Nintendo Store (Korea)",
+      "storefront_country": "KR",
+      "price": 5990,
+      "currency": "KRW",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-09",
+      "published_at": null,
+      "expires_at": "2026-12-13T14:59:00Z",
+      "price_source": "retailer_product_page",
+      "price_variant": "Nintendo Switch base-game download · KR SKU 70010000042188",
+      "shipping": "Digital download; no physical shipment.",
+      "briefing": [
+        "The direct Korean Nintendo Store SKU 70010000042188 shows available to buy, KRW 5,990 special price, KRW 59,800 regular price and sale through 2026-12-13 23:59 Korea time. No coupon indicated; no checkout performed."
+      ],
+      "source": {
+        "url": "https://store.nintendo.co.kr/70010000042188",
+        "label": "Nintendo Store Korea · 70010000042188"
+      },
+      "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+      "link": {
+        "url": "https://store.nintendo.co.kr/70010000042188",
+        "tracked": false,
+        "label": "View actual product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-09T11:37:03Z",
+        "url": "https://store.nintendo.co.kr/70010000042188",
+        "product_match": true,
+        "evidence": "The direct Korean Nintendo Store SKU 70010000042188 shows available to buy, KRW 5,990 special price, KRW 59,800 regular price and sale through 2026-12-13 23:59 Korea time. No coupon indicated; no checkout performed."
+      },
+      "price_review": {
+        "id": "digimon-survive-nintendo-kr",
+        "product": "Digimon Survive · Nintendo Switch download",
+        "seller_url": "https://store.nintendo.co.kr/70010000042188",
+        "recorded_price": 5990,
+        "verified_price": 5990,
+        "currency": "KRW",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-09T11:37:03Z",
+        "evidence": [
+          {
+            "url": "https://store.nintendo.co.kr/70010000042188",
+            "observed_at": "2026-12-09T11:37:03Z",
+            "result": "The direct Korean Nintendo Store SKU 70010000042188 shows available to buy, KRW 5,990 special price, KRW 59,800 regular price and sale through 2026-12-13 23:59 Korea time. No coupon indicated; no checkout performed."
+          }
+        ],
+        "limitations": [
+          "No account sign-in or actual payment was performed. The store comparison is not evidence of a historical low."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "digimon-survive-nintendo-kr",
+          "variant": "Nintendo Switch base-game download · KR SKU 70010000042188",
+          "currency": "KRW",
+          "source_url": "https://store.nintendo.co.kr/70010000042188",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 5990,
+          "reference_price": 59800,
+          "current_checked_at": "2026-12-09T11:37:03Z",
+          "reference_observed_at": "2026-12-09T11:37:03Z",
+          "evidence": "The direct Korean Nintendo Store SKU 70010000042188 shows available to buy, KRW 5,990 special price, KRW 59,800 regular price and sale through 2026-12-13 23:59 Korea time. No coupon indicated; no checkout performed."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-09T11:37:03Z",
+        "price": 5990,
+        "currency": "KRW",
+        "source_url": "https://store.nintendo.co.kr/70010000042188",
+        "evidence": "The direct Korean Nintendo Store SKU 70010000042188 shows available to buy, KRW 5,990 special price, KRW 59,800 regular price and sale through 2026-12-13 23:59 Korea time. No coupon indicated; no checkout performed."
+      },
+      "country_targeting": {
+        "countries": [
+          "KR"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "digital",
+        "reviewed_at": "2026-12-09T11:37:03Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [],
+        "status": "activation_unverified",
+        "delivery": "Digital download; no shipping.",
+        "activation": "The store requires an adult Nintendo Account set to South Korea for download purchases. Personal account eligibility not tested.",
+        "payment": "Korean storefront price; no checkout performed.",
+        "tax": "Final checkout not tested.",
+        "returns": "Check the Nintendo Store digital purchase terms before paying.",
+        "evidence_url": "https://store.nintendo.co.kr/70010000042188",
+        "checked_at": "2026-12-09"
+      },
+      "image": {
+        "path": "/assets/deals/digimon-survive-press-0c7290.webp",
+        "kind": "official_product_ui",
+        "alt": "Agumon warns Takuma about the fog in a Digimon Survive scene.",
+        "credit": "Bandai Namco Entertainment Europe · Digimon Survive press assets",
+        "credit_url": "https://en.bandainamcoent.eu/digimon/news/unravel-the-mysteries-of-digimon-survive-available-now-consoles-and-pc",
+        "source_page": "https://en.bandainamcoent.eu/digimon/news/unravel-the-mysteries-of-digimon-survive-available-now-consoles-and-pc",
+        "source_url": "https://static.bandainamcoent.eu/press-kits/2022/DS/20220729_DS_Launch.zip",
+        "rights_basis": "Public publisher launch press assets, Screenshot6.png, used for an independent editorial listing with an untracked link; not an open license.",
+        "processing": "Resized proportionally to WebP without cropping.",
+        "source_sha256": "1bc5c422ddda43f2cfd895d84e9f7b5ac3780f2d0d6f7415d9c55802cc3e083c",
+        "sha256": "0c72909fae2e900a9a051a2eb3537ce66d2ba43b4b2544e4df3bf565b6e44a1d",
+        "width": 960,
+        "height": 540,
+        "checked_at": "2026-12-09T11:37:03Z"
+      }
+    },
     {
       "id": "dumpster-gang-steam-kr",
       "region": "kr",
@@ -8914,10 +9034,10 @@
     "label": "쿠팡 골드박스 — 매일 오전 7시 특가"
   },
   "stats": {
-    "feed": 47,
+    "feed": 48,
     "tracked_links": 0,
     "search_fallback": 0,
-    "verified_product_links": 29,
+    "verified_product_links": 30,
     "held_product_links": 18,
     "historical_tracked_links": 14
   }
