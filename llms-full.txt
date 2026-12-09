@@ -1280,6 +1280,14 @@ A reviewed link is not proof of current stock, a discount or completed checkout.
 Prices can change. Countries below refer only to recorded delivery/activation evidence, not payment eligibility.
 Localized catalog and purchase conditions: https://devteardown.com/deals/
 
+### Dumpster Gang · Steam base game
+Seller: Steam (Korea)
+Product URL: https://store.steampowered.com/app/2870790/?cc=kr&l=koreana
+Product-link review: 2026-12-09T07:46:38Z (not a stock check)
+Recorded price: 10620 KRW. Seller price observation dated 2026-12-09T07:46:38Z.
+Delivery / activation countries with evidence: unverified.
+Discounts and historical-low claims are not established by this export.
+
 ### Laytr Founding Patron · Korea App Store
 Seller: Apple App Store KR
 Product URL: https://apps.apple.com/kr/app/laytr-save-read-later/id6803512999
