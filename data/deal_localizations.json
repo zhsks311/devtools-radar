@@ -4143,5 +4143,49 @@
       "conditions": "Jeu de base en solo, en coréen et en chinois. L’offre se termine le 13 décembre à 23 h 59, heure coréenne.",
       "shipping_summary": "5 990 ₩ sur le Nintendo Store coréen, sans code. Compte adulte réglé sur la Corée du Sud requis. Aucun achat effectué."
     }
+  },
+  "sennheiser-profile-wireless-2-channel-us-bh": {
+    "en": {
+      "product": "Sennheiser Profile Wireless · 2-person kit",
+      "summary": "Clip a mic on each person for interviews or two-person videos. Both transmitters can record backup audio, and the receiver plugs into a camera or phone.",
+      "purpose": "Clip a mic on each person for interviews or two-person videos. Both transmitters can record backup audio, and the receiver plugs into a camera or phone.",
+      "conditions": "Two transmitters, a receiver and charging bar. No extra lavalier mics. B&H shows in stock and has not listed a cutoff.",
+      "shipping_summary": "US B&H: $199.99 without a code. Free delivery shown to Des Moines, Iowa; other addresses and tax not verified."
+    },
+    "ko": {
+      "product": "젠하이저 프로파일 와이어리스 · 2인 세트",
+      "summary": "두 사람이 옷에 마이크를 하나씩 달고 인터뷰나 영상을 찍을 수 있어요. 송신기마다 백업 녹음이 되고, 수신기는 카메라나 스마트폰에 연결해요.",
+      "purpose": "두 사람이 옷에 마이크를 하나씩 달고 인터뷰나 영상을 찍을 수 있어요. 송신기마다 백업 녹음이 되고, 수신기는 카메라나 스마트폰에 연결해요.",
+      "conditions": "송신기 2개, 수신기와 충전 바가 들어 있어요. 별도 핀 마이크는 포함되지 않아요. B&H 재고 표시 확인, 종료일 미공개.",
+      "shipping_summary": "미국 B&H에서 쿠폰 없이 $199.99. 아이오와주 디모인 무료 배송 표시를 확인했어요. 다른 주소와 세금은 미확인이에요."
+    },
+    "zh": {
+      "product": "森海塞尔 Profile Wireless · 双人套装",
+      "summary": "两个人各夹一只麦克风，适合采访或双人视频。发射器可录制备份，接收器可连接相机或手机。",
+      "purpose": "两个人各夹一只麦克风，适合采访或双人视频。发射器可录制备份，接收器可连接相机或手机。",
+      "conditions": "含两只发射器、接收器和充电棒。不含额外领夹麦克风。B&H 显示有货，未公布截止时间。",
+      "shipping_summary": "美国 B&H 售价 199.99 美元，无需优惠码。示例地址爱荷华州得梅因免运费；其他地址及税未确认。"
+    },
+    "ja": {
+      "product": "ゼンハイザー Profile Wireless · 2人用セット",
+      "summary": "1人ずつマイクを服に取り付けて、対談や2人の動画を収録できます。送信機内にバックアップを残せ、受信機はカメラやスマホにつながります。",
+      "purpose": "1人ずつマイクを服に取り付けて、対談や2人の動画を収録できます。送信機内にバックアップを残せ、受信機はカメラやスマホにつながります。",
+      "conditions": "送信機2台、受信機、充電バー入り。追加のピンマイクは付属しません。B&Hは在庫あり表示、終了日は未公表。",
+      "shipping_summary": "米国B&Hでクーポン不要の199.99米ドル。アイオワ州デモインへの送料無料表示を確認。他の住所と税額は未確認。"
+    },
+    "es": {
+      "product": "Sennheiser Profile Wireless · kit para dos personas",
+      "summary": "Coloca un micrófono en cada persona para entrevistas o vídeos. Los dos transmisores pueden grabar una copia de seguridad y el receptor se conecta a una cámara o un móvil.",
+      "purpose": "Coloca un micrófono en cada persona para entrevistas o vídeos. Los dos transmisores pueden grabar una copia de seguridad y el receptor se conecta a una cámara o un móvil.",
+      "conditions": "Incluye dos transmisores, un receptor y una barra de carga. Sin micros de solapa adicionales. B&H indica existencias y no da fecha de fin.",
+      "shipping_summary": "199,99 USD en B&H EE. UU. sin código. Envío gratis mostrado para Des Moines, Iowa; otros destinos e impuestos sin comprobar."
+    },
+    "fr": {
+      "product": "Sennheiser Profile Wireless · kit pour deux personnes",
+      "summary": "Fixez un micro sur chaque personne pour vos interviews ou vidéos à deux. Chaque émetteur peut enregistrer une sauvegarde et le récepteur se branche sur une caméra ou un téléphone.",
+      "purpose": "Fixez un micro sur chaque personne pour vos interviews ou vidéos à deux. Chaque émetteur peut enregistrer une sauvegarde et le récepteur se branche sur une caméra ou un téléphone.",
+      "conditions": "Deux émetteurs, un récepteur et une barre de charge. Pas de micros-cravates supplémentaires. B&H indique du stock, sans date de fin.",
+      "shipping_summary": "199,99 $ US chez B&H, sans code. Livraison gratuite affichée pour Des Moines, dans l’Iowa ; autres adresses et taxes non vérifiées."
+    }
   }
 }
