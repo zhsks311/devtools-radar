@@ -16,7 +16,7 @@ class EveryProductVisualTest(unittest.TestCase):
     self.assertNotIn('<pre',card)
    for card in candidate_cards(lang):
     self.assertIn('<svg',card); self.assertRegex(card,r'class="product-summary">[^<]+</p>')
-  self.assertEqual(len(rows)+len(load_candidates()),112)
+  self.assertEqual(len(rows)+len(load_candidates()),113)
 
  def test_steam_kr_deep_rock_uses_verified_base_game_price_and_media(self):
   rows=json.loads(Path('data/deals.json').read_text())['feed']
@@ -250,3 +250,19 @@ class EveryProductVisualTest(unittest.TestCase):
   for lang in site_i18n.LANGS:
    self.assertIn(d['image']['path'],site_i18n.catalogue(lang,[d],loc))
    self.assertIn('billing-unit',site_i18n.billing_label(d,lang))
+
+ def test_dropzone_kr_coupon_is_not_the_base_price(self):
+  from datetime import datetime, timezone
+  from tools.deal_prices import seller_price_reference, validated_price_options
+  d=next(x for x in json.loads(Path('data/deals_en.json').read_text())['feed'] if x['id']=='dropzone-5-pro-lifetime-kr-paddle')
+  now=datetime(2026,12,9,16,6,tzinfo=timezone.utc)
+  self.assertTrue(publishable_link(d))
+  self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['KR'])
+  self.assertEqual(d['price'],47093)
+  self.assertEqual(validated_price_options(d)[0]['price'],32965)
+  self.assertIsNone(seller_price_reference(d,now=now))
+  loc=json.loads(Path('data/deal_localizations.json').read_text())
+  for lang in site_i18n.LANGS:
+   html=site_i18n.catalogue(lang,[d],loc,now=now)
+   self.assertIn(d['image']['path'],html)
+   self.assertIn('BLACKFRIDAY',html)

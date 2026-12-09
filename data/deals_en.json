@@ -1,11 +1,137 @@
 {
-  "generated_at": "2026-12-09T15:06:59Z",
+  "generated_at": "2026-12-09T16:05:25Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "dropzone-5-pro-lifetime-kr-paddle",
+      "region": "global",
+      "target": "en",
+      "category": "software",
+      "category_label": "Software",
+      "title_raw": "Dropzone 5 Pro · lifetime for Mac",
+      "product": "Dropzone 5 Pro · lifetime for Mac",
+      "store": "Aptonic · Paddle",
+      "storefront_country": null,
+      "price": 47093,
+      "currency": "KRW",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-09",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "Dropzone 5 Pro lifetime · one license · South Korea · VAT included",
+      "shipping": "Digital license",
+      "briefing": [
+        "Aptonic’s public Paddle order summary for one Dropzone 5 Pro license with South Korea selected showed KRW 32,965 including VAT (KRW 2,997) with BLACKFRIDAY automatically applied. Removing the coupon showed KRW 47,093 including VAT (KRW 4,281) for the same item. No email, card data or payment submitted. Seller has not published a cutoff. Other countries not checked."
+      ],
+      "source": {
+        "url": "https://aptonic.com/",
+        "label": "Aptonic · Dropzone 5 Pro and Paddle Korea order summary"
+      },
+      "disclosure": "Independent editorial listing; untracked seller link. No purchase or personal data submitted.",
+      "link": {
+        "url": "https://aptonic.com/",
+        "tracked": false,
+        "label": "View Dropzone 5 Pro",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-09T16:05:25Z",
+        "url": "https://aptonic.com/",
+        "product_match": true,
+        "evidence": "Aptonic’s public Paddle order summary for one Dropzone 5 Pro license with South Korea selected showed KRW 32,965 including VAT (KRW 2,997) with BLACKFRIDAY automatically applied. Removing the coupon showed KRW 47,093 including VAT (KRW 4,281) for the same item. No email, card data or payment submitted. Seller has not published a cutoff. Other countries not checked."
+      },
+      "price_review": {
+        "id": "dropzone-5-pro-lifetime-kr-paddle",
+        "product": "Dropzone 5 Pro · lifetime for Mac",
+        "seller_url": "https://aptonic.com/",
+        "recorded_price": 47093,
+        "verified_price": 47093,
+        "currency": "KRW",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-09T16:05:25Z",
+        "evidence": [
+          {
+            "url": "https://aptonic.com/",
+            "observed_at": "2026-12-09T16:05:25Z",
+            "result": "Aptonic’s public Paddle order summary for one Dropzone 5 Pro license with South Korea selected showed KRW 32,965 including VAT (KRW 2,997) with BLACKFRIDAY automatically applied. Removing the coupon showed KRW 47,093 including VAT (KRW 4,281) for the same item. No email, card data or payment submitted. Seller has not published a cutoff. Other countries not checked."
+          }
+        ],
+        "limitations": [
+          "The lower amount requires the coupon. Checkout summary only; no payment made."
+        ],
+        "billing": {
+          "type": "one_time",
+          "initial_total": 47093,
+          "currency": "KRW",
+          "checkout_verified": false
+        }
+      },
+      "latest_offer_check": {
+        "status": "seller_text_observed",
+        "observed_at": "2026-12-09T16:05:25Z",
+        "price": 47093,
+        "currency": "KRW",
+        "source_url": "https://aptonic.com/",
+        "evidence": "Aptonic’s public Paddle order summary for one Dropzone 5 Pro license with South Korea selected showed KRW 32,965 including VAT (KRW 2,997) with BLACKFRIDAY automatically applied. Removing the coupon showed KRW 47,093 including VAT (KRW 4,281) for the same item. No email, card data or payment submitted. Seller has not published a cutoff. Other countries not checked."
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "KR"
+        ],
+        "status": "verified_activation",
+        "delivery": "Digital license.",
+        "activation": "Requires macOS 13 or later. Direct Pro one-time license, not an App Store or Setapp purchase.",
+        "payment": "Public Paddle order summary for South Korea only; payment not submitted.",
+        "tax": "KRW 47,093 including VAT without coupon; KRW 32,965 including VAT with BLACKFRIDAY.",
+        "returns": "See Paddle buyer terms and Aptonic terms before buying.",
+        "evidence_url": "https://aptonic.com/",
+        "checked_at": "2026-12-09"
+      },
+      "image": {
+        "kind": "official_product_ui",
+        "path": "/assets/deals/dropzone-5-pro-press-6c1f11.webp",
+        "alt": "Dropzone 5 Mac menu-bar grid with file actions and an upload progress bar.",
+        "credit": "Aptonic · Dropzone 5 press kit",
+        "credit_url": "https://aptonic.com/support",
+        "source_page": "https://aptonic.com/support",
+        "source_url": "https://aptonic.com/Dropzone-5-Press-Kit.zip",
+        "rights_basis": "Screenshot-1.png from the public Dropzone 5 press kit supplied by Aptonic for press use; independent editorial listing, untracked link. No open license claimed.",
+        "processing": "Resized proportionally and converted to WebP without cropping.",
+        "source_sha256": "5f867b9e0f799b5dc3f4bad02fdbd1b941c9fdd34578013ee18473d42697cea5",
+        "sha256": "6c1f110331d2179a43a918003a427da4c4f9ffd22b2d7bb0cd5b69b45bc34e3b",
+        "width": 620,
+        "height": 720,
+        "checked_at": "2026-12-09T16:05:25Z"
+      },
+      "price_options": [
+        {
+          "kind": "coupon",
+          "product_id": "dropzone-5-pro-lifetime-kr-paddle",
+          "variant": "Dropzone 5 Pro lifetime · one license · South Korea · VAT included",
+          "currency": "KRW",
+          "price": 32965,
+          "source_url": "https://aptonic.com/",
+          "checked_at": "2026-12-09T16:05:25Z",
+          "evidence": "Aptonic’s public Paddle order summary for one Dropzone 5 Pro license with South Korea selected showed KRW 32,965 including VAT (KRW 2,997) with BLACKFRIDAY automatically applied. Removing the coupon showed KRW 47,093 including VAT (KRW 4,281) for the same item. No email, card data or payment submitted. Seller has not published a cutoff. Other countries not checked.",
+          "conditions": {
+            "en": "Korea checkout, VAT included: ₩47,093 without a code; ₩32,965 with BLACKFRIDAY, applied automatically from the offer button. Not a completed purchase.",
+            "ko": "한국 결제 화면에서 부가세 포함 47,093원, 행사 버튼으로 들어가면 BLACKFRIDAY가 자동 적용돼 32,965원이에요. 실제 결제는 하지 않았어요.",
+            "zh": "韩国结算含税 47,093 韩元；从活动按钮进入自动应用 BLACKFRIDAY 后为 32,965 韩元。未付款。",
+            "ja": "韓国の税込表示はクーポンなし47,093ウォン、キャンペーンボタンからBLACKFRIDAY自動適用で32,965ウォン。支払いは未実施。",
+            "es": "Pago coreano con IVA: 47.093 ₩ sin código, 32.965 ₩ con BLACKFRIDAY al entrar desde la oferta. No se efectuó el pago.",
+            "fr": "Paiement en Corée, TVA comprise : 47 093 ₩ sans code, 32 965 ₩ avec BLACKFRIDAY appliqué depuis l’offre. Aucun paiement effectué."
+          }
+        }
+      ]
+    },
     {
       "id": "logitech-mx-brio-black-us-bh",
       "region": "global",
@@ -11138,7 +11264,7 @@
     }
   },
   "stats": {
-    "feed": 59,
+    "feed": 60,
     "sources": 13
   }
 }

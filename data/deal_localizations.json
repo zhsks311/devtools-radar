@@ -4231,5 +4231,49 @@
       "conditions": "Modèle grand public noir 960-001558, différent du 705 professionnel. B&H affiche du stock, sans date de fin.",
       "shipping_summary": "169,99 $ US chez B&H, sans code. Livraison gratuite affichée pour Des Moines, Iowa ; autres adresses et taxes non vérifiées."
     }
+  },
+  "dropzone-5-pro-lifetime-kr-paddle": {
+    "en": {
+      "product": "Dropzone 5 Pro · lifetime for Mac",
+      "summary": "Drop files into a Mac menu-bar grid to move, resize, upload or share them. You can run your own actions from the grid or the terminal.",
+      "purpose": "Drop files into a Mac menu-bar grid to move, resize, upload or share them. You can run your own actions from the grid or the terminal.",
+      "conditions": "One-time Pro license bought from Aptonic, not the App Store or Setapp. macOS 13 or later. The seller hasn’t published a cutoff.",
+      "shipping_summary": "Korea checkout, VAT included: ₩47,093 without a code; ₩32,965 with BLACKFRIDAY, applied automatically from the offer button. Not a completed purchase."
+    },
+    "ko": {
+      "product": "Dropzone 5 Pro · 맥 평생 이용권",
+      "summary": "파일을 맥 메뉴 막대에 끌어 놓으면 이미지 크기를 바꾸거나 폴더로 옮기고, 클라우드에 올릴 수 있어요. 자주 쓰는 작업을 한곳에 모아두기 좋아요.",
+      "purpose": "파일을 맥 메뉴 막대에 끌어 놓으면 이미지 크기를 바꾸거나 폴더로 옮기고, 클라우드에 올릴 수 있어요. 자주 쓰는 작업을 한곳에 모아두기 좋아요.",
+      "conditions": "Aptonic에서 한 번 결제하는 Pro 이용권이에요. 앱스토어·Setapp과 별개이며 macOS 13 이상이 필요해요. 할인 종료일은 미공개예요.",
+      "shipping_summary": "한국 결제 화면에서 부가세 포함 47,093원, 행사 버튼으로 들어가면 BLACKFRIDAY가 자동 적용돼 32,965원이에요. 실제 결제는 하지 않았어요."
+    },
+    "zh": {
+      "product": "Dropzone 5 Pro · Mac 终身许可",
+      "summary": "把文件拖到 Mac 菜单栏网格，即可移动、调整图片大小、上传或分享，也可以运行自定义操作。",
+      "purpose": "把文件拖到 Mac 菜单栏网格，即可移动、调整图片大小、上传或分享，也可以运行自定义操作。",
+      "conditions": "Aptonic 官网一次性 Pro 许可，非 App Store 或 Setapp；需 macOS 13 以上，未公布截止时间。",
+      "shipping_summary": "韩国结算含税 47,093 韩元；从活动按钮进入自动应用 BLACKFRIDAY 后为 32,965 韩元。未付款。"
+    },
+    "ja": {
+      "product": "Dropzone 5 Pro · Mac買い切り版",
+      "summary": "ファイルをMacのメニューバーにドラッグすると、移動、画像のリサイズ、アップロードや共有ができます。よく使う操作をまとめられます。",
+      "purpose": "ファイルをMacのメニューバーにドラッグすると、移動、画像のリサイズ、アップロードや共有ができます。よく使う操作をまとめられます。",
+      "conditions": "Aptonic直販のPro買い切り版。App StoreやSetappとは別。macOS 13以降が必要。終了日は未公表です。",
+      "shipping_summary": "韓国の税込表示はクーポンなし47,093ウォン、キャンペーンボタンからBLACKFRIDAY自動適用で32,965ウォン。支払いは未実施。"
+    },
+    "es": {
+      "product": "Dropzone 5 Pro · licencia perpetua para Mac",
+      "summary": "Suelta archivos en la barra de menús del Mac para moverlos, cambiar el tamaño de imágenes, subirlos o compartirlos. Puedes agrupar tus acciones habituales.",
+      "purpose": "Suelta archivos en la barra de menús del Mac para moverlos, cambiar el tamaño de imágenes, subirlos o compartirlos. Puedes agrupar tus acciones habituales.",
+      "conditions": "Un pago en Aptonic, distinto de App Store y Setapp. Requiere macOS 13 o posterior. Sin fecha de cierre publicada.",
+      "shipping_summary": "Pago coreano con IVA: 47.093 ₩ sin código, 32.965 ₩ con BLACKFRIDAY al entrar desde la oferta. No se efectuó el pago."
+    },
+    "fr": {
+      "product": "Dropzone 5 Pro · licence permanente pour Mac",
+      "summary": "Déposez des fichiers dans la barre des menus du Mac pour les déplacer, redimensionner des images, les envoyer ou les partager. Regroupez vos actions courantes.",
+      "purpose": "Déposez des fichiers dans la barre des menus du Mac pour les déplacer, redimensionner des images, les envoyer ou les partager. Regroupez vos actions courantes.",
+      "conditions": "Achat unique chez Aptonic, distinct de l’App Store et de Setapp. macOS 13 ou ultérieur. Pas de date de fin annoncée.",
+      "shipping_summary": "Paiement en Corée, TVA comprise : 47 093 ₩ sans code, 32 965 ₩ avec BLACKFRIDAY appliqué depuis l’offre. Aucun paiement effectué."
+    }
   }
 }

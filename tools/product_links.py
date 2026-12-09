@@ -60,6 +60,9 @@ def direct_product_url(url):
     if u.hostname == 'www.mailerlite.com':
         # Reviewed Power plan on the official campaign, not a generic pricing or signup page.
         return url == 'https://www.mailerlite.com/black-friday-deal'
+    if u.hostname == 'aptonic.com':
+        # Single product homepage; its exact Pro purchase modal was verified.
+        return url == 'https://aptonic.com/'
     if u.hostname == 'launchultra.app':
         # Single app; exact official pricing section tested for the two-Mac license.
         return url == 'https://launchultra.app/ko/#pricing'

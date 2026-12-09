@@ -516,13 +516,13 @@ def load_deals(path=DEALS_DATA_PATH):
     return data
 
 
-def _won(deal: dict) -> str:
+def _won(deal: dict, lang: str = "ko") -> str:
     price = deal.get("price")
     if not price:
         return ""
     cur = deal.get("currency", "KRW")
     if cur == "KRW":
-        return f"{int(price):,}원"
+        return f"{int(price):,}원" if lang == "ko" else f"KRW {int(price):,}"
     prefix = {"USD": "$", "EUR": "€", "GBP": "£", "CAD": "CA$", "AUD": "A$"}.get(cur, cur + " ")
     return f"{prefix}{price:,.2f}" if price % 1 else f"{prefix}{int(price):,}"
 
@@ -585,14 +585,14 @@ def _deal_card(deal: dict, lang: str = "ko") -> str:
     else:
         cta, rel = "쿠팡에서 검색 →", "noopener nofollow"
 
-    price = _won(deal)
+    price = _won(deal, lang)
     price_html = f"<strong>{html.escape(price)}</strong>" if price else (
         '<span class="unknown">원문 가격 확인</span>' if lang == "ko" else '<span class="unknown">See price at source</span>')
     from tools.deal_prices import discount_percent, current_price_state
     verified_discount = discount_percent(deal) if current_price_state(deal)=='observed' else None
     if verified_discount is not None:
         orig = deal["original_price"]
-        orig_txt = _won({"price": orig, "currency": deal.get("currency", "KRW")})
+        orig_txt = _won({"price": orig, "currency": deal.get("currency", "KRW")}, lang)
         price_html += f"<s>{html.escape(orig_txt)}</s>"
 
     from site_i18n import visible_price_context
@@ -894,7 +894,7 @@ def generate_deals_en_html(payload: dict) -> str:
         rows = ""
         for d in cat.get("items", [])[:4]:
             link = d.get("link") or {}
-            price = _won(d) or "see source"
+            price = _won(d, "en") or "see source"
             rows += (f'<li><a href="{_safe_url(link.get("url", ""))}" target="_blank" '
                      f'rel="noopener nofollow">{html.escape(d.get("product", ""))}</a>'
                      f'<span class="p">{price}</span>'
