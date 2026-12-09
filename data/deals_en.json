@@ -1,11 +1,133 @@
 {
-  "generated_at": "2026-12-09T13:06:44Z",
+  "generated_at": "2026-12-09T15:06:59Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "logitech-mx-brio-black-us-bh",
+      "region": "global",
+      "target": "en",
+      "category": "hardware",
+      "category_label": "Hardware",
+      "title_raw": "Logitech MX Brio 4K webcam · black",
+      "product": "Logitech MX Brio 4K webcam · black",
+      "store": "B&H",
+      "storefront_country": "US",
+      "price": 169.99,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-09",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "960-001558 · B&H #1835811 · black consumer model",
+      "shipping": "Free delivery shown to the sample U.S. destination Des Moines, IA. Other addresses and international shipping unverified.",
+      "briefing": [
+        "B&H exact new manufacturer SKU 960-001558 shows USD 169.99, crossed-out USD 199.99, Holiday Savings USD 30, In Stock and Add to Cart. Free delivery shown to sample location Des Moines, IA. No code or card needed for the displayed price. Actual tax, final checkout and offer cutoff not verified."
+      ],
+      "source": {
+        "url": "https://www.bhphotovideo.com/c/product/1835811-REG/logitech_960_001558_mx_brio_4k_webcam.html",
+        "label": "B&H · MX Brio black #1835811"
+      },
+      "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+      "link": {
+        "url": "https://www.bhphotovideo.com/c/product/1835811-REG/logitech_960_001558_mx_brio_4k_webcam.html",
+        "tracked": false,
+        "label": "View exact product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-09T15:06:59Z",
+        "url": "https://www.bhphotovideo.com/c/product/1835811-REG/logitech_960_001558_mx_brio_4k_webcam.html",
+        "product_match": true,
+        "evidence": "B&H exact new manufacturer SKU 960-001558 shows USD 169.99, crossed-out USD 199.99, Holiday Savings USD 30, In Stock and Add to Cart. Free delivery shown to sample location Des Moines, IA. No code or card needed for the displayed price. Actual tax, final checkout and offer cutoff not verified."
+      },
+      "price_review": {
+        "id": "logitech-mx-brio-black-us-bh",
+        "product": "Logitech MX Brio 4K webcam · black",
+        "seller_url": "https://www.bhphotovideo.com/c/product/1835811-REG/logitech_960_001558_mx_brio_4k_webcam.html",
+        "recorded_price": 169.99,
+        "verified_price": 169.99,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-09T15:06:59Z",
+        "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1835811-REG/logitech_960_001558_mx_brio_4k_webcam.html",
+            "observed_at": "2026-12-09T15:06:59Z",
+            "result": "B&H exact new manufacturer SKU 960-001558 shows USD 169.99, crossed-out USD 199.99, Holiday Savings USD 30, In Stock and Add to Cart. Free delivery shown to sample location Des Moines, IA. No code or card needed for the displayed price. Actual tax, final checkout and offer cutoff not verified."
+          }
+        ],
+        "limitations": [
+          "B&H comparison is seller-displayed, not price history. The manufacturer press release listed a $199.99 suggested retail price at launch. No actual checkout, cutoff or address-specific tax verified."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "logitech-mx-brio-black-us-bh",
+          "variant": "960-001558 · B&H #1835811 · black consumer model",
+          "currency": "USD",
+          "source_url": "https://www.bhphotovideo.com/c/product/1835811-REG/logitech_960_001558_mx_brio_4k_webcam.html",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 169.99,
+          "reference_price": 199.99,
+          "current_checked_at": "2026-12-09T15:06:59Z",
+          "reference_observed_at": "2026-12-09T15:06:59Z",
+          "evidence": "B&H exact new manufacturer SKU 960-001558 shows USD 169.99, crossed-out USD 199.99, Holiday Savings USD 30, In Stock and Add to Cart. Free delivery shown to sample location Des Moines, IA. No code or card needed for the displayed price. Actual tax, final checkout and offer cutoff not verified."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-09T15:06:59Z",
+        "price": 169.99,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/1835811-REG/logitech_960_001558_mx_brio_4k_webcam.html",
+        "evidence": "B&H exact new manufacturer SKU 960-001558 shows USD 169.99, crossed-out USD 199.99, Holiday Savings USD 30, In Stock and Add to Cart. Free delivery shown to sample location Des Moines, IA. No code or card needed for the displayed price. Actual tax, final checkout and offer cutoff not verified."
+      },
+      "country_targeting": {
+        "countries": [
+          "US"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-09T15:06:59Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "Free delivery shown to the sample U.S. destination Des Moines, IA. Other addresses and international shipping unverified.",
+        "activation": "USB webcam, consumer MX Brio. Not the MX Brio 705 for Business. Logitech software is optional for advanced controls.",
+        "payment": "No coupon required for the advertised price. Checkout not tested.",
+        "tax": "Final tax not tested.",
+        "returns": "The retailer lists extended returns through February 1, 2027, subject to its policy.",
+        "evidence_url": "https://www.bhphotovideo.com/c/product/1835811-REG/logitech_960_001558_mx_brio_4k_webcam.html",
+        "checked_at": "2026-12-09"
+      },
+      "image": {
+        "kind": "official_product_photo",
+        "path": "/assets/deals/logitech-mx-brio-press-a31885.webp",
+        "alt": "Logitech press photo of an MX Brio webcam in a dark finish; setup shown is illustrative.",
+        "credit": "Logitech / Business Wire · MX Brio launch release",
+        "credit_url": "https://news.logitech.com/press-releases/news-details/2024/Logitech-Introduces-MX-Brio-Its-Most-Advanced-Webcam-Designed-for-the-Evolving-Ways-of-Working-and-Streaming/default.aspx",
+        "source_page": "https://news.logitech.com/press-releases/news-details/2024/Logitech-Introduces-MX-Brio-Its-Most-Advanced-Webcam-Designed-for-the-Evolving-Ways-of-Working-and-Streaming/default.aspx",
+        "source_url": "https://s24.q4cdn.com/131595232/files/doc_multimedia/MX_Brio.jpg",
+        "rights_basis": "Original Logitech newsroom press download supplied with MX Brio launch release, for an independent editorial listing with an untracked link. The launch photo illustrates the model family, not a guarantee of the package or finish. Not an open license.",
+        "processing": "Resized proportionally and encoded as WebP without cropping.",
+        "source_sha256": "dd3853bb8f23e96a84a7447e59eeaf2781fba11a24185715938f3d86517fea99",
+        "sha256": "a31885ed701ebfd7057f813185e764ae87bd6c9dffcea8582b985e8d7b29d1fc",
+        "width": 840,
+        "height": 840,
+        "checked_at": "2026-12-09T15:06:59Z"
+      }
+    },
     {
       "id": "sennheiser-profile-wireless-2-channel-us-bh",
       "region": "global",
@@ -11016,7 +11138,7 @@
     }
   },
   "stats": {
-    "feed": 58,
+    "feed": 59,
     "sources": 13
   }
 }
