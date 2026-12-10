@@ -1504,6 +1504,14 @@ Recorded price: 7700 KRW. Seller price observation dated 2026-11-18T02:28:37.655
 Delivery / activation countries with evidence: JP, KR.
 Discounts and historical-low claims are not established by this export.
 
+### Sennheiser MKE 600
+Seller: B&H
+Product URL: https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html
+Product-link review: 2026-12-10T02:07:08Z (not a stock check)
+Recorded price: 279 USD. Seller price observation dated 2026-12-10T02:07:08Z.
+Delivery / activation countries with evidence: US.
+Discounts and historical-low claims are not established by this export.
+
 ### Kounts · Lifetime Member
 Seller: Apple App Store (Korea)
 Product URL: https://apps.apple.com/kr/app/kounts-%EB%94%94%EB%8D%B0%EC%9D%B4-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%EC%9C%84%EC%A0%AF/id6745823863
