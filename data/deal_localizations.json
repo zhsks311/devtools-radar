@@ -4495,5 +4495,49 @@
       "conditions": "Jeu de base pour Windows, ni démo gratuite ni lot. Steam indique le 17 décembre comme date de fin, sans heure vérifiée.",
       "shipping_summary": "6 820 ₩ sur Steam Corée. Téléchargement numérique avec compte Steam."
     }
+  },
+  "house-flipper-2-steam-kr": {
+    "en": {
+      "product": "House Flipper 2",
+      "summary": "Buy run-down homes, clean them up, renovate rooms and sell the finished properties. Story and sandbox support online co-op for 2–4 players.",
+      "purpose": "Buy run-down homes, clean them up, renovate rooms and sell the finished properties. Story and sandbox support online co-op for 2–4 players.",
+      "conditions": "Windows base game, not DLC or a bundle. Steam displays December 17 as the end date; exact time unverified.",
+      "shipping_summary": "₩19,250 on Korean Steam. Digital download; Steam account required."
+    },
+    "ko": {
+      "product": "하우스 플리퍼 2",
+      "summary": "낡은 집을 사서 치우고 고친 뒤 되파는 리모델링 게임이에요. 혼자 꾸미거나 스토리와 샌드박스에서 2~4인 온라인 협동으로 즐길 수 있어요.",
+      "purpose": "낡은 집을 사서 치우고 고친 뒤 되파는 리모델링 게임이에요. 혼자 꾸미거나 스토리와 샌드박스에서 2~4인 온라인 협동으로 즐길 수 있어요.",
+      "conditions": "윈도우용 본편이에요. DLC와 번들은 제외예요. 스팀 표기상 12월 17일 종료이며 정확한 시각은 확인되지 않았어요.",
+      "shipping_summary": "한국 스팀 19,250원. 스팀 계정이 필요한 다운로드판이에요."
+    },
+    "zh": {
+      "product": "House Flipper 2 · 房产达人2",
+      "summary": "买下旧房，打扫、翻新再转卖。剧情和沙盒均支持 2–4 人在线合作。",
+      "purpose": "买下旧房，打扫、翻新再转卖。剧情和沙盒均支持 2–4 人在线合作。",
+      "conditions": "Windows 游戏本体，不含 DLC 或捆绑包。Steam 标明 12 月 17 日结束，具体时间未确认。",
+      "shipping_summary": "韩国 Steam 标价 19,250 韩元。数字下载，需要 Steam 账户。"
+    },
+    "ja": {
+      "product": "House Flipper 2",
+      "summary": "古い家を買い、掃除やリフォームをして売却するゲーム。ストーリーとサンドボックスで2〜4人のオンライン協力プレイができます。",
+      "purpose": "古い家を買い、掃除やリフォームをして売却するゲーム。ストーリーとサンドボックスで2〜4人のオンライン協力プレイができます。",
+      "conditions": "Windows用の本編。DLCやセット商品は対象外。Steamの終了日表示は12月17日で、時刻は未確認です。",
+      "shipping_summary": "韓国Steamで19,250ウォン。ダウンロード版でSteamアカウントが必要です。"
+    },
+    "es": {
+      "product": "House Flipper 2",
+      "summary": "Compra casas viejas, límpialas, reforma las habitaciones y véndelas. La historia y el modo libre admiten cooperativo en línea para 2–4 personas.",
+      "purpose": "Compra casas viejas, límpialas, reforma las habitaciones y véndelas. La historia y el modo libre admiten cooperativo en línea para 2–4 personas.",
+      "conditions": "Juego base para Windows, sin DLC ni paquetes. Steam indica el 17 de diciembre como fin de la oferta, sin hora confirmada.",
+      "shipping_summary": "19.250 ₩ en Steam Corea. Descarga digital con cuenta de Steam."
+    },
+    "fr": {
+      "product": "House Flipper 2",
+      "summary": "Achetez des maisons délabrées, nettoyez-les, rénovez-les et revendez-les. Les modes histoire et bac à sable acceptent 2 à 4 joueurs en coopération en ligne.",
+      "purpose": "Achetez des maisons délabrées, nettoyez-les, rénovez-les et revendez-les. Les modes histoire et bac à sable acceptent 2 à 4 joueurs en coopération en ligne.",
+      "conditions": "Jeu de base pour Windows, hors DLC et lots. Steam indique le 17 décembre comme date de fin, sans heure vérifiée.",
+      "shipping_summary": "19 250 ₩ sur Steam Corée. Téléchargement numérique avec compte Steam."
+    }
   }
 }

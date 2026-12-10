@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:06:43Z",
+  "generated_at": "2026-12-10T07:37:39Z",
   "site": {
     "name": "DevTeardown KR",
     "url": "https://devteardown.com/ko/",
@@ -7,6 +7,132 @@
   },
   "disclosure": "제휴 여부는 각 상품 기록을 확인하세요. 복구한 한국 상품 3건은 제휴 추적 없는 판매자 직접 링크이며, 보류 기록은 현재 판매 조건을 검증하지 못했습니다.",
   "feed": [
+    {
+      "id": "house-flipper-2-steam-kr",
+      "region": "kr",
+      "target": "ko",
+      "category": "gaming",
+      "category_label": "Gaming",
+      "title_raw": "House Flipper 2",
+      "product": "House Flipper 2",
+      "store": "Steam (Korea)",
+      "storefront_country": "KR",
+      "price": 19250,
+      "currency": "KRW",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-10",
+      "published_at": null,
+      "expires_at": null,
+      "campaign_end_date": "2026-12-17",
+      "price_source": "retailer_product_page",
+      "price_variant": "Steam app 1190970 · package 409945 · Windows base game · Korean storefront",
+      "shipping": "Digital download through Steam; no shipping charge.",
+      "briefing": [
+        "The signed-out Korean Steam page and appdetails both show package 409945 base game at KRW 19,250, comparison KRW 35,000. The product page shows Add to Cart and December 17, 2026 as the offer end date; no exact cutoff time, account-specific eligibility, or checkout verified. Not DLC or a bundle."
+      ],
+      "source": {
+        "url": "https://store.steampowered.com/app/1190970/?cc=kr&l=koreana",
+        "label": "Steam Korea · app 1190970"
+      },
+      "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+      "link": {
+        "url": "https://store.steampowered.com/app/1190970/?cc=kr&l=koreana",
+        "tracked": false,
+        "label": "View actual product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-10T07:37:39Z",
+        "url": "https://store.steampowered.com/app/1190970/?cc=kr&l=koreana",
+        "product_match": true,
+        "evidence": "The signed-out Korean Steam page and appdetails both show package 409945 base game at KRW 19,250, comparison KRW 35,000. The product page shows Add to Cart and December 17, 2026 as the offer end date; no exact cutoff time, account-specific eligibility, or checkout verified. Not DLC or a bundle."
+      },
+      "price_review": {
+        "id": "house-flipper-2-steam-kr",
+        "product": "House Flipper 2",
+        "seller_url": "https://store.steampowered.com/app/1190970/?cc=kr&l=koreana",
+        "recorded_price": 19250,
+        "verified_price": 19250,
+        "currency": "KRW",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-10T07:37:39Z",
+        "evidence": [
+          {
+            "url": "https://store.steampowered.com/app/1190970/?cc=kr&l=koreana",
+            "observed_at": "2026-12-10T07:37:39Z",
+            "result": "The signed-out Korean Steam page and appdetails both show package 409945 base game at KRW 19,250, comparison KRW 35,000. The product page shows Add to Cart and December 17, 2026 as the offer end date; no exact cutoff time, account-specific eligibility, or checkout verified. Not DLC or a bundle."
+          },
+          {
+            "url": "https://store.steampowered.com/api/appdetails?appids=1190970&cc=kr&filters=price_overview",
+            "observed_at": "2026-12-10T07:37:39Z",
+            "result": "The signed-out Korean Steam page and appdetails both show package 409945 base game at KRW 19,250, comparison KRW 35,000. The product page shows Add to Cart and December 17, 2026 as the offer end date; no exact cutoff time, account-specific eligibility, or checkout verified. Not DLC or a bundle."
+          }
+        ],
+        "limitations": [
+          "Exact cutoff time and checkout unverified. Seller comparison does not establish an all-time low."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "house-flipper-2-steam-kr",
+          "variant": "Steam app 1190970 · package 409945 · Windows base game · Korean storefront",
+          "currency": "KRW",
+          "source_url": "https://store.steampowered.com/app/1190970/?cc=kr&l=koreana",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 19250,
+          "reference_price": 35000,
+          "current_checked_at": "2026-12-10T07:37:39Z",
+          "reference_observed_at": "2026-12-10T07:37:39Z",
+          "evidence": "The signed-out Korean Steam page and appdetails both show package 409945 base game at KRW 19,250, comparison KRW 35,000. The product page shows Add to Cart and December 17, 2026 as the offer end date; no exact cutoff time, account-specific eligibility, or checkout verified. Not DLC or a bundle."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-10T07:37:39Z",
+        "price": 19250,
+        "currency": "KRW",
+        "source_url": "https://store.steampowered.com/app/1190970/?cc=kr&l=koreana",
+        "evidence": "The signed-out Korean Steam page and appdetails both show package 409945 base game at KRW 19,250, comparison KRW 35,000. The product page shows Add to Cart and December 17, 2026 as the offer end date; no exact cutoff time, account-specific eligibility, or checkout verified. Not DLC or a bundle."
+      },
+      "country_targeting": {
+        "countries": [
+          "KR"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "digital",
+        "reviewed_at": "2026-12-10T07:37:39Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [],
+        "status": "activation_unverified",
+        "delivery": "Digital download through Steam; no shipping charge.",
+        "activation": "Steam account required. Windows PC base game. Steam lists Korean interface and subtitles. Account-specific purchase eligibility was not tested.",
+        "payment": "Korean storefront price, not final checkout.",
+        "tax": "Final checkout not tested.",
+        "returns": "Subject to Steam refund policy.",
+        "evidence_url": "https://store.steampowered.com/app/1190970/?cc=kr&l=koreana",
+        "checked_at": "2026-12-10"
+      },
+      "image": {
+        "kind": "official_product_photo",
+        "path": "/assets/deals/house-flipper-2-press-8ad9c4.webp",
+        "alt": "Official House Flipper 2 screenshot showing a furnished living room and wall shelving.",
+        "credit": "Frozen District · House Flipper 2 press kit",
+        "credit_url": "https://www.keymailer.co/g/games/95486de8",
+        "source_page": "https://www.keymailer.co/g/games/95486de8",
+        "source_url": "https://drive.google.com/file/d/1XPBzeRw6mSINZTvIb2DGXBqL7I6D86Tw/view",
+        "rights_basis": "The publisher’s Keymailer press pack expressly provides approved images for media use. Exact Screenshot_2024-03-01_12-28-10.png from the Spring Update screenshots in the linked public press folder; credited independent editorial use with an untracked Steam link. Not an open license.",
+        "processing": "Resized proportionally and encoded as WebP without cropping.",
+        "source_sha256": "00568541e2800bc8b697063759c27217c4a538f2ed1b35ddbff6083aa7b7c5ba",
+        "sha256": "8ad9c406c70b3e1d7d93cdacac83b5aa122991fa580854a329633cc21f5e2d4a",
+        "width": 960,
+        "height": 540,
+        "checked_at": "2026-12-10T07:37:39Z"
+      }
+    },
     {
       "id": "model-kit-shop-simulator-steam-kr",
       "region": "kr",
@@ -9160,10 +9286,10 @@
     "label": "쿠팡 골드박스 — 매일 오전 7시 특가"
   },
   "stats": {
-    "feed": 49,
+    "feed": 50,
     "tracked_links": 0,
     "search_fallback": 0,
-    "verified_product_links": 31,
+    "verified_product_links": 32,
     "held_product_links": 18,
     "historical_tracked_links": 14
   }
