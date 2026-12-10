@@ -1504,6 +1504,14 @@ Recorded price: 7700 KRW. Seller price observation dated 2026-11-18T02:28:37.655
 Delivery / activation countries with evidence: JP, KR.
 Discounts and historical-low claims are not established by this export.
 
+### Kounts · Lifetime Member
+Seller: Apple App Store (Korea)
+Product URL: https://apps.apple.com/kr/app/kounts-%EB%94%94%EB%8D%B0%EC%9D%B4-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%EC%9C%84%EC%A0%AF/id6745823863
+Product-link review: 2026-12-10T00:35:58Z (not a stock check)
+Recorded price: 28000 KRW. Seller price observation dated 2026-12-10T00:35:58Z.
+Delivery / activation countries with evidence: KR.
+Discounts and historical-low claims are not established by this export.
+
 ### NotchNook Pro · lifetime for 2 Macs
 Seller: lo.cafe · Stripe
 Product URL: https://lo.cafe/notchnook/
