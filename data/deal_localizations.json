@@ -4539,5 +4539,49 @@
       "conditions": "Jeu de base pour Windows, hors DLC et lots. Steam indique le 17 décembre comme date de fin, sans heure vérifiée.",
       "shipping_summary": "19 250 ₩ sur Steam Corée. Téléchargement numérique avec compte Steam."
     }
+  },
+  "generation-zero-steam-kr": {
+    "en": {
+      "product": "Generation Zero",
+      "summary": "Explore an alternate 1980s Sweden overrun by machines, alone or with up to three friends online.",
+      "purpose": "Explore an alternate 1980s Sweden overrun by machines, alone or with up to three friends online.",
+      "conditions": "Windows base game only. No Korean support. Steam shows December 17 as the end date; exact time unverified.",
+      "shipping_summary": "₩3,380 on Korean Steam. Digital download; Steam account required."
+    },
+    "ko": {
+      "product": "제너레이션 제로",
+      "summary": "기계에 점령당한 가상의 1980년대 스웨덴을 탐험하는 오픈월드 게임이에요. 혼자 또는 최대 4명이 온라인으로 함께 플레이할 수 있어요.",
+      "purpose": "기계에 점령당한 가상의 1980년대 스웨덴을 탐험하는 오픈월드 게임이에요. 혼자 또는 최대 4명이 온라인으로 함께 플레이할 수 있어요.",
+      "conditions": "윈도우 본편만 해당하고 한국어는 지원하지 않아요. 스팀 표기상 12월 17일 종료이며 정확한 시각은 확인되지 않았어요.",
+      "shipping_summary": "한국 스팀 3,380원. 스팀 계정이 필요한 다운로드판이에요."
+    },
+    "zh": {
+      "product": "Generation Zero",
+      "summary": "独自或与最多三名好友联机，探索被机器占领的架空 1980 年代瑞典。",
+      "purpose": "独自或与最多三名好友联机，探索被机器占领的架空 1980 年代瑞典。",
+      "conditions": "仅限 Windows 本体，不支持韩语。Steam 标明 12 月 17 日结束，具体时间未确认。",
+      "shipping_summary": "韩国 Steam 标价 3,380 韩元。数字下载，需要 Steam 账户。"
+    },
+    "ja": {
+      "product": "Generation Zero",
+      "summary": "機械に占領された架空の1980年代のスウェーデンを、ソロまたは最大4人のオンライン協力で探索します。",
+      "purpose": "機械に占領された架空の1980年代のスウェーデンを、ソロまたは最大4人のオンライン協力で探索します。",
+      "conditions": "Windows用の本編のみ。韓国語非対応。Steamの終了日表示は12月17日で、時刻は未確認です。",
+      "shipping_summary": "韓国Steamで3,380ウォン。ダウンロード版でSteamアカウントが必要です。"
+    },
+    "es": {
+      "product": "Generation Zero",
+      "summary": "Explora una Suecia alternativa de los años ochenta invadida por máquinas, en solitario o en cooperativo en línea con hasta tres amigos.",
+      "purpose": "Explora una Suecia alternativa de los años ochenta invadida por máquinas, en solitario o en cooperativo en línea con hasta tres amigos.",
+      "conditions": "Solo juego base para Windows, sin coreano. Steam indica que termina el 17 de diciembre, sin hora confirmada.",
+      "shipping_summary": "3.380 ₩ en Steam Corea. Descarga digital con cuenta de Steam."
+    },
+    "fr": {
+      "product": "Generation Zero",
+      "summary": "Explorez une Suède alternative des années 1980 envahie par des machines, en solo ou en ligne avec trois amis au maximum.",
+      "purpose": "Explorez une Suède alternative des années 1980 envahie par des machines, en solo ou en ligne avec trois amis au maximum.",
+      "conditions": "Jeu de base Windows uniquement, sans coréen. Steam indique le 17 décembre comme date de fin, sans heure vérifiée.",
+      "shipping_summary": "3 380 ₩ sur Steam Corée. Téléchargement numérique avec compte Steam."
+    }
   }
 }

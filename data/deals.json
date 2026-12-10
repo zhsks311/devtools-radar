@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:37:39Z",
+  "generated_at": "2026-12-10T13:55:49Z",
   "site": {
     "name": "DevTeardown KR",
     "url": "https://devteardown.com/ko/",
@@ -7,6 +7,132 @@
   },
   "disclosure": "제휴 여부는 각 상품 기록을 확인하세요. 복구한 한국 상품 3건은 제휴 추적 없는 판매자 직접 링크이며, 보류 기록은 현재 판매 조건을 검증하지 못했습니다.",
   "feed": [
+    {
+      "id": "generation-zero-steam-kr",
+      "region": "kr",
+      "target": "ko",
+      "category": "gaming",
+      "category_label": "Gaming",
+      "title_raw": "Generation Zero",
+      "product": "Generation Zero",
+      "store": "Steam (Korea)",
+      "storefront_country": "KR",
+      "price": 3380,
+      "currency": "KRW",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-10",
+      "published_at": null,
+      "expires_at": null,
+      "campaign_end_date": "2026-12-17",
+      "price_source": "retailer_product_page",
+      "price_variant": "Steam app 704270 · package 203146 · Windows base game · Korean storefront",
+      "shipping": "Digital download through Steam; no shipping charge.",
+      "briefing": [
+        "Korean Steam base-game purchase panel with package 203146 and KR appdetails show KRW 3,380 and KRW 26,000 seller reference, 87% off. Purchase button shown and end date December 17, 2026; cutoff time and account checkout not verified. No DLC or bundle. Korean not supported."
+      ],
+      "source": {
+        "url": "https://store.steampowered.com/app/704270/?cc=kr&l=koreana",
+        "label": "Steam Korea · app 704270"
+      },
+      "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+      "link": {
+        "url": "https://store.steampowered.com/app/704270/?cc=kr&l=koreana",
+        "tracked": false,
+        "label": "View actual product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-10T13:55:49Z",
+        "url": "https://store.steampowered.com/app/704270/?cc=kr&l=koreana",
+        "product_match": true,
+        "evidence": "Korean Steam base-game purchase panel with package 203146 and KR appdetails show KRW 3,380 and KRW 26,000 seller reference, 87% off. Purchase button shown and end date December 17, 2026; cutoff time and account checkout not verified. No DLC or bundle. Korean not supported."
+      },
+      "price_review": {
+        "id": "generation-zero-steam-kr",
+        "product": "Generation Zero",
+        "seller_url": "https://store.steampowered.com/app/704270/?cc=kr&l=koreana",
+        "recorded_price": 3380,
+        "verified_price": 3380,
+        "currency": "KRW",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-10T13:55:49Z",
+        "evidence": [
+          {
+            "url": "https://store.steampowered.com/app/704270/?cc=kr&l=koreana",
+            "observed_at": "2026-12-10T13:55:49Z",
+            "result": "Korean Steam base-game purchase panel with package 203146 and KR appdetails show KRW 3,380 and KRW 26,000 seller reference, 87% off. Purchase button shown and end date December 17, 2026; cutoff time and account checkout not verified. No DLC or bundle. Korean not supported."
+          },
+          {
+            "url": "https://store.steampowered.com/api/appdetails?appids=704270&cc=kr&filters=price_overview",
+            "observed_at": "2026-12-10T13:55:49Z",
+            "result": "Korean Steam base-game purchase panel with package 203146 and KR appdetails show KRW 3,380 and KRW 26,000 seller reference, 87% off. Purchase button shown and end date December 17, 2026; cutoff time and account checkout not verified. No DLC or bundle. Korean not supported."
+          }
+        ],
+        "limitations": [
+          "Exact cutoff time and checkout unverified. Seller comparison does not establish an all-time low."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "generation-zero-steam-kr",
+          "variant": "Steam app 704270 · package 203146 · Windows base game · Korean storefront",
+          "currency": "KRW",
+          "source_url": "https://store.steampowered.com/app/704270/?cc=kr&l=koreana",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 3380,
+          "reference_price": 26000,
+          "current_checked_at": "2026-12-10T13:55:49Z",
+          "reference_observed_at": "2026-12-10T13:55:49Z",
+          "evidence": "Korean Steam base-game purchase panel with package 203146 and KR appdetails show KRW 3,380 and KRW 26,000 seller reference, 87% off. Purchase button shown and end date December 17, 2026; cutoff time and account checkout not verified. No DLC or bundle. Korean not supported."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-10T13:55:49Z",
+        "price": 3380,
+        "currency": "KRW",
+        "source_url": "https://store.steampowered.com/app/704270/?cc=kr&l=koreana",
+        "evidence": "Korean Steam base-game purchase panel with package 203146 and KR appdetails show KRW 3,380 and KRW 26,000 seller reference, 87% off. Purchase button shown and end date December 17, 2026; cutoff time and account checkout not verified. No DLC or bundle. Korean not supported."
+      },
+      "country_targeting": {
+        "countries": [
+          "KR"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "digital",
+        "reviewed_at": "2026-12-10T13:55:49Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [],
+        "status": "activation_unverified",
+        "delivery": "Digital download through Steam; no shipping charge.",
+        "activation": "Steam account required. Windows PC base game. Korean not supported. Account-specific checkout not tested.",
+        "payment": "Korean storefront price, not final checkout.",
+        "tax": "Final checkout not tested.",
+        "returns": "Subject to Steam refund policy.",
+        "evidence_url": "https://store.steampowered.com/app/704270/?cc=kr&l=koreana",
+        "checked_at": "2026-12-10"
+      },
+      "image": {
+        "kind": "official_product_photo",
+        "path": "/assets/deals/generation-zero-press-b82527.webp",
+        "alt": "Official Generation Zero gameplay screenshot from Avalanche Studios Group.",
+        "credit": "Avalanche Studios Group · Generation Zero press room",
+        "credit_url": "https://avalanchestudios.com/press",
+        "source_page": "https://avalanchestudios.com/press",
+        "source_url": "https://images.prismic.io/avalanche-studios/5f4ebcfa-8970-41af-9a9a-4c6d58d091ba_Generation+Zero+Screenshot+Tank+02.jpg?auto=compress,format",
+        "rights_basis": "Public publisher press-room asset for this exact title, listed as Screenshot Tank 02. Credited independent editorial coverage with an untracked Steam link; not an open license.",
+        "processing": "Resized proportionally and encoded as WebP without cropping.",
+        "source_sha256": "d13f429a3509d82669971367a77d3cf1822fc7f5c08c19e6b56dbf5339134757",
+        "sha256": "b82527febde1b0ecc066a1a3a5e8292ea3ca152ba572dfcb3b35c4d66dadda3a",
+        "width": 960,
+        "height": 540,
+        "checked_at": "2026-12-10T13:55:49Z"
+      }
+    },
     {
       "id": "house-flipper-2-steam-kr",
       "region": "kr",
@@ -9286,10 +9412,10 @@
     "label": "쿠팡 골드박스 — 매일 오전 7시 특가"
   },
   "stats": {
-    "feed": 50,
+    "feed": 51,
     "tracked_links": 0,
     "search_fallback": 0,
-    "verified_product_links": 32,
+    "verified_product_links": 33,
     "held_product_links": 18,
     "historical_tracked_links": 14
   }
