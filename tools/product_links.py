@@ -63,6 +63,8 @@ def direct_product_url(url):
     if u.hostname == 'aptonic.com':
         # Single product homepage; its exact Pro purchase modal was verified.
         return url == 'https://aptonic.com/'
+    if u.hostname == 'lo.cafe':
+        return url == 'https://lo.cafe/notchnook/'
     if u.hostname == 'launchultra.app':
         # Single app; exact official pricing section tested for the two-Mac license.
         return url == 'https://launchultra.app/ko/#pricing'

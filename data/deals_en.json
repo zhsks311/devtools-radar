@@ -1,11 +1,132 @@
 {
-  "generated_at": "2026-12-09T16:05:25Z",
+  "generated_at": "2026-12-10T00:15:58Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "notchnook-pro-lifetime-kr-christmas",
+      "region": "global",
+      "target": "en",
+      "category": "software",
+      "category_label": "Software",
+      "title_raw": "NotchNook Pro · lifetime for 2 Macs",
+      "product": "NotchNook Pro · lifetime for 2 Macs",
+      "store": "lo.cafe · Stripe",
+      "storefront_country": null,
+      "price": 15,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-10",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "NotchNook Pro · standalone macOS lifetime license · 2 Macs",
+      "shipping": "Digital license",
+      "briefing": [
+        "lo.cafe product page shows USD 15 against a USD 19 seller comparison for the same standalone lifetime license on two Macs. The Stripe checkout showed NotchNook Pro at USD 15 with South Korea selected in billing country. No personal or payment details submitted. Tax treatment, final charge and exact cutoff time/time zone not verified. Seller displays December 25 as the end date."
+      ],
+      "source": {
+        "url": "https://lo.cafe/notchnook/",
+        "label": "lo.cafe · NotchNook Pro and Stripe billing quote"
+      },
+      "disclosure": "Independent editorial listing; untracked seller link. No purchase or personal data submitted.",
+      "link": {
+        "url": "https://lo.cafe/notchnook/",
+        "tracked": false,
+        "label": "View NotchNook Pro",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-10T00:15:58Z",
+        "url": "https://lo.cafe/notchnook/",
+        "product_match": true,
+        "evidence": "lo.cafe product page shows USD 15 against a USD 19 seller comparison for the same standalone lifetime license on two Macs. The Stripe checkout showed NotchNook Pro at USD 15 with South Korea selected in billing country. No personal or payment details submitted. Tax treatment, final charge and exact cutoff time/time zone not verified. Seller displays December 25 as the end date."
+      },
+      "price_review": {
+        "id": "notchnook-pro-lifetime-kr-christmas",
+        "product": "NotchNook Pro · lifetime for 2 Macs",
+        "seller_url": "https://lo.cafe/notchnook/",
+        "recorded_price": 15,
+        "verified_price": 15,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-10T00:15:58Z",
+        "evidence": [
+          {
+            "url": "https://lo.cafe/notchnook/",
+            "observed_at": "2026-12-10T00:15:58Z",
+            "result": "lo.cafe product page shows USD 15 against a USD 19 seller comparison for the same standalone lifetime license on two Macs. The Stripe checkout showed NotchNook Pro at USD 15 with South Korea selected in billing country. No personal or payment details submitted. Tax treatment, final charge and exact cutoff time/time zone not verified. Seller displays December 25 as the end date."
+          }
+        ],
+        "limitations": [
+          "USD 19 is the seller’s comparison, not an independently verified past price. No payment made."
+        ],
+        "billing": {
+          "type": "one_time",
+          "initial_total": 15,
+          "currency": "USD",
+          "checkout_verified": false
+        },
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "notchnook-pro-lifetime-kr-christmas",
+          "variant": "NotchNook Pro · standalone macOS lifetime license · 2 Macs",
+          "currency": "USD",
+          "source_url": "https://lo.cafe/notchnook/",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 15,
+          "reference_price": 19,
+          "current_checked_at": "2026-12-10T00:15:58Z",
+          "reference_observed_at": "2026-12-10T00:15:58Z",
+          "evidence": "lo.cafe product page shows USD 15 against a USD 19 seller comparison for the same standalone lifetime license on two Macs. The Stripe checkout showed NotchNook Pro at USD 15 with South Korea selected in billing country. No personal or payment details submitted. Tax treatment, final charge and exact cutoff time/time zone not verified. Seller displays December 25 as the end date."
+        }
+      },
+      "latest_offer_check": {
+        "status": "seller_text_observed",
+        "observed_at": "2026-12-10T00:15:58Z",
+        "price": 15,
+        "currency": "USD",
+        "source_url": "https://lo.cafe/notchnook/",
+        "evidence": "lo.cafe product page shows USD 15 against a USD 19 seller comparison for the same standalone lifetime license on two Macs. The Stripe checkout showed NotchNook Pro at USD 15 with South Korea selected in billing country. No personal or payment details submitted. Tax treatment, final charge and exact cutoff time/time zone not verified. Seller displays December 25 as the end date."
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "KR"
+        ],
+        "status": "verified_activation",
+        "delivery": "Digital license.",
+        "activation": "Apple silicon, macOS 14.6 or later, up to two Macs. Not Classic or Windows.",
+        "payment": "Stripe quote with South Korea selected; payment not submitted.",
+        "tax": "Final taxes and charges not verified.",
+        "returns": "Seller lists a full refund within 7 days.",
+        "evidence_url": "https://lo.cafe/notchnook/",
+        "checked_at": "2026-12-10"
+      },
+      "image": {
+        "kind": "official_product_ui",
+        "path": "/assets/deals/notchnook-pro-press-057195.webp",
+        "alt": "NotchNook Pro open at the top of a Mac screen.",
+        "credit": "lo.cafe · NotchNook Pro press kit",
+        "credit_url": "https://lo.cafe/press/",
+        "source_page": "https://lo.cafe/press/",
+        "source_url": "https://lo.cafe/press/notchnook-pro-press-kit.zip",
+        "rights_basis": "Official NotchNook Pro press kit explicitly free to use in coverage; screenshot notchnook-pro-the-nook-1920x1080.jpg, independent editorial listing.",
+        "processing": "Resized proportionally and converted to WebP without cropping.",
+        "source_sha256": "65c18bb1bf67b115769c73f645d207d7333b144892e100b198006cfa9db6b01b",
+        "sha256": "057195cc96277254ee89c3ad2f41e345b45ef6e070a1bcadad233d29f856d9c5",
+        "width": 840,
+        "height": 473,
+        "checked_at": "2026-12-10T00:15:58Z"
+      },
+      "campaign_end_date": "2026-12-25"
+    },
     {
       "id": "dropzone-5-pro-lifetime-kr-paddle",
       "region": "global",
@@ -11264,7 +11385,7 @@
     }
   },
   "stats": {
-    "feed": 60,
+    "feed": 61,
     "sources": 13
   }
 }
