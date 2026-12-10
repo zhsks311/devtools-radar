@@ -1,10 +1,72 @@
 {
   "source": "that.promo",
   "policy_url": "https://that.promo/developers",
-  "collected_at": "2026-12-09T20:50:28.943013+00:00",
-  "source_generated_at": "2026-12-09T20:50:28Z",
-  "count": 285,
+  "collected_at": "2026-12-10T14:25:45.072188+00:00",
+  "source_generated_at": "2026-12-10T14:25:44Z",
+  "count": 286,
   "offers": [
+    {
+      "slug": "google-cloud-gemini-platform-express-mode-free",
+      "url": "https://that.promo/google-cloud-gemini-platform-express-mode-free",
+      "json_url": "https://that.promo/google-cloud-gemini-platform-express-mode-free.json",
+      "name": "Gemini platform in express mode free tier",
+      "provider": "Google Cloud",
+      "company": "google-cloud",
+      "company_url": "https://that.promo/google-cloud",
+      "category": "Model APIs",
+      "category_url": "https://that.promo/free-ai-api-credits",
+      "program": null,
+      "audiences": [],
+      "status": "live",
+      "headline_amount": null,
+      "headline_note": null,
+      "promo_code_needed": null,
+      "card_required": null,
+      "promo_code": null,
+      "value": "Free use of Gemini platform APIs for up to 90 days within quotas, no billing information needed, for new Google Cloud users with a @gmail.com account",
+      "summary": "Google Cloud's express mode lets new users sign up with a Gmail account and get an API key and studio access to Gemini platform APIs. The free tier lasts up to 90 days within quotas and needs no billing information; enabling billing ends the free tier.",
+      "who_qualifies": "New Google Cloud users with a @gmail.com Google Account. Existing Google Cloud users do not get the 90-day free tier.",
+      "how_to_claim": "Open Express Mode in the Google Cloud console and sign up with a @gmail.com Google Account. No billing information is needed for the free tier.",
+      "expiry": "ongoing",
+      "caveats": "The overview page marks express mode as Preview (Pre-GA). Enabling billing removes the 90-day free tier and moves the account to pay-as-you-go. Existing Google Cloud users do not get the free tier. Express mode is separate from the Google Cloud Free Program. Only the models listed on the page are supported; Gemini Live API is not. No dollar amount is stated; use is free within free-tier quotas.",
+      "why_it_matters": null,
+      "official_url": "https://docs.cloud.google.com/gemini/platform/models/start/express-mode/overview",
+      "released_at": null,
+      "last_verified": "2026-12-10",
+      "added_at": "2026-12-10T13:26:02Z",
+      "updated_at": "2026-12-10T13:26:02Z"
+    },
+    {
+      "slug": "landingai-1000-free-credits",
+      "url": "https://that.promo/landingai-1000-free-credits",
+      "json_url": "https://that.promo/landingai-1000-free-credits.json",
+      "name": "LandingAI Agentic Document Extraction 1,000 free credits",
+      "provider": "LandingAI",
+      "company": "landingai",
+      "company_url": "https://that.promo/landingai",
+      "category": "Data and search APIs",
+      "category_url": "https://that.promo/free-data-api-credits",
+      "program": null,
+      "audiences": [],
+      "status": "live",
+      "headline_amount": null,
+      "headline_note": null,
+      "promo_code_needed": null,
+      "card_required": null,
+      "promo_code": null,
+      "value": "1,000 free credits (about $10 of processing)",
+      "summary": "LandingAI offers Agentic Document Extraction, an API that turns documents into structured data. New accounts start on the pay-as-you-go plan with 1,000 free credits.",
+      "who_qualifies": null,
+      "how_to_claim": null,
+      "expiry": "ongoing",
+      "caveats": "Free credits included in the Explore plan expire 90 days after you create your account. No credit card is required to get started.",
+      "why_it_matters": null,
+      "official_url": "https://landing.ai/pricing-agentic-apis",
+      "released_at": null,
+      "last_verified": "2026-12-10",
+      "added_at": "2026-12-10T08:32:56Z",
+      "updated_at": "2026-12-10T08:32:56Z"
+    },
     {
       "slug": "subq-savant-1-4-free",
       "url": "https://that.promo/subq-savant-1-4-free",
@@ -32,9 +94,9 @@
       "why_it_matters": null,
       "official_url": "https://subq.ai/",
       "released_at": null,
-      "last_verified": "2026-12-09",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-09T19:36:44Z",
-      "updated_at": "2026-12-09T19:36:45Z"
+      "updated_at": "2026-12-10T05:39:11Z"
     },
     {
       "slug": "asari-ai-100-free-credits",
@@ -54,18 +116,18 @@
       "promo_code_needed": null,
       "card_required": null,
       "promo_code": null,
-      "value": "$100 in free ultrafast inference credits for the first 100 users, through Dec 31",
-      "summary": "Asari AI offers an ultrafast inference API, including DeepSeek V4.1 Flash. Its homepage banner offers $100 in free ultrafast inference credits for the first 100 users, through Dec 31.",
-      "who_qualifies": "The first 100 users",
+      "value": "$100 in free ultrafast inference credits. Limited spots available through Dec 31 (number of spots not stated)",
+      "summary": "Asari AI offers an ultrafast inference API, including DeepSeek V4.1 Flash. Its homepage banner offers $100 in free ultrafast inference credits, with limited spots available through Dec 31.",
+      "who_qualifies": "Limited spots; the number of spots is not stated",
       "how_to_claim": null,
       "expiry": "through Dec 31 (year not stated)",
-      "caveats": "The homepage banner says the $100 credits are for the first 100 users, through Dec 31; the year is not stated. The Inference Service Terms say promotional credits are limited to one grant per person or organization and, unless the offer says otherwise, expire 30 days after they are granted. The banner does not say how long the credits last. The billing docs mention redeeming a code as a general billing feature, but neither the banner nor the billing docs say this offer needs a code.",
+      "caveats": "The homepage banner says limited spots are available through Dec 31; the number of spots and the year are not stated. The Inference Service Terms say promotional credits are limited to one grant per person or organization and, unless the offer says otherwise, expire 30 days after they are granted. The banner does not say how long the credits last. The billing docs mention redeeming a code as a general billing feature, but neither the banner nor the billing docs say this offer needs a code.",
       "why_it_matters": null,
       "official_url": "https://asari.ai/",
       "released_at": null,
-      "last_verified": "2026-12-09",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-09T13:29:30Z",
-      "updated_at": "2026-12-09T13:29:30Z"
+      "updated_at": "2026-12-10T05:47:12Z"
     },
     {
       "slug": "costwindow-free-plan",
@@ -94,9 +156,9 @@
       "why_it_matters": null,
       "official_url": "https://costwindow.com/",
       "released_at": null,
-      "last_verified": "2026-12-09",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-09T08:34:24Z",
-      "updated_at": "2026-12-09T08:34:24Z"
+      "updated_at": "2026-12-10T05:39:13Z"
     },
     {
       "slug": "oya-free-credits",
@@ -125,9 +187,9 @@
       "why_it_matters": null,
       "official_url": "https://getoya.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-09",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-09T08:34:22Z",
-      "updated_at": "2026-12-09T08:34:22Z"
+      "updated_at": "2026-12-10T05:39:15Z"
     },
     {
       "slug": "infinall-ai-free-plan-year-end-offer",
@@ -156,9 +218,9 @@
       "why_it_matters": null,
       "official_url": "https://infinall.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-08T14:21:17Z",
-      "updated_at": "2026-12-08T14:21:17Z"
+      "updated_at": "2026-12-10T05:39:16Z"
     },
     {
       "slug": "monid-free-social-api",
@@ -187,9 +249,9 @@
       "why_it_matters": null,
       "official_url": "https://monid.ai/lp/free-social-api",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-08T14:05:27Z",
-      "updated_at": "2026-12-08T14:05:28Z"
+      "updated_at": "2026-12-10T05:39:18Z"
     },
     {
       "slug": "photon-personal-agents-hackathon-credits",
@@ -218,9 +280,9 @@
       "why_it_matters": null,
       "official_url": "https://luma.com/dfwf",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-08T14:05:26Z",
-      "updated_at": "2026-12-08T14:05:26Z"
+      "updated_at": "2026-12-10T05:39:19Z"
     },
     {
       "slug": "nerdconf-merry-shipmas-openai-credits",
@@ -240,18 +302,18 @@
       "promo_code_needed": null,
       "card_required": null,
       "promo_code": null,
-      "value": "$100 in OpenAI API credits for every builder who joins",
-      "summary": "NERDCONF runs Merry Shipmas, a 7-day Christmas hackathon from December 12 to 19, 2026, online and in SF, NYC, London, Bangalore and Mar del Plata. The in-person edition pages say every builder who joins gets $100 in OpenAI API credits, and prizes are $1,500 in Nebius Token Factory credits.",
-      "who_qualifies": "The San Francisco, New York, Bengaluru and London Luma pages say every builder who joins gets $100 in OpenAI API credits. The online Luma page does not list that credit. The San Francisco and London pages say registration is subject to host approval.",
+      "value": "Partner builder perks and starter credits, including limited-pool OpenAI API credits (amount not stated), unlock inside app.merryshipmas.com after onboarding and picking a challenge",
+      "summary": "NERDCONF runs Merry Shipmas, a 7-day Christmas hackathon from December 12 to 19, 2026, online and in SF, NYC, London, Bangalore and Mar del Plata. The Luma edition pages say partner builder perks and starter credits, including limited-pool OpenAI API credits, unlock inside app.merryshipmas.com after onboarding, and prizes are $1,500 in Nebius Token Factory credits.",
+      "who_qualifies": "Builders who complete onboarding and pick a challenge in app.merryshipmas.com. Registration is subject to host approval on the San Francisco and London Luma pages. The OpenAI credit amount is not stated.",
       "how_to_claim": null,
       "expiry": "ongoing",
-      "caveats": "The in-person Luma pages for San Francisco, New York, Bangalore and London say every builder who joins gets $100 in OpenAI API credits. The online Luma page and merryshipmas.com do not state that credit. The post says the hackathon runs online and that every builder gets the $100.",
+      "caveats": "The Luma edition pages (online, San Francisco, New York, Bengaluru and London) no longer state a $100 OpenAI API credit; they say limited-pool OpenAI API credits unlock inside app.merryshipmas.com once you complete onboarding and pick a challenge, and the amount is not stated. The earlier $100 figure came from a post and earlier page versions.",
       "why_it_matters": null,
       "official_url": "https://luma.com/5623x3ae",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-08T14:05:24Z",
-      "updated_at": "2026-12-08T14:05:24Z"
+      "updated_at": "2026-12-10T05:47:42Z"
     },
     {
       "slug": "vertal-free-plan",
@@ -280,9 +342,9 @@
       "why_it_matters": null,
       "official_url": "https://vertal.app",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-08T14:01:21Z",
-      "updated_at": "2026-12-08T14:01:21Z"
+      "updated_at": "2026-12-10T05:39:21Z"
     },
     {
       "slug": "keenable-ai-startups-program",
@@ -311,9 +373,9 @@
       "why_it_matters": null,
       "official_url": "https://keenable.ai/startups",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-08T11:43:10Z",
-      "updated_at": "2026-12-08T11:43:10Z"
+      "updated_at": "2026-12-10T05:39:22Z"
     },
     {
       "slug": "cognition-devin-swe-2-1-free",
@@ -342,9 +404,9 @@
       "why_it_matters": null,
       "official_url": "https://docs.devin.ai/desktop/models",
       "released_at": null,
-      "last_verified": "2026-12-09",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-08T09:05:15Z",
-      "updated_at": "2026-12-09T05:42:44Z"
+      "updated_at": "2026-12-10T05:39:24Z"
     },
     {
       "slug": "signalshelf-1000-free-credits",
@@ -373,9 +435,9 @@
       "why_it_matters": null,
       "official_url": "https://signalshelf.dev/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-08T09:05:14Z",
-      "updated_at": "2026-12-08T09:05:14Z"
+      "updated_at": "2026-12-10T05:39:26Z"
     },
     {
       "slug": "steel-30-free-credits",
@@ -404,9 +466,9 @@
       "why_it_matters": null,
       "official_url": "https://steel.dev/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-08T09:05:12Z",
-      "updated_at": "2026-12-08T09:05:13Z"
+      "updated_at": "2026-12-10T05:39:27Z"
     },
     {
       "slug": "meta-muse-ember-1-1-free",
@@ -435,9 +497,9 @@
       "why_it_matters": null,
       "official_url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
       "released_at": "2026-12-07",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-08T19:30:40Z",
-      "updated_at": "2026-12-08T19:30:40Z"
+      "updated_at": "2026-12-10T05:39:28Z"
     },
     {
       "slug": "polyai-platform-20-free-credit",
@@ -466,9 +528,9 @@
       "why_it_matters": null,
       "official_url": "https://poly.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-07T16:40:14Z",
-      "updated_at": "2026-12-08T08:12:34Z"
+      "updated_at": "2026-12-10T05:39:29Z"
     },
     {
       "slug": "xai-grok-for-builders",
@@ -497,9 +559,9 @@
       "why_it_matters": null,
       "official_url": "https://grok.com/builders",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-07T16:35:41Z",
-      "updated_at": "2026-12-08T08:12:35Z"
+      "updated_at": "2026-12-10T05:39:31Z"
     },
     {
       "slug": "requesty-free-plan",
@@ -528,9 +590,9 @@
       "why_it_matters": null,
       "official_url": "https://www.requesty.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-07T08:47:28Z",
-      "updated_at": "2026-12-08T08:12:35Z"
+      "updated_at": "2026-12-10T05:39:32Z"
     },
     {
       "slug": "ristria-free-plan",
@@ -559,9 +621,9 @@
       "why_it_matters": null,
       "official_url": "https://ristria.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-06T19:30:53Z",
-      "updated_at": "2026-12-08T08:12:36Z"
+      "updated_at": "2026-12-10T05:39:34Z"
     },
     {
       "slug": "perceptlayer-free-credits",
@@ -621,9 +683,9 @@
       "why_it_matters": null,
       "official_url": "https://keenable.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-06T19:28:25Z",
-      "updated_at": "2026-12-08T08:12:37Z"
+      "updated_at": "2026-12-10T05:39:35Z"
     },
     {
       "slug": "archil-holiday-hackathon-credits",
@@ -652,9 +714,9 @@
       "why_it_matters": null,
       "official_url": "https://archil.com/holiday-hackathon",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-06T13:30:30Z",
-      "updated_at": "2026-12-08T08:12:49Z"
+      "updated_at": "2026-12-10T05:39:36Z"
     },
     {
       "slug": "acecloud-free-signup-credits",
@@ -683,9 +745,9 @@
       "why_it_matters": null,
       "official_url": "https://docs.acecloud.ai/knowledge-base/billing/pricing-policies-and-best-practices",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-06T11:40:44Z",
-      "updated_at": "2026-12-08T08:12:50Z"
+      "updated_at": "2026-12-10T05:39:38Z"
     },
     {
       "slug": "nango-free-plan",
@@ -714,9 +776,9 @@
       "why_it_matters": null,
       "official_url": "https://www.nango.dev/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-05T13:28:54Z",
-      "updated_at": "2026-12-08T08:12:50Z"
+      "updated_at": "2026-12-10T05:39:39Z"
     },
     {
       "slug": "openrouter-tinsel-alpha-free",
@@ -748,37 +810,6 @@
       "last_verified": "2026-12-08",
       "added_at": "2026-12-05T08:42:41Z",
       "updated_at": "2026-12-08T08:12:51Z"
-    },
-    {
-      "slug": "openai-built-for-chatgpt-hackathon-credits",
-      "url": "https://that.promo/openai-built-for-chatgpt-hackathon-credits",
-      "json_url": "https://that.promo/openai-built-for-chatgpt-hackathon-credits.json",
-      "name": "Built for ChatGPT Hackathon: API credits",
-      "provider": "OpenAI",
-      "company": "openai",
-      "company_url": "https://that.promo/openai",
-      "category": "Hackathons",
-      "category_url": "https://that.promo/ai-hackathons",
-      "program": null,
-      "audiences": [],
-      "status": "live",
-      "headline_amount": null,
-      "headline_note": null,
-      "promo_code_needed": null,
-      "card_required": null,
-      "promo_code": null,
-      "value": "API credits for approved attendees to use during the build (amount not stated); prizes include $1,000,000 in OpenAI API credits",
-      "summary": "OpenAI and Cerebral Valley host an in-person Built for ChatGPT Hackathon in San Francisco on Dec 10 for developers and product teams building ChatGPT plugins and plugin extensions. Approved attendees get API credits for the build, and prizes include $100K in OpenAI API credits.",
-      "who_qualifies": "Developers and product teams who apply and are approved; solo or teams of up to three; fully in-person in San Francisco only",
-      "how_to_claim": "Apply for an invitation on the Cerebral Valley event page, solo or with a team of up to three. Applications are reviewed on a rolling basis. Approved applicants must confirm attendance.",
-      "expiry": "2026-12-10",
-      "caveats": "Invite-only: all attendees must apply and be approved, and applying does not guarantee a seat. Fully in-person in San Francisco on Dec 10, 2026, 9:00 AM to 7:00 PM PST. Capacity is limited. The amount of API credits given to attendees is not stated. No application deadline is stated. The official event page states the prize pool as $1,000,000 in OpenAI API credits.",
-      "why_it_matters": null,
-      "official_url": "https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon",
-      "released_at": null,
-      "last_verified": "2026-12-08",
-      "added_at": "2026-12-04T10:08:28Z",
-      "updated_at": "2026-12-08T08:12:52Z"
     },
     {
       "slug": "landbase-1000-free-credits",
@@ -838,9 +869,9 @@
       "why_it_matters": null,
       "official_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
       "released_at": "2026-12-02",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-07T16:40:06Z",
-      "updated_at": "2026-12-08T08:12:53Z"
+      "updated_at": "2026-12-10T05:39:43Z"
     },
     {
       "slug": "cognition-devin-for-indie-devs",
@@ -869,9 +900,9 @@
       "why_it_matters": null,
       "official_url": "https://devin.ai/gaming-credits",
       "released_at": "2026-12-02",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-02T21:09:07Z",
-      "updated_at": "2026-12-08T08:12:54Z"
+      "updated_at": "2026-12-10T05:39:44Z"
     },
     {
       "slug": "scaledown-free-tokens",
@@ -900,9 +931,9 @@
       "why_it_matters": null,
       "official_url": "https://scaledown.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-02T09:18:13Z",
-      "updated_at": "2026-12-08T08:12:55Z"
+      "updated_at": "2026-12-10T05:39:46Z"
     },
     {
       "slug": "sandscale-free-plan",
@@ -931,9 +962,9 @@
       "why_it_matters": null,
       "official_url": "https://sandscale.dev/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-02T09:18:11Z",
-      "updated_at": "2026-12-08T08:12:55Z"
+      "updated_at": "2026-12-10T05:39:47Z"
     },
     {
       "slug": "mongodb-student-pack",
@@ -962,9 +993,9 @@
       "why_it_matters": null,
       "official_url": "https://www.mongodb.com/students",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-12-02T09:18:10Z",
-      "updated_at": "2026-12-08T08:12:56Z"
+      "updated_at": "2026-12-10T05:39:49Z"
     },
     {
       "slug": "firmable-developer-free-credits",
@@ -984,18 +1015,18 @@
       "promo_code_needed": null,
       "card_required": null,
       "promo_code": null,
-      "value": "$250 free credits (1,000 credits) for accounts created during launch week, $100 for new accounts after that, plus $10 (40 credits) on the 1st of every month, Sydney time.",
-      "summary": "Firmable is a verified B2B company and people data API and MCP for developers and agents. New developer accounts get free starter credit with no card, plus $10 of bonus credits each month.",
+      "value": "$100 in free credit (400 credits) when you sign up, plus $10 (40 credits) on the 1st of every month, Sydney time.",
+      "summary": "Firmable is a verified B2B company and people data API and MCP for developers and agents. New developer accounts get $100 in free starter credit with no card, plus $10 of bonus credits each month.",
       "who_qualifies": "New Firmable developer accounts. The docs page asks you to sign up with a work email.",
       "how_to_claim": "Create a developer account at https://platform.firmable.com/sign-up with your work email, set up your organisation, and the free credits are added. No card and no sales call to start.",
       "expiry": "ongoing",
-      "caveats": "Unused monthly bonus credits lapse at month end (Sydney time). Developer credits are a separate pool from Firmable app credits and do not mix. Buying more credits is prepaid by card. The docs page currently says every signup gets $250, while the pricing page says $250 only in launch week and $100 after; the pricing page figure is the one used here. Launch week has no published end date.",
+      "caveats": "Unused monthly bonus credits lapse at month end (Sydney time). Developer credits are a separate pool from Firmable app credits and do not mix. Buying more credits is prepaid by card. The official pricing page and homepage now say $100 for every signup; the earlier $250 launch-week credit is no longer shown there.",
       "why_it_matters": null,
       "official_url": "https://developer.firmable.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-30T20:50:27Z",
-      "updated_at": "2026-12-08T08:12:57Z"
+      "updated_at": "2026-12-10T05:48:29Z"
     },
     {
       "slug": "qoder-developer-pass-ultra",
@@ -1024,9 +1055,9 @@
       "why_it_matters": null,
       "official_url": "https://docs.qoder.com/events/opensource",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-29T08:41:08Z",
-      "updated_at": "2026-12-08T08:12:57Z"
+      "updated_at": "2026-12-10T05:39:51Z"
     },
     {
       "slug": "v2fun-3d-ai-hackathon-credits",
@@ -1055,9 +1086,9 @@
       "why_it_matters": null,
       "official_url": "https://v2fun.ai/blog/v2fun-3d-ai-hackathon-2026-one-room-infinite-worlds",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-28T08:38:32Z",
-      "updated_at": "2026-12-08T08:12:58Z"
+      "updated_at": "2026-12-10T05:39:52Z"
     },
     {
       "slug": "moonshot-ai-kimi-for-science-credits",
@@ -1086,9 +1117,9 @@
       "why_it_matters": null,
       "official_url": "https://www.kimi.ai/news/kimi-for-science-program",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-27T08:36:05Z",
-      "updated_at": "2026-12-08T08:12:59Z"
+      "updated_at": "2026-12-10T05:39:53Z"
     },
     {
       "slug": "jetbrains-junie-lite-free",
@@ -1109,17 +1140,17 @@
       "card_required": null,
       "promo_code": null,
       "value": "Free Junie Lite baseline model tier (currently OpenAI GPT-6 Luna; the model may change without notice) in JetBrains Air and Junie CLI, no card required",
-      "summary": "Junie Lite is a free baseline tier of JetBrains Junie coding agent, currently powered by OpenAI GPT-6 Luna. It is included with a JetBrains account in JetBrains Air and Junie CLI, with no card required.",
+      "summary": "Junie Lite is a free baseline tier of JetBrains Junie coding agent, currently powered by OpenAI GPT-6 Luna. It is included with a JetBrains account in JetBrains Air and Junie CLI, with no card required. The official page calls it a standing free tier that does not expire.",
       "who_qualifies": "JetBrains accounts, including free accounts and active AI Pro and AI Ultimate licenses. Not included with Junie API-key authentication, legacy AI Enterprise profiles, Central CLI, AI Seats, or inside JetBrains AI Assistant.",
       "how_to_claim": "Sign in with a JetBrains account in Junie, via JetBrains Air in your IDE or Junie CLI. Access is granted automatically on the first request. No opt-in, no separate signup, and no card required. To pick Junie Lite manually, run /model in Junie CLI or use the model selector.",
-      "expiry": "2026-12-31",
-      "caveats": "The official page says Junie Lite does not expire and also that it is available until 31 December 2026. The underlying model may change without notice. No published quota; if the model capacity limit is reached, requests stop with no fallback. Not available with API-key login, legacy AI Enterprise profiles, Central CLI, AI Seats, or inside JetBrains AI Assistant.",
+      "expiry": "ongoing",
+      "caveats": "The official Junie Lite page (updated 9 December 2026) says Junie Lite is not a trial or limited-time sample and does not expire or count down; it no longer mentions 31 December 2026. The underlying model may change without notice. No published quota; if the model capacity limit is reached, requests stop with no fallback. Not available with API-key login, legacy AI Enterprise profiles, Central CLI, AI Seats, or inside JetBrains AI Assistant.",
       "why_it_matters": null,
       "official_url": "https://junie.jetbrains.com/docs/junie-lite.html",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-27T08:36:01Z",
-      "updated_at": "2026-12-08T08:12:59Z"
+      "updated_at": "2026-12-10T05:48:10Z"
     },
     {
       "slug": "regolo-30-day-free-trial",
@@ -1148,9 +1179,9 @@
       "why_it_matters": null,
       "official_url": "https://regolo.ai/pricing/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-27T08:35:57Z",
-      "updated_at": "2026-12-08T08:13:00Z"
+      "updated_at": "2026-12-10T05:39:56Z"
     },
     {
       "slug": "isaacus-free-credits",
@@ -1179,9 +1210,9 @@
       "why_it_matters": null,
       "official_url": "https://isaacus.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-27T08:32:08Z",
-      "updated_at": "2026-12-08T08:13:01Z"
+      "updated_at": "2026-12-10T05:39:57Z"
     },
     {
       "slug": "zapier-free-mcp-tool-calls",
@@ -1210,9 +1241,9 @@
       "why_it_matters": null,
       "official_url": "https://docs.zapier.com/mcp/overview/usage",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-27T08:30:35Z",
-      "updated_at": "2026-12-08T08:13:02Z"
+      "updated_at": "2026-12-10T05:39:58Z"
     },
     {
       "slug": "cloudferro-launch-programme",
@@ -1241,9 +1272,9 @@
       "why_it_matters": null,
       "official_url": "https://www.cloudferro.com/cloudferro-launch-programme/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-25T20:30:32Z",
-      "updated_at": "2026-12-08T08:13:02Z"
+      "updated_at": "2026-12-10T05:40:00Z"
     },
     {
       "slug": "viktor-free-starter-credits",
@@ -1272,9 +1303,9 @@
       "why_it_matters": null,
       "official_url": "https://viktor.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-25T14:07:04Z",
-      "updated_at": "2026-12-08T08:13:03Z"
+      "updated_at": "2026-12-10T05:40:01Z"
     },
     {
       "slug": "ai21-labs-free-api-credits",
@@ -1303,9 +1334,9 @@
       "why_it_matters": null,
       "official_url": "https://www.ai21.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-25T10:45:52Z",
-      "updated_at": "2026-12-08T08:13:04Z"
+      "updated_at": "2026-12-10T05:40:02Z"
     },
     {
       "slug": "halesis-for-startups",
@@ -1334,9 +1365,9 @@
       "why_it_matters": null,
       "official_url": "https://halesis.com/blog/introducing-halesis-for-startups",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-25T10:45:44Z",
-      "updated_at": "2026-12-08T08:13:04Z"
+      "updated_at": "2026-12-10T05:40:04Z"
     },
     {
       "slug": "tavily-student-plan",
@@ -1365,9 +1396,9 @@
       "why_it_matters": null,
       "official_url": "https://help.tavily.com/articles/6606514713-student-account",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-24T19:42:08Z",
-      "updated_at": "2026-12-08T08:13:05Z"
+      "updated_at": "2026-12-10T05:40:05Z"
     },
     {
       "slug": "mistral-ai-vibe-pro-free-month",
@@ -1396,9 +1427,9 @@
       "why_it_matters": null,
       "official_url": "https://admin.mistral.ai/subscription/upgrade/redeem?redeem_code=MISTRALVIBE",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-23T19:33:04Z",
-      "updated_at": "2026-12-08T08:13:05Z"
+      "updated_at": "2026-12-10T06:05:00Z"
     },
     {
       "slug": "new-relic-for-students",
@@ -1429,9 +1460,9 @@
       "why_it_matters": null,
       "official_url": "https://newrelic.com/students",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-23T17:07:01Z",
-      "updated_at": "2026-12-08T08:13:06Z"
+      "updated_at": "2026-12-10T05:40:07Z"
     },
     {
       "slug": "amazon-web-services-quick-free-plan",
@@ -1460,9 +1491,9 @@
       "why_it_matters": null,
       "official_url": "https://aws.amazon.com/quick/pricing/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-23T17:06:57Z",
-      "updated_at": "2026-12-08T08:13:07Z"
+      "updated_at": "2026-12-10T05:40:08Z"
     },
     {
       "slug": "parallel-web-systems-for-startups",
@@ -1491,9 +1522,9 @@
       "why_it_matters": null,
       "official_url": "https://parallel.ai/startups",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-23T17:06:53Z",
-      "updated_at": "2026-12-08T08:13:07Z"
+      "updated_at": "2026-12-10T05:40:09Z"
     },
     {
       "slug": "hyperbrowser-free-plan",
@@ -1522,9 +1553,9 @@
       "why_it_matters": null,
       "official_url": "https://www.hyperbrowser.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-22T13:32:05Z",
-      "updated_at": "2026-12-08T08:13:08Z"
+      "updated_at": "2026-12-10T05:40:11Z"
     },
     {
       "slug": "ccode-free-plan",
@@ -1553,9 +1584,9 @@
       "why_it_matters": null,
       "official_url": "https://ccode.si",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-21T13:24:20Z",
-      "updated_at": "2026-12-08T08:13:09Z"
+      "updated_at": "2026-12-10T05:40:12Z"
     },
     {
       "slug": "searlo-free-credits",
@@ -1584,9 +1615,9 @@
       "why_it_matters": null,
       "official_url": "https://searlo.tech",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-21T08:36:24Z",
-      "updated_at": "2026-12-08T08:13:09Z"
+      "updated_at": "2026-12-10T05:40:13Z"
     },
     {
       "slug": "crawl4ai-cloud-free-plan",
@@ -1615,9 +1646,9 @@
       "why_it_matters": null,
       "official_url": "https://crawl4ai.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-20T13:32:44Z",
-      "updated_at": "2026-12-08T08:13:10Z"
+      "updated_at": "2026-12-10T05:40:15Z"
     },
     {
       "slug": "mozilla-tabstack-free-credits",
@@ -1679,9 +1710,9 @@
       "why_it_matters": null,
       "official_url": "https://sentry.io/for/education/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-20T12:46:34Z",
-      "updated_at": "2026-12-08T08:13:11Z"
+      "updated_at": "2026-12-10T05:40:16Z"
     },
     {
       "slug": "tinyfish-student-program",
@@ -1712,9 +1743,9 @@
       "why_it_matters": null,
       "official_url": "https://www.tinyfish.ai/students",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-20T12:46:29Z",
-      "updated_at": "2026-12-08T08:13:12Z"
+      "updated_at": "2026-12-10T05:40:23Z"
     },
     {
       "slug": "heroku-for-students",
@@ -1745,9 +1776,9 @@
       "why_it_matters": null,
       "official_url": "https://www.heroku.com/github-students/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-19T19:27:18Z",
-      "updated_at": "2026-12-08T08:13:13Z"
+      "updated_at": "2026-12-10T05:40:24Z"
     },
     {
       "slug": "cerebellum-labs-free-credits",
@@ -1776,9 +1807,9 @@
       "why_it_matters": null,
       "official_url": "https://www.cerebellumlabs.ai/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-19T19:27:04Z",
-      "updated_at": "2026-12-08T08:13:13Z"
+      "updated_at": "2026-12-10T05:40:26Z"
     },
     {
       "slug": "wiro-student-credits",
@@ -1800,18 +1831,18 @@
       "promo_code_needed": true,
       "card_required": null,
       "promo_code": null,
-      "value": "$200 in Wiro credits, valid 12 months from the day they land",
-      "summary": "Wiro is an API platform with one key for 1000+ image, video, audio, 3D and language models. Enrolled students get a one-time $200 credit grant, valid 12 months, with no card required.",
+      "value": "Up to $200 in Wiro credits, valid 12 months from the day they land",
+      "summary": "Wiro is an API platform with one key for 1000+ image, video, audio, 3D and language models. Enrolled students can get a one-time grant of up to $200, valid 12 months, with no card required.",
       "who_qualifies": "Currently enrolled higher-education students worldwide with a school-issued email on their Wiro account. Teaching assistants, researchers and bootcamp students are reviewed case by case.",
-      "how_to_claim": "Create a Wiro account with your school-issued email, then press Apply in the app and send one message with your university, programme and year, and what you want to build. Wiro reviews by hand, usually within two business days, and issues a personal, single-use coupon code tied to that account. Redeem the code to add the $200. No card is required.",
+      "how_to_claim": "Create a Wiro account with your school-issued email, then press Apply in the app and send one message with your university and its website, programme and year, your LinkedIn profile URL, and what you will build and how you will use Wiro (which models, for what). Wiro reviews by hand, usually within two business days, and issues a personal, single-use coupon code tied to that account. Redeem the code to add the credit. No card is required.",
       "expiry": "ongoing",
-      "caveats": "Credits are a one-time grant, valid 12 months from the day they land, with no auto-renewal. For learning and personal projects only, not client work, resale or running a business. One grant per person. Approval is manual, usually within two business days. A school-issued email must already be on the Wiro account; personal Gmail or Outlook is not enough on its own.",
+      "caveats": "The grant is up to $200; the page does not say how the amount within that limit is decided. Credits are a one-time grant, valid 12 months from the day they land, with no auto-renewal. For learning and personal projects only, not client work, resale or running a business. One grant per person. Approval is manual, usually within two business days, and an application that only says learning or personal projects is not approved. A school-issued email must already be on the Wiro account; personal Gmail or Outlook is not enough on its own.",
       "why_it_matters": null,
       "official_url": "https://wiro.ai/student",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-19T13:22:39Z",
-      "updated_at": "2026-12-08T08:13:14Z"
+      "updated_at": "2026-12-10T05:48:30Z"
     },
     {
       "slug": "cloudflare-for-students-workers-paid",
@@ -1842,9 +1873,9 @@
       "why_it_matters": null,
       "official_url": "https://www.cloudflare.com/students/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-19T08:56:39Z",
-      "updated_at": "2026-12-08T08:13:15Z"
+      "updated_at": "2026-12-10T05:40:28Z"
     },
     {
       "slug": "langfuse-research-fast-grant",
@@ -1873,9 +1904,9 @@
       "why_it_matters": null,
       "official_url": "https://langfuse.com/research",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-19T08:56:27Z",
-      "updated_at": "2026-12-08T08:13:15Z"
+      "updated_at": "2026-12-10T05:40:29Z"
     },
     {
       "slug": "super-protocol-startup-credits",
@@ -1904,9 +1935,9 @@
       "why_it_matters": null,
       "official_url": "https://superprotocol.com/developers/startups",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-19T08:56:22Z",
-      "updated_at": "2026-12-08T08:13:16Z"
+      "updated_at": "2026-12-10T05:40:31Z"
     },
     {
       "slug": "exa-for-startups",
@@ -1935,9 +1966,9 @@
       "why_it_matters": null,
       "official_url": "https://exa.ai/startups",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-19T08:56:16Z",
-      "updated_at": "2026-12-08T08:13:16Z"
+      "updated_at": "2026-12-10T05:40:32Z"
     },
     {
       "slug": "telnyx-pretrial-ai-credits",
@@ -1966,9 +1997,9 @@
       "why_it_matters": null,
       "official_url": "https://support.telnyx.com/en/articles/14327893-telnyx-pretrial-accounts",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-18T19:36:38Z",
-      "updated_at": "2026-12-08T08:13:17Z"
+      "updated_at": "2026-12-10T05:40:34Z"
     },
     {
       "slug": "infomaniak-ai-services-free-credits",
@@ -1997,9 +2028,9 @@
       "why_it_matters": null,
       "official_url": "https://www.infomaniak.com/en/support/faq/2845/getting-started-guide-ai-services-sovereign-ai-services",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-18T19:36:25Z",
-      "updated_at": "2026-12-08T08:13:18Z"
+      "updated_at": "2026-12-10T05:40:35Z"
     },
     {
       "slug": "pyannoteai-startup-program",
@@ -2028,9 +2059,9 @@
       "why_it_matters": null,
       "official_url": "https://www.pyannote.ai/startup-program",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-18T19:35:13Z",
-      "updated_at": "2026-12-08T08:13:18Z"
+      "updated_at": "2026-12-10T05:40:37Z"
     },
     {
       "slug": "kiro-student-program",
@@ -2061,9 +2092,9 @@
       "why_it_matters": null,
       "official_url": "https://kiro.dev/students/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-18T19:34:58Z",
-      "updated_at": "2026-12-08T08:13:19Z"
+      "updated_at": "2026-12-10T05:40:38Z"
     },
     {
       "slug": "openai-codex-for-students",
@@ -2094,9 +2125,9 @@
       "why_it_matters": null,
       "official_url": "https://developers.openai.com/community/students",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-18T19:34:51Z",
-      "updated_at": "2026-12-08T08:13:20Z"
+      "updated_at": "2026-12-10T05:40:40Z"
     },
     {
       "slug": "vercel-v0-for-students",
@@ -2127,9 +2158,9 @@
       "why_it_matters": null,
       "official_url": "https://v0.app/students",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-18T19:30:52Z",
-      "updated_at": "2026-12-08T08:13:20Z"
+      "updated_at": "2026-12-10T05:40:41Z"
     },
     {
       "slug": "amd-token-lab-free-api-access",
@@ -2158,9 +2189,9 @@
       "why_it_matters": null,
       "official_url": "https://developer.amd.com/cloud-credit/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-16T06:46:18Z",
-      "updated_at": "2026-12-08T08:13:21Z"
+      "updated_at": "2026-12-10T05:40:43Z"
     },
     {
       "slug": "lovable-free-plan",
@@ -2180,18 +2211,18 @@
       "promo_code_needed": null,
       "card_required": null,
       "promo_code": null,
-      "value": "Free plan: daily grant of 5 build credits (up to 30 a month), 20 Cloud credits a month, and 4 credits for AI features built into user apps",
-      "summary": "Lovable is an AI software engineer that builds web apps from chat. The free plan gives a daily grant of 5 build credits (up to 30 a month), monthly grants of 20 Cloud credits, and 4 credits for AI features built into user apps.",
+      "value": "Free plan: daily grant of 5 build credits (up to 30 a month), a monthly grant of 20 Cloud credits, monthly credits for AI features in your apps (amount not stated), and 1 credit a month for connectors billed by Lovable",
+      "summary": "Lovable is an AI software engineer that builds web apps from chat. The free plan gives a daily grant of 5 build credits (up to 30 a month), a monthly grant of 20 Cloud credits, monthly credits for AI features in your apps (amount not stated), and 1 credit a month for connectors billed by Lovable.",
       "who_qualifies": "No eligibility limits are stated on the official pricing page. Starting to build on Lovable is free.",
       "how_to_claim": "Start on the free plan at https://lovable.dev/pricing. The official page does not mention a promo code.",
       "expiry": "ongoing",
-      "caveats": "Daily build credits expire at the end of each day and do not roll over. The daily grant is capped at 30 build credits a month. A card requirement is not stated.",
+      "caveats": "Daily build credits expire at the end of each day and do not roll over. The daily grant is capped at 30 build credits a month. The pricing FAQ gives the 4-credit AI-features grant only for Pro and Business; for the free plan it says monthly AI-features credits are granted but does not state the amount. A card requirement is not stated.",
       "why_it_matters": null,
       "official_url": "https://lovable.dev/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-16T06:11:01Z",
-      "updated_at": "2026-12-08T08:13:22Z"
+      "updated_at": "2026-12-10T05:48:47Z"
     },
     {
       "slug": "vercel-ai-gateway-free-credits",
@@ -2220,9 +2251,9 @@
       "why_it_matters": null,
       "official_url": "https://vercel.com/docs/ai-gateway/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-15T16:18:16Z",
-      "updated_at": "2026-12-08T08:13:22Z"
+      "updated_at": "2026-12-10T05:40:45Z"
     },
     {
       "slug": "e2b-hobby-free-credits",
@@ -2251,9 +2282,9 @@
       "why_it_matters": null,
       "official_url": "https://e2b.dev/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-15T14:26:37Z",
-      "updated_at": "2026-12-08T08:13:23Z"
+      "updated_at": "2026-12-10T05:40:47Z"
     },
     {
       "slug": "future-agi-startup-program",
@@ -2282,9 +2313,9 @@
       "why_it_matters": null,
       "official_url": "https://futureagi.com/startups/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-14T12:07:43Z",
-      "updated_at": "2026-12-08T08:13:23Z"
+      "updated_at": "2026-12-10T05:40:48Z"
     },
     {
       "slug": "runloop-free-pro-trial-credits",
@@ -2313,9 +2344,9 @@
       "why_it_matters": null,
       "official_url": "https://runloop.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-14T09:01:46Z",
-      "updated_at": "2026-12-08T08:13:24Z"
+      "updated_at": "2026-12-10T05:40:50Z"
     },
     {
       "slug": "new-relic-for-startups",
@@ -2344,9 +2375,9 @@
       "why_it_matters": null,
       "official_url": "https://newrelic.com/blog/news/refreshed-startup-program",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-14T08:30:02Z",
-      "updated_at": "2026-12-08T08:13:25Z"
+      "updated_at": "2026-12-10T05:40:51Z"
     },
     {
       "slug": "bolt-free-plan",
@@ -2375,9 +2406,9 @@
       "why_it_matters": null,
       "official_url": "https://bolt.new/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-14T05:26:43Z",
-      "updated_at": "2026-12-08T08:13:25Z"
+      "updated_at": "2026-12-10T05:40:53Z"
     },
     {
       "slug": "scaleway-startup-program",
@@ -2406,9 +2437,9 @@
       "why_it_matters": null,
       "official_url": "https://www.scaleway.com/en/startup-program/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-14T02:03:55Z",
-      "updated_at": "2026-12-08T08:13:26Z"
+      "updated_at": "2026-12-10T05:40:54Z"
     },
     {
       "slug": "workos-authkit-free-plan",
@@ -2437,9 +2468,9 @@
       "why_it_matters": null,
       "official_url": "https://workos.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-14T01:12:31Z",
-      "updated_at": "2026-12-08T08:13:27Z"
+      "updated_at": "2026-12-10T05:40:56Z"
     },
     {
       "slug": "ovhcloud-startup-program",
@@ -2468,9 +2499,9 @@
       "why_it_matters": null,
       "official_url": "https://startup.ovhcloud.com/en/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-14T01:12:15Z",
-      "updated_at": "2026-12-08T08:13:27Z"
+      "updated_at": "2026-12-10T05:40:58Z"
     },
     {
       "slug": "clerk-free-plan",
@@ -2499,9 +2530,9 @@
       "why_it_matters": null,
       "official_url": "https://clerk.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-14T00:08:23Z",
-      "updated_at": "2026-12-08T08:13:28Z"
+      "updated_at": "2026-12-10T05:40:59Z"
     },
     {
       "slug": "upstash-redis-free-plan",
@@ -2530,9 +2561,9 @@
       "why_it_matters": null,
       "official_url": "https://upstash.com/pricing/redis",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-14T00:08:05Z",
-      "updated_at": "2026-12-08T08:13:29Z"
+      "updated_at": "2026-12-10T05:41:00Z"
     },
     {
       "slug": "turso-free-plan",
@@ -2561,9 +2592,9 @@
       "why_it_matters": null,
       "official_url": "https://turso.tech/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-13T23:11:56Z",
-      "updated_at": "2026-12-08T08:13:29Z"
+      "updated_at": "2026-12-10T05:41:02Z"
     },
     {
       "slug": "netlify-free-plan",
@@ -2592,9 +2623,9 @@
       "why_it_matters": null,
       "official_url": "https://www.netlify.com/pricing/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-13T23:11:44Z",
-      "updated_at": "2026-12-08T08:13:30Z"
+      "updated_at": "2026-12-10T05:41:04Z"
     },
     {
       "slug": "railway-free-trial-credit",
@@ -2623,9 +2654,9 @@
       "why_it_matters": null,
       "official_url": "https://railway.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-13T22:10:03Z",
-      "updated_at": "2026-12-08T08:13:31Z"
+      "updated_at": "2026-12-10T05:41:05Z"
     },
     {
       "slug": "fly-io-startup-program",
@@ -2645,18 +2676,18 @@
       "promo_code_needed": null,
       "card_required": null,
       "promo_code": null,
-      "value": "Up to $15,000 in Fly.io credits, plus a shared Slack channel with the Fly.io team",
-      "summary": "Fly.io's startup program gives eligible Seed or Series A startups up to $15,000 in credits toward usage, plus a shared Slack channel with the Fly.io team. Credits expire one year after they are added.",
-      "who_qualifies": "Seed or Series A startups backed by a venture firm or an accelerator, that have not received Fly.io startup credits before. Bootstrapped or self-funded companies are not eligible.",
-      "how_to_claim": "Apply at https://fly.io/startups/. A human reviews the application and you hear back by email within a week. Credits are added to a Fly.io organization; you can apply without an account and sign up before the credits land.",
+      "value": "Up to $100,000 in Fly.io credits in three tiers: Bootstrapped up to $1,000, Venture-backed up to $25,000, Top-tier VC or accelerator up to $100,000. A shared Slack channel with the Fly.io team is for the funded tiers only.",
+      "summary": "Fly.io's startup program gives eligible startups up to $100,000 in credits toward usage, depending on tier, plus a shared Slack channel with the Fly.io team for the funded tiers. Credits expire one year after they are added.",
+      "who_qualifies": "Registered bootstrapped companies (self-funded, registered as a business with an EIN or local equivalent) and startups backed by a VC or accelerator. The venture-backed tier is for startups that raised a pre-seed, seed or Series A round from a VC firm or are backed by a qualifying accelerator; angel or friends-and-family funding alone does not qualify for it. You must not have received Fly.io startup credits before.",
+      "how_to_claim": "Apply at https://fly.io/startups/ and include your Fly.io organization slug (sign up first if you have no org). Fly.io reviews the application and follows up by email in about one week. If approved, credits are added to your organization once it has a payment method on file.",
       "expiry": "ongoing",
-      "caveats": "Credits apply to usage across Machines, Sprites, Managed Postgres, volumes and bandwidth. They do not cover support plans, compliance packages or Machine reservations. Credits expire one year after they are added. Bootstrapped or self-funded companies are not eligible. Fly.io may ask you to verify funding with an email intro to your investor or accelerator. The pricing page also lists a separate $1 free start with no credit card needed; that is not this program.",
+      "caveats": "Credits apply to usage across Machines, Sprites, Managed Postgres, volumes and bandwidth. They do not cover support plans or Machine reservations, which are billed separately. Credits expire one year after they are added. The organization needs a payment method on file before credits are added. Bootstrapped companies must enter a business tax ID or registration number; backed companies name their investor or accelerator, and Fly.io may ask to verify the backing. The bootstrapped tier has no shared Slack channel. The pricing page also lists a separate $1 free start with no credit card needed; that is not this program.",
       "why_it_matters": null,
       "official_url": "https://fly.io/startups/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-13T22:09:50Z",
-      "updated_at": "2026-12-08T08:13:31Z"
+      "updated_at": "2026-12-10T05:48:59Z"
     },
     {
       "slug": "supabase-free-plan",
@@ -2685,9 +2716,9 @@
       "why_it_matters": null,
       "official_url": "https://supabase.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-13T19:14:16Z",
-      "updated_at": "2026-12-08T08:13:32Z"
+      "updated_at": "2026-12-10T05:41:08Z"
     },
     {
       "slug": "amazon-web-services-aws-free-plan",
@@ -2716,9 +2747,9 @@
       "why_it_matters": null,
       "official_url": "https://aws.amazon.com/free/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-13T18:30:12Z",
-      "updated_at": "2026-12-08T08:13:33Z"
+      "updated_at": "2026-12-10T05:41:10Z"
     },
     {
       "slug": "vercel-v0-free-credits",
@@ -2747,9 +2778,9 @@
       "why_it_matters": null,
       "official_url": "https://v0.app/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-13T07:29:26Z",
-      "updated_at": "2026-12-08T08:13:33Z"
+      "updated_at": "2026-12-10T05:41:11Z"
     },
     {
       "slug": "crusoe-managed-inference-credits-nvidia-inception",
@@ -2778,9 +2809,9 @@
       "why_it_matters": null,
       "official_url": "https://www.crusoe.ai/startup-program/intelligence-foundry",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-13T01:28:33Z",
-      "updated_at": "2026-12-08T08:13:34Z"
+      "updated_at": "2026-12-10T05:41:13Z"
     },
     {
       "slug": "zoom-ai-launchpad",
@@ -2809,9 +2840,9 @@
       "why_it_matters": null,
       "official_url": "https://www.zoom.ai/ai-launchpad",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-13T01:27:35Z",
-      "updated_at": "2026-12-08T08:13:35Z"
+      "updated_at": "2026-12-10T05:41:14Z"
     },
     {
       "slug": "mixedbread-starter-plan-credits",
@@ -2840,9 +2871,9 @@
       "why_it_matters": null,
       "official_url": "https://www.mixedbread.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-12T10:08:20Z",
-      "updated_at": "2026-12-08T08:13:35Z"
+      "updated_at": "2026-12-10T05:41:16Z"
     },
     {
       "slug": "openrouter-ernie-5-5-flash-free",
@@ -2871,9 +2902,9 @@
       "why_it_matters": null,
       "official_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
       "released_at": "2026-11-10",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-12T17:43:21Z",
-      "updated_at": "2026-12-08T08:13:36Z"
+      "updated_at": "2026-12-10T05:41:18Z"
     },
     {
       "slug": "openrouter-inkling-2-small-free",
@@ -2902,9 +2933,9 @@
       "why_it_matters": null,
       "official_url": "https://openrouter.ai/thinkingmachines/inkling-2-small:free",
       "released_at": "2026-11-09",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-14T20:56:07Z",
-      "updated_at": "2026-12-08T08:13:37Z"
+      "updated_at": "2026-12-10T05:41:19Z"
     },
     {
       "slug": "stripe-queries-api-free-until-2027",
@@ -2933,9 +2964,9 @@
       "why_it_matters": null,
       "official_url": "https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-09T20:30:27Z",
-      "updated_at": "2026-12-08T08:13:37Z"
+      "updated_at": "2026-12-10T05:41:21Z"
     },
     {
       "slug": "notify-free-plan",
@@ -2964,9 +2995,9 @@
       "why_it_matters": null,
       "official_url": "https://notify.cx/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-09T16:59:07Z",
-      "updated_at": "2026-12-08T08:13:38Z"
+      "updated_at": "2026-12-10T05:41:22Z"
     },
     {
       "slug": "spacefast-personal-free-plan",
@@ -2995,9 +3026,9 @@
       "why_it_matters": null,
       "official_url": "https://spacefast.com/pricing/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-09T16:59:04Z",
-      "updated_at": "2026-12-08T08:13:39Z"
+      "updated_at": "2026-12-10T05:41:24Z"
     },
     {
       "slug": "simular-box-free",
@@ -3026,9 +3057,9 @@
       "why_it_matters": null,
       "official_url": "https://box.simular.ai/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-09T16:59:01Z",
-      "updated_at": "2026-12-08T08:13:39Z"
+      "updated_at": "2026-12-10T05:41:26Z"
     },
     {
       "slug": "amd-ai-developer-program-100-mi300x-credits",
@@ -3057,9 +3088,9 @@
       "why_it_matters": null,
       "official_url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-09T16:00:21Z",
-      "updated_at": "2026-12-08T08:13:40Z"
+      "updated_at": "2026-12-10T05:41:27Z"
     },
     {
       "slug": "lightning-ai-free-gpu-credits",
@@ -3079,18 +3110,18 @@
       "promo_code_needed": null,
       "card_required": null,
       "promo_code": null,
-      "value": "Up to 30 free credits (~50 GPU hours) plus 1 free CPU Studio",
-      "summary": "Lightning AI is a cloud platform for building and training AI models. The free tier gives 5 credits at signup and 25 more after adding a card, plus one free CPU Studio running 24/7 with a restart every 4 hours.",
+      "value": "1 free CPU Studio, running 24/7 with a restart every 4 hours. No credit card to start.",
+      "summary": "Lightning AI is a cloud platform for building and training AI models. The free plan includes one free CPU Studio that runs 24/7 and restarts every 4 hours. GPU time is pay as you go.",
       "who_qualifies": "Anyone who signs up. No funding, student or region limits stated.",
-      "how_to_claim": "Sign up at lightning.ai for 5 free credits, then add a card for 25 more.",
+      "how_to_claim": "Sign up at lightning.ai and start a free CPU Studio. A phone number is required to prevent abuse.",
       "expiry": "ongoing",
-      "caveats": "You get 5 credits at signup and 25 more after adding a card. Unused free credits expire in 12 months. A phone number is required to prevent abuse. The free CPU Studio runs 24/7 but restarts every 4 hours.",
+      "caveats": "The pricing page no longer states free signup credits: it does not show the earlier 5 credits at signup or 25 more after adding a card, and its Free credits row lists monthly credits only for paid plans. The free CPU Studio runs 24/7 but restarts every 4 hours (no restart limit on Pro or higher). A phone number is required to prevent abuse. GPU and extra compute are pay as you go.",
       "why_it_matters": null,
       "official_url": "https://lightning.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-09T14:53:59Z",
-      "updated_at": "2026-12-08T08:13:41Z"
+      "updated_at": "2026-12-10T05:49:20Z"
     },
     {
       "slug": "pipedream-free-hosted-mcp",
@@ -3119,9 +3150,9 @@
       "why_it_matters": null,
       "official_url": "https://pipedream.com/docs/connect/mcp",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-08T19:02:16Z",
-      "updated_at": "2026-12-08T08:13:41Z"
+      "updated_at": "2026-12-10T05:41:30Z"
     },
     {
       "slug": "velork-hobby-plan",
@@ -3150,9 +3181,9 @@
       "why_it_matters": null,
       "official_url": "https://velork.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-08T17:54:18Z",
-      "updated_at": "2026-12-08T08:13:42Z"
+      "updated_at": "2026-12-10T05:41:32Z"
     },
     {
       "slug": "otter-ai-basic-free-plan",
@@ -3181,9 +3212,9 @@
       "why_it_matters": null,
       "official_url": "https://otter.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-08T08:51:32Z",
-      "updated_at": "2026-12-08T08:13:42Z"
+      "updated_at": "2026-12-10T05:41:34Z"
     },
     {
       "slug": "anyscale-100-signup-credits",
@@ -3212,9 +3243,9 @@
       "why_it_matters": null,
       "official_url": "https://www.anyscale.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-08T07:52:52Z",
-      "updated_at": "2026-12-08T08:13:43Z"
+      "updated_at": "2026-12-10T05:41:35Z"
     },
     {
       "slug": "explee-30-free-credits",
@@ -3243,9 +3274,9 @@
       "why_it_matters": null,
       "official_url": "https://explee.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-07T22:58:15Z",
-      "updated_at": "2026-12-08T08:13:44Z"
+      "updated_at": "2026-12-10T05:41:37Z"
     },
     {
       "slug": "openrouter-lfm3-1-7b-free",
@@ -3274,9 +3305,9 @@
       "why_it_matters": null,
       "official_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-07T19:51:32Z",
-      "updated_at": "2026-12-08T08:13:44Z"
+      "updated_at": "2026-12-10T05:41:40Z"
     },
     {
       "slug": "zenrows-free-plan",
@@ -3305,9 +3336,9 @@
       "why_it_matters": null,
       "official_url": "https://www.zenrows.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-07T17:54:01Z",
-      "updated_at": "2026-12-08T08:13:45Z"
+      "updated_at": "2026-12-10T05:41:41Z"
     },
     {
       "slug": "havetml-free-plan",
@@ -3336,9 +3367,9 @@
       "why_it_matters": null,
       "official_url": "https://havetml.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-06T20:54:55Z",
-      "updated_at": "2026-12-08T08:13:46Z"
+      "updated_at": "2026-12-10T05:41:43Z"
     },
     {
       "slug": "fulcra-free-plan",
@@ -3367,9 +3398,9 @@
       "why_it_matters": "Gives founders a no-cost way to let Claude, ChatGPT and other agents share context and message each other via MCP/CLI.",
       "official_url": "https://fulcra.ai/product/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-06T19:59:28Z",
-      "updated_at": "2026-12-08T08:13:46Z"
+      "updated_at": "2026-12-10T05:41:45Z"
     },
     {
       "slug": "maximo-ai-5-free-api-credits",
@@ -3398,9 +3429,9 @@
       "why_it_matters": null,
       "official_url": "https://maximoai.co/platform",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-06T18:01:42Z",
-      "updated_at": "2026-12-08T08:13:47Z"
+      "updated_at": "2026-12-10T05:41:46Z"
     },
     {
       "slug": "orkas-500-free-credits",
@@ -3429,9 +3460,9 @@
       "why_it_matters": null,
       "official_url": "https://orkas.ai/pricing/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-06T15:12:53Z",
-      "updated_at": "2026-12-08T08:13:48Z"
+      "updated_at": "2026-12-10T05:41:48Z"
     },
     {
       "slug": "stability-ai-25-free-api-credits",
@@ -3460,9 +3491,9 @@
       "why_it_matters": null,
       "official_url": "https://docs.stability.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-06T11:01:16Z",
-      "updated_at": "2026-12-08T08:13:48Z"
+      "updated_at": "2026-12-10T05:41:50Z"
     },
     {
       "slug": "automatesocials-50-free-credits",
@@ -3491,9 +3522,9 @@
       "why_it_matters": null,
       "official_url": "https://automatesocials.net/help/credits",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-06T09:53:22Z",
-      "updated_at": "2026-12-08T08:13:49Z"
+      "updated_at": "2026-12-10T05:41:52Z"
     },
     {
       "slug": "oumi-free-plan",
@@ -3522,9 +3553,9 @@
       "why_it_matters": null,
       "official_url": "https://oumi.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-06T09:00:58Z",
-      "updated_at": "2026-12-08T08:13:49Z"
+      "updated_at": "2026-12-10T05:41:54Z"
     },
     {
       "slug": "nscale-5-free-credit",
@@ -3553,9 +3584,9 @@
       "why_it_matters": null,
       "official_url": "https://www.nscale.com/blog/what-is-serverless-inference",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-06T01:52:35Z",
-      "updated_at": "2026-12-08T08:13:50Z"
+      "updated_at": "2026-12-10T05:41:56Z"
     },
     {
       "slug": "slate-studio-free-credits",
@@ -3584,9 +3615,9 @@
       "why_it_matters": null,
       "official_url": "https://slatestudio.us/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-05T23:51:45Z",
-      "updated_at": "2026-12-08T08:13:51Z"
+      "updated_at": "2026-12-10T05:41:58Z"
     },
     {
       "slug": "reducto-free-credits",
@@ -3615,9 +3646,9 @@
       "why_it_matters": null,
       "official_url": "https://reducto.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-05T19:58:33Z",
-      "updated_at": "2026-12-08T08:13:52Z"
+      "updated_at": "2026-12-10T05:42:00Z"
     },
     {
       "slug": "pyai-for-startups",
@@ -3646,9 +3677,9 @@
       "why_it_matters": null,
       "official_url": "https://pyai.com/startups",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-05T19:58:23Z",
-      "updated_at": "2026-12-08T08:13:52Z"
+      "updated_at": "2026-12-10T05:42:02Z"
     },
     {
       "slug": "hal-x-thx-02-free-api",
@@ -3677,9 +3708,9 @@
       "why_it_matters": null,
       "official_url": "https://api.hal-x.ai/docs/thx-02",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-05T17:56:32Z",
-      "updated_at": "2026-12-08T08:13:53Z"
+      "updated_at": "2026-12-10T05:42:04Z"
     },
     {
       "slug": "google-cloud-alloydb-express-free-tier",
@@ -3708,9 +3739,9 @@
       "why_it_matters": null,
       "official_url": "https://cloud.google.com/alloydb/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-05T17:56:21Z",
-      "updated_at": "2026-12-08T08:13:54Z"
+      "updated_at": "2026-12-10T05:42:05Z"
     },
     {
       "slug": "medux-free-trial-credits",
@@ -3730,18 +3761,18 @@
       "promo_code_needed": null,
       "card_required": null,
       "promo_code": null,
-      "value": "3,000 free trial credits per month",
-      "summary": "Medux is an AI media API and MCP server that lets apps and agents generate and edit images, video and voice. The Free plan includes 3,000 trial credits per month, shared across the browser Workshop, API and MCP.",
-      "who_qualifies": "Anyone on the Free plan; new users start with the trial credits",
-      "how_to_claim": "Sign up at medux.io and use the Free plan credits in Workshop, API or MCP",
+      "value": "2,000 one-time free trial credits",
+      "summary": "Medux is an AI media API and MCP server that lets apps and agents generate and edit images, video and voice. New users get 2,000 one-time trial credits, shared across the browser Workshop, API and MCP.",
+      "who_qualifies": "New users on the Free plan start with the trial credits",
+      "how_to_claim": "Sign up at medux.io and use the trial credits in Workshop, API or MCP",
       "expiry": "ongoing",
-      "caveats": "Credit-based, not unlimited; Free plan limits vary by tool. Site markets uncensored and NSFW image and video models and face swap.",
+      "caveats": "Credit-based, not unlimited; the 2,000 trial credits are one-time, not monthly. Credit cost varies by tool, model, duration and resolution. The pricing page currently shows 'Pricing data is unavailable from the backend' in place of the plan cards. Site markets uncensored and NSFW image and video models and face swap.",
       "why_it_matters": null,
       "official_url": "https://medux.io/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-05T15:28:21Z",
-      "updated_at": "2026-12-08T08:13:54Z"
+      "updated_at": "2026-12-10T05:49:22Z"
     },
     {
       "slug": "tl-dv-free-plan",
@@ -3801,9 +3832,9 @@
       "why_it_matters": null,
       "official_url": "https://api-dashboard.search.brave.com/documentation/resources/help-feedback",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-05T07:57:39Z",
-      "updated_at": "2026-12-08T08:13:56Z"
+      "updated_at": "2026-12-10T05:42:08Z"
     },
     {
       "slug": "vultr-300-free-credit-new-accounts",
@@ -3820,21 +3851,21 @@
       "status": "live",
       "headline_amount": null,
       "headline_note": null,
-      "promo_code_needed": true,
+      "promo_code_needed": null,
       "card_required": null,
-      "promo_code": "FLY300VULTR",
-      "value": "$300 free credit for new customers with code FLY300VULTR, on select products only",
-      "summary": "Vultr is a cloud provider offering compute, GPU and storage infrastructure. New customers can use code FLY300VULTR to get $300 in free credit on select products, per Vultr's own promo code page; restrictions and terms apply.",
+      "promo_code": null,
+      "value": "$300 free credit for new customers, on select products only",
+      "summary": "Vultr is a cloud provider offering compute, GPU and storage infrastructure. Its promo code page lists $300 in free credit for new customers; restrictions and terms apply.",
       "who_qualifies": "New Vultr customers only",
-      "how_to_claim": "Open a new Vultr account and apply promo code FLY300VULTR, listed on Vultr's promo code page.",
+      "how_to_claim": "Open a new Vultr account. The Vultr coupons page lists the $300 free credit but no longer shows a code next to it, so how to claim it is not stated; check https://www.vultr.com/coupons/ for the current steps.",
       "expiry": "ongoing",
-      "caveats": "Credit applies to select products only, cannot be combined with other offers, and the credit's validity period is not stated on the official page.",
+      "caveats": "Credit applies to select products only, cannot be combined with other offers, and the credit's validity period is not stated on the official page. The coupons page no longer shows the code FLY300VULTR (or any code) next to the $300 line, so the code is not listed here. The same page lists other new-customer offers with their own codes.",
       "why_it_matters": null,
       "official_url": "https://www.vultr.com/coupons/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-05T05:54:13Z",
-      "updated_at": "2026-12-08T08:13:56Z"
+      "updated_at": "2026-12-10T05:49:58Z"
     },
     {
       "slug": "daytona-free-compute-credits",
@@ -3894,9 +3925,9 @@
       "why_it_matters": null,
       "official_url": "https://www.context.dev/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-05T03:53:44Z",
-      "updated_at": "2026-12-08T08:13:57Z"
+      "updated_at": "2026-12-10T05:42:11Z"
     },
     {
       "slug": "animatiq-free-credits",
@@ -3925,9 +3956,9 @@
       "why_it_matters": null,
       "official_url": "https://animatiq.ai",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-05T00:27:17Z",
-      "updated_at": "2026-12-08T08:13:58Z"
+      "updated_at": "2026-12-10T05:42:12Z"
     },
     {
       "slug": "serpkite-free-credits",
@@ -3956,9 +3987,9 @@
       "why_it_matters": null,
       "official_url": "https://serpkite.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T18:59:36Z",
-      "updated_at": "2026-12-08T08:13:59Z"
+      "updated_at": "2026-12-10T05:42:15Z"
     },
     {
       "slug": "gmi-cloud-scale-startup-program",
@@ -3987,9 +4018,9 @@
       "why_it_matters": null,
       "official_url": "https://www.gmicloud.ai/en/company/scale",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T15:51:53Z",
-      "updated_at": "2026-12-08T08:13:59Z"
+      "updated_at": "2026-12-10T05:42:17Z"
     },
     {
       "slug": "mem0-free-plan",
@@ -4018,9 +4049,9 @@
       "why_it_matters": null,
       "official_url": "https://mem0.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T13:53:08Z",
-      "updated_at": "2026-12-08T08:14:00Z"
+      "updated_at": "2026-12-10T05:42:18Z"
     },
     {
       "slug": "speechmatics-free-credits",
@@ -4049,9 +4080,9 @@
       "why_it_matters": null,
       "official_url": "https://www.speechmatics.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T12:52:34Z",
-      "updated_at": "2026-12-08T08:14:01Z"
+      "updated_at": "2026-12-10T05:42:20Z"
     },
     {
       "slug": "fellow-free-plan",
@@ -4080,9 +4111,9 @@
       "why_it_matters": null,
       "official_url": "https://fellow.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T09:59:27Z",
-      "updated_at": "2026-12-08T08:14:01Z"
+      "updated_at": "2026-12-10T05:42:23Z"
     },
     {
       "slug": "mermail-free-plan",
@@ -4111,9 +4142,9 @@
       "why_it_matters": null,
       "official_url": "https://mermail.app/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T09:06:00Z",
-      "updated_at": "2026-12-08T08:14:02Z"
+      "updated_at": "2026-12-10T05:42:24Z"
     },
     {
       "slug": "cognition-devin-for-startups",
@@ -4135,16 +4166,16 @@
       "promo_code": null,
       "value": "$15,000 in Devin credits on approval, plus up to $50,000 in 1:1 matching grants on reloads",
       "summary": "Devin, from Cognition, is an AI software engineer that writes PRs, fixes bugs and runs refactors and migrations. Devin for Startups loads $15K in free Devin credits on approval and dollar-matches reloads up to $50K in grants on the next $100K of usage.",
-      "who_qualifies": "Startups and early-stage teams that apply and are approved; the official page states no funding, size or region criteria.",
+      "who_qualifies": "Early-stage VC-backed startups, or bootstrapped startups with significant market traction, that apply and are approved. Funding size and region limits are not stated.",
       "how_to_claim": "Apply on https://devin.ai/startups. Applications are reviewed on a rolling basis and the $15K credits land in your account the day you're approved.",
       "expiry": "ongoing",
       "caveats": "The $50K matching grant only applies to money you reload and spend, so only the $15K is free up front.",
       "why_it_matters": null,
       "official_url": "https://devin.ai/startups",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T09:05:33Z",
-      "updated_at": "2026-12-08T08:14:02Z"
+      "updated_at": "2026-12-10T05:50:17Z"
     },
     {
       "slug": "helpnest-for-startups",
@@ -4173,9 +4204,9 @@
       "why_it_matters": null,
       "official_url": "https://helpnest.app/startups",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T08:47:13Z",
-      "updated_at": "2026-12-08T08:14:03Z"
+      "updated_at": "2026-12-10T05:42:28Z"
     },
     {
       "slug": "kaiva-bridge-free-plan",
@@ -4204,9 +4235,9 @@
       "why_it_matters": null,
       "official_url": "https://kaiv.ai/bridge/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T08:47:06Z",
-      "updated_at": "2026-12-08T08:14:04Z"
+      "updated_at": "2026-12-10T05:42:29Z"
     },
     {
       "slug": "click-managed-agents-api-free-plan",
@@ -4235,9 +4266,9 @@
       "why_it_matters": null,
       "official_url": "https://useclick.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T08:47:00Z",
-      "updated_at": "2026-12-08T08:14:05Z"
+      "updated_at": "2026-12-10T05:42:31Z"
     },
     {
       "slug": "notesxd-free-plan",
@@ -4266,9 +4297,9 @@
       "why_it_matters": null,
       "official_url": "https://notesxd.com/#pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T08:46:53Z",
-      "updated_at": "2026-12-08T08:14:05Z"
+      "updated_at": "2026-12-10T05:42:33Z"
     },
     {
       "slug": "nephew-free-plan",
@@ -4297,9 +4328,9 @@
       "why_it_matters": null,
       "official_url": "https://nephew.ai/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T08:41:04Z",
-      "updated_at": "2026-12-08T08:14:06Z"
+      "updated_at": "2026-12-10T05:42:34Z"
     },
     {
       "slug": "assemblyai-free-credits",
@@ -4328,9 +4359,9 @@
       "why_it_matters": null,
       "official_url": "https://www.assemblyai.com/docs/billing-and-pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T08:40:19Z",
-      "updated_at": "2026-12-08T08:14:07Z"
+      "updated_at": "2026-12-10T05:42:36Z"
     },
     {
       "slug": "fireflies-ai-for-startups",
@@ -4390,9 +4421,9 @@
       "why_it_matters": null,
       "official_url": "https://runway.com/product/builders",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T08:39:32Z",
-      "updated_at": "2026-12-08T08:14:08Z"
+      "updated_at": "2026-12-10T05:42:37Z"
     },
     {
       "slug": "linkup-startup-program",
@@ -4421,9 +4452,9 @@
       "why_it_matters": null,
       "official_url": "https://www.linkup.so/startups",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T05:56:41Z",
-      "updated_at": "2026-12-08T08:14:09Z"
+      "updated_at": "2026-12-10T05:42:38Z"
     },
     {
       "slug": "inception-mercury-free-tokens",
@@ -4452,9 +4483,9 @@
       "why_it_matters": null,
       "official_url": "https://www.inceptionlabs.ai/blog/mercury-2-10x-free-tokens",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T04:56:05Z",
-      "updated_at": "2026-12-08T08:33:22Z"
+      "updated_at": "2026-12-10T05:42:40Z"
     },
     {
       "slug": "murf-ai-startup-incubator-program",
@@ -4476,16 +4507,16 @@
       "promo_code": null,
       "value": "$1,500 in free Murf API credits for 3 months",
       "summary": "Murf AI offers AI voice generation and text-to-speech APIs. Its Startup Incubator Program gives approved early-stage startups $1,500 in free API credits for 3 months.",
-      "who_qualifies": "Startups under 10 years since incorporation, fewer than 100 employees, with a working website and a valid Murf API use case; resellers do not qualify",
+      "who_qualifies": "Startups under 2 years since incorporation, with fewer than 10 employees, a fully functioning company website and a valid use case for the Murf API; startups that intend to resell the Murf API or use it for non-compliant purposes do not qualify",
       "how_to_claim": "Apply with the form on murf.ai/startup-program; Murf's team reviews it and adds the credits on approval",
       "expiry": "ongoing",
       "caveats": "One-time offer, no reapplication. Usage beyond $1,500 is billed pay-as-you-go.",
       "why_it_matters": null,
       "official_url": "https://murf.ai/startup-program",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-04T00:53:43Z",
-      "updated_at": "2026-12-08T08:14:10Z"
+      "updated_at": "2026-12-10T05:50:19Z"
     },
     {
       "slug": "sambanova-free-tier",
@@ -4514,9 +4545,9 @@
       "why_it_matters": null,
       "official_url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-03T22:52:16Z",
-      "updated_at": "2026-12-08T08:14:10Z"
+      "updated_at": "2026-12-10T05:42:43Z"
     },
     {
       "slug": "enhanced-radar-api-free-credits",
@@ -4545,9 +4576,9 @@
       "why_it_matters": null,
       "official_url": "https://enhancedradar.com/api",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-03T19:00:52Z",
-      "updated_at": "2026-12-08T08:14:11Z"
+      "updated_at": "2026-12-10T05:42:45Z"
     },
     {
       "slug": "sail-research-for-startups",
@@ -4576,9 +4607,9 @@
       "why_it_matters": null,
       "official_url": "https://www.sailresearch.com/startups",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-03T17:51:07Z",
-      "updated_at": "2026-12-08T08:14:12Z"
+      "updated_at": "2026-12-10T05:42:46Z"
     },
     {
       "slug": "agent-37-free-credits",
@@ -4607,9 +4638,9 @@
       "why_it_matters": null,
       "official_url": "https://www.agent37.com/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-03T15:55:43Z",
-      "updated_at": "2026-12-08T08:14:12Z"
+      "updated_at": "2026-12-10T05:42:48Z"
     },
     {
       "slug": "modal-starter-free-credits",
@@ -4638,9 +4669,9 @@
       "why_it_matters": null,
       "official_url": "https://modal.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-03T14:56:29Z",
-      "updated_at": "2026-12-08T08:14:13Z"
+      "updated_at": "2026-12-10T05:42:49Z"
     },
     {
       "slug": "oracle-cloud-free-tier",
@@ -4669,9 +4700,9 @@
       "why_it_matters": null,
       "official_url": "https://www.oracle.com/cloud/free/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-03T05:52:13Z",
-      "updated_at": "2026-12-08T08:14:14Z"
+      "updated_at": "2026-12-10T05:42:51Z"
     },
     {
       "slug": "tabrein-free-credits",
@@ -4700,9 +4731,9 @@
       "why_it_matters": null,
       "official_url": "https://tabrein.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-02T20:00:20Z",
-      "updated_at": "2026-12-08T08:14:14Z"
+      "updated_at": "2026-12-10T05:42:53Z"
     },
     {
       "slug": "freebuff-free-coding-agent",
@@ -4731,9 +4762,9 @@
       "why_it_matters": null,
       "official_url": "https://freebuff.com",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-02T20:00:16Z",
-      "updated_at": "2026-12-08T08:14:15Z"
+      "updated_at": "2026-12-10T05:42:54Z"
     },
     {
       "slug": "siteself-free-credits",
@@ -4762,9 +4793,9 @@
       "why_it_matters": null,
       "official_url": "https://siteself.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-02T17:54:25Z",
-      "updated_at": "2026-12-08T08:14:15Z"
+      "updated_at": "2026-12-10T05:42:56Z"
     },
     {
       "slug": "noan-for-startups",
@@ -4793,9 +4824,9 @@
       "why_it_matters": null,
       "official_url": "https://www.getnoan.com/startups",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-02T15:52:18Z",
-      "updated_at": "2026-12-08T08:14:16Z"
+      "updated_at": "2026-12-10T05:42:57Z"
     },
     {
       "slug": "deepgram-free-200-credit",
@@ -4824,9 +4855,9 @@
       "why_it_matters": null,
       "official_url": "https://deepgram.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-02T14:54:34Z",
-      "updated_at": "2026-12-08T08:14:17Z"
+      "updated_at": "2026-12-10T05:42:58Z"
     },
     {
       "slug": "tazo-labs-free-audio-minutes",
@@ -4855,9 +4886,9 @@
       "why_it_matters": null,
       "official_url": "https://docs.tazolabs.com/guides/billing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-02T14:53:44Z",
-      "updated_at": "2026-12-08T08:14:17Z"
+      "updated_at": "2026-12-10T05:43:00Z"
     },
     {
       "slug": "fal-for-startups",
@@ -4886,9 +4917,9 @@
       "why_it_matters": null,
       "official_url": "https://fal.ai/startups",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-02T14:53:28Z",
-      "updated_at": "2026-12-08T08:14:18Z"
+      "updated_at": "2026-12-10T05:43:01Z"
     },
     {
       "slug": "you-com-web-search-api-free-credits",
@@ -4917,9 +4948,9 @@
       "why_it_matters": null,
       "official_url": "https://you.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-02T12:55:36Z",
-      "updated_at": "2026-12-08T08:14:19Z"
+      "updated_at": "2026-12-10T05:43:04Z"
     },
     {
       "slug": "openweb-ninja-aliexpress-data-api-free-plan",
@@ -4948,9 +4979,9 @@
       "why_it_matters": null,
       "official_url": "https://www.openwebninja.com/api/real-time-aliexpress-data",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-02T12:55:32Z",
-      "updated_at": "2026-12-08T08:14:19Z"
+      "updated_at": "2026-12-10T05:43:06Z"
     },
     {
       "slug": "telemetry-dev-free-plan",
@@ -4979,9 +5010,9 @@
       "why_it_matters": null,
       "official_url": "https://telemetry.dev/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-02T09:53:22Z",
-      "updated_at": "2026-12-08T08:14:20Z"
+      "updated_at": "2026-12-10T05:43:07Z"
     },
     {
       "slug": "kilo-open-source-sponsorship-program",
@@ -5041,9 +5072,9 @@
       "why_it_matters": null,
       "official_url": "https://embage.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T12:58:25Z",
-      "updated_at": "2026-12-08T08:14:21Z"
+      "updated_at": "2026-12-10T05:43:08Z"
     },
     {
       "slug": "blinkimg-image-api-free-plan",
@@ -5072,9 +5103,9 @@
       "why_it_matters": null,
       "official_url": "https://blinkimg.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T10:56:39Z",
-      "updated_at": "2026-12-08T08:14:22Z"
+      "updated_at": "2026-12-10T05:43:10Z"
     },
     {
       "slug": "google-antigravity-free-plan",
@@ -5103,9 +5134,9 @@
       "why_it_matters": null,
       "official_url": "https://antigravity.google/docs/plans",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T09:11:59Z",
-      "updated_at": "2026-12-08T08:14:23Z"
+      "updated_at": "2026-12-10T05:43:11Z"
     },
     {
       "slug": "zendesk-for-startups",
@@ -5134,9 +5165,9 @@
       "why_it_matters": null,
       "official_url": "https://www.zendesk.com/business/startups/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T09:11:40Z",
-      "updated_at": "2026-12-08T08:14:24Z"
+      "updated_at": "2026-12-10T05:43:12Z"
     },
     {
       "slug": "oracle-ai-smb-bundle",
@@ -5165,9 +5196,9 @@
       "why_it_matters": null,
       "official_url": "https://www.oracle.com/artificial-intelligence/smb-bundle/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T09:02:38Z",
-      "updated_at": "2026-12-08T08:14:24Z"
+      "updated_at": "2026-12-10T05:43:14Z"
     },
     {
       "slug": "nebius-ai-builder-program",
@@ -5196,9 +5227,9 @@
       "why_it_matters": null,
       "official_url": "https://dev.nebius.com/builders",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T09:02:24Z",
-      "updated_at": "2026-12-08T08:14:25Z"
+      "updated_at": "2026-12-10T05:43:16Z"
     },
     {
       "slug": "granola-free-basic-plan",
@@ -5227,9 +5258,9 @@
       "why_it_matters": null,
       "official_url": "https://www.granola.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T09:02:19Z",
-      "updated_at": "2026-12-08T08:14:25Z"
+      "updated_at": "2026-12-10T05:43:17Z"
     },
     {
       "slug": "embedding-studio-free-credit",
@@ -5258,9 +5289,9 @@
       "why_it_matters": null,
       "official_url": "https://studio.embedding.in/docs/credits",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T09:02:15Z",
-      "updated_at": "2026-12-08T08:14:26Z"
+      "updated_at": "2026-12-10T05:43:19Z"
     },
     {
       "slug": "cloudhike-free-plan",
@@ -5289,9 +5320,9 @@
       "why_it_matters": null,
       "official_url": "https://cloudhike.dev",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T09:02:10Z",
-      "updated_at": "2026-12-08T08:14:27Z"
+      "updated_at": "2026-12-10T05:43:20Z"
     },
     {
       "slug": "moonmath-ai-zro-free-plan",
@@ -5320,9 +5351,9 @@
       "why_it_matters": null,
       "official_url": "https://zro.moonmath.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T08:24:16Z",
-      "updated_at": "2026-12-08T08:14:27Z"
+      "updated_at": "2026-12-10T05:43:21Z"
     },
     {
       "slug": "runway-free-plan",
@@ -5351,9 +5382,9 @@
       "why_it_matters": null,
       "official_url": "https://runway.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T08:23:05Z",
-      "updated_at": "2026-12-08T08:14:28Z"
+      "updated_at": "2026-12-10T05:43:23Z"
     },
     {
       "slug": "genspark-free-plan",
@@ -5382,9 +5413,9 @@
       "why_it_matters": null,
       "official_url": "https://www.genspark.ai/helpcenter/membership-plans",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T08:22:21Z",
-      "updated_at": "2026-12-08T08:14:29Z"
+      "updated_at": "2026-12-10T05:43:24Z"
     },
     {
       "slug": "render-free-plan",
@@ -5413,9 +5444,9 @@
       "why_it_matters": null,
       "official_url": "https://render.com/docs/free",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T08:21:47Z",
-      "updated_at": "2026-12-08T08:14:29Z"
+      "updated_at": "2026-12-10T05:43:26Z"
     },
     {
       "slug": "fonoster-free-credits",
@@ -5444,9 +5475,9 @@
       "why_it_matters": null,
       "official_url": "https://fonoster.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T08:20:43Z",
-      "updated_at": "2026-12-08T08:14:30Z"
+      "updated_at": "2026-12-10T05:43:27Z"
     },
     {
       "slug": "greenaibox-greenai-launch",
@@ -5475,9 +5506,9 @@
       "why_it_matters": null,
       "official_url": "https://www.greenaibox.com/solutions/startups",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T08:19:54Z",
-      "updated_at": "2026-12-08T08:14:31Z"
+      "updated_at": "2026-12-10T05:43:28Z"
     },
     {
       "slug": "wiro-for-startups",
@@ -5506,9 +5537,9 @@
       "why_it_matters": null,
       "official_url": "https://wiro.ai/startups",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-11-01T08:18:14Z",
-      "updated_at": "2026-12-08T08:14:31Z"
+      "updated_at": "2026-12-10T05:43:30Z"
     },
     {
       "slug": "hostedge-free-plan",
@@ -5537,9 +5568,9 @@
       "why_it_matters": null,
       "official_url": "https://hostedge.app/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-31T19:56:54Z",
-      "updated_at": "2026-12-08T08:14:32Z"
+      "updated_at": "2026-12-10T05:43:31Z"
     },
     {
       "slug": "cartesia-free-plan",
@@ -5568,9 +5599,9 @@
       "why_it_matters": null,
       "official_url": "https://cartesia.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-31T00:54:25Z",
-      "updated_at": "2026-12-08T08:14:33Z"
+      "updated_at": "2026-12-10T05:43:32Z"
     },
     {
       "slug": "postman-for-ai-native-startups",
@@ -5599,9 +5630,9 @@
       "why_it_matters": null,
       "official_url": "https://www.postman.com/postman-for-ai-native-startups/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-30T20:55:58Z",
-      "updated_at": "2026-12-08T08:14:33Z"
+      "updated_at": "2026-12-10T05:43:34Z"
     },
     {
       "slug": "novita-ai-startup-program",
@@ -5630,9 +5661,9 @@
       "why_it_matters": null,
       "official_url": "https://startups.novita.ai/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-30T16:57:28Z",
-      "updated_at": "2026-12-08T08:14:34Z"
+      "updated_at": "2026-12-10T05:43:35Z"
     },
     {
       "slug": "arcade-free-plan",
@@ -5661,9 +5692,9 @@
       "why_it_matters": null,
       "official_url": "https://www.arcade.dev/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-30T16:57:18Z",
-      "updated_at": "2026-12-08T08:14:35Z"
+      "updated_at": "2026-12-10T05:43:37Z"
     },
     {
       "slug": "axiom-free-plan",
@@ -5692,9 +5723,9 @@
       "why_it_matters": null,
       "official_url": "https://axiom.co/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-30T15:54:11Z",
-      "updated_at": "2026-12-08T08:14:35Z"
+      "updated_at": "2026-12-10T05:43:38Z"
     },
     {
       "slug": "modaal-free-plan",
@@ -5723,9 +5754,9 @@
       "why_it_matters": null,
       "official_url": "https://modaal.dev/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-30T13:52:57Z",
-      "updated_at": "2026-12-08T08:14:36Z"
+      "updated_at": "2026-12-10T05:43:39Z"
     },
     {
       "slug": "cloudflare-workers-ai-free-allocation",
@@ -5754,9 +5785,9 @@
       "why_it_matters": null,
       "official_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-30T04:55:02Z",
-      "updated_at": "2026-12-08T08:14:36Z"
+      "updated_at": "2026-12-10T05:43:41Z"
     },
     {
       "slug": "wealthnow-financial-data-api-free-tier",
@@ -5785,9 +5816,9 @@
       "why_it_matters": null,
       "official_url": "https://wealthnow.io/mcp",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-30T01:50:50Z",
-      "updated_at": "2026-12-08T08:14:37Z"
+      "updated_at": "2026-12-10T05:43:43Z"
     },
     {
       "slug": "adlib-api-free-plan-credits",
@@ -5816,9 +5847,9 @@
       "why_it_matters": null,
       "official_url": "https://adlibapi.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-29T18:57:25Z",
-      "updated_at": "2026-12-08T08:14:38Z"
+      "updated_at": "2026-12-10T05:43:45Z"
     },
     {
       "slug": "botscanner-autobench-llm-router-1-free-credit",
@@ -5835,21 +5866,21 @@
       "status": "live",
       "headline_amount": "$1",
       "headline_note": "free credit",
-      "promo_code_needed": null,
+      "promo_code_needed": false,
       "card_required": null,
       "promo_code": null,
-      "value": "$1 in free credits, no credit card required",
-      "summary": "Botscanner, built by AutoBench, is an LLM router with an OpenAI-compatible API that sends each prompt to the cheapest model that answers it well. New accounts get a $1 free credit invitation code with no credit card required.",
+      "value": "$1 in free credits for new accounts, no credit card required",
+      "summary": "Botscanner, built by AutoBench, is an LLM router with an OpenAI-compatible API that sends each prompt to the cheapest model that answers it well. New accounts get $1 in free credits with no credit card required and no invitation code.",
       "who_qualifies": "Anyone who signs up at botscanner.ai; no credit card required",
-      "how_to_claim": "On botscanner.ai, click Get your $1 Free Credit Invitation Code, sign up with the code, then use the router in chat or create an OpenAI-compatible API key (base URL https://api.autobench.org/v1).",
+      "how_to_claim": "On botscanner.ai, sign up (no invitation code is needed), then use the router in chat or create an OpenAI-compatible API key (base URL https://api.autobench.org/v1).",
       "expiry": "ongoing",
       "caveats": "Free accounts start on the Cost routing mode; Quality and Balanced unlock at Tier 1. The router is in beta.",
       "why_it_matters": null,
       "official_url": "https://botscanner.ai",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-29T18:57:09Z",
-      "updated_at": "2026-12-08T08:14:38Z"
+      "updated_at": "2026-12-10T05:50:48Z"
     },
     {
       "slug": "scenario-free-tier",
@@ -5867,20 +5898,20 @@
       "headline_amount": "50",
       "headline_note": "credits a day",
       "promo_code_needed": null,
-      "card_required": null,
+      "card_required": true,
       "promo_code": null,
-      "value": "50 free daily credits, no credit card required",
-      "summary": "Scenario is an AI platform where creative and game studios generate and manage image, video, 3D and audio assets across leading models, with workflows, agents and an MCP server. Its free tier gives 50 free daily credits to try every model, with no credit card required.",
+      "value": "50 free daily credits; a credit card is required to sign up, and you won't be charged unless you upgrade",
+      "summary": "Scenario is an AI platform where creative and game studios generate and manage image, video, 3D and audio assets across leading models, with workflows, agents and an MCP server. Its free tier gives 50 free daily credits to try every model; a credit card is required to sign up, with no charge unless you upgrade.",
       "who_qualifies": "Anyone who signs up",
-      "how_to_claim": "Sign up at scenario.com with the Get Started button; the free tier gives 50 credits and needs no credit card.",
+      "how_to_claim": "Sign up at scenario.com with the Get Started button; the free tier gives 50 credits a day. A credit card is required to sign up, and you won't be charged unless you upgrade.",
       "expiry": "ongoing",
-      "caveats": "Free plan outputs are for personal and evaluation use only; a commercial license needs a paid plan. Credits don't roll over. The source post is Scenario's own brand post linking to the site; the free-tier terms come from the official pricing page, not the post.",
+      "caveats": "A credit card is required to sign up for the free tier; the official FAQ says you won't be charged unless you upgrade. Free plan outputs are for personal and evaluation use only; a commercial license needs a paid plan. Credits don't roll over. The source post is Scenario's own brand post linking to the site; the free-tier terms come from the official pricing page, not the post.",
       "why_it_matters": null,
       "official_url": "https://www.scenario.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-29T13:24:28Z",
-      "updated_at": "2026-12-08T08:14:39Z"
+      "updated_at": "2026-12-10T05:50:40Z"
     },
     {
       "slug": "articul8-bivia-1-billion-free-tokens",
@@ -5909,9 +5940,9 @@
       "why_it_matters": null,
       "official_url": "https://articul8.ai/bivia",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-29T13:23:58Z",
-      "updated_at": "2026-12-08T08:14:40Z"
+      "updated_at": "2026-12-10T05:43:48Z"
     },
     {
       "slug": "zed-student-plan",
@@ -5942,9 +5973,9 @@
       "why_it_matters": null,
       "official_url": "https://zed.dev/education",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-29T10:51:22Z",
-      "updated_at": "2026-12-08T08:14:40Z"
+      "updated_at": "2026-12-10T05:43:50Z"
     },
     {
       "slug": "openai-chatgpt-subscriber-api-credits",
@@ -5973,9 +6004,9 @@
       "why_it_matters": null,
       "official_url": "https://developers.openai.com/api/docs/guides/chatgpt-api-credits",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-29T06:17:12Z",
-      "updated_at": "2026-12-08T08:14:41Z"
+      "updated_at": "2026-12-10T05:43:51Z"
     },
     {
       "slug": "opencode-zen-free-models",
@@ -5995,18 +6026,18 @@
       "promo_code_needed": null,
       "card_required": null,
       "promo_code": null,
-      "value": "Current free models (free input and output): DeepSeek V4.1 Flash Free, MiMo-V2.6-Flash Free, Nemotron 3.5 Lightning Free, Nemotron 3.5 Super VL Free, Big Pickle, Tinsel Alpha Free, Tidepool Alpha Free, Seaglass Alpha Free, Iceman Free, Flint 40B Free, Hy4 flash Free, SubQ Savant 1.4 Free and Jev 1.13 Free.",
+      "value": "Current free models (free input and output): DeepSeek V4.1 Flash Free, MiMo-V2.6-Flash Free, Nemotron 3.5 Lightning Free, Nemotron 3.5 Super VL Free, Big Pickle, Muse Ember 1.1 Free, Tidepool Alpha Free, Seaglass Alpha Free, Iceman Free, Flint 1.1 Free, Hy4 flash Free, SubQ Savant 1.4 Free and Jev 1.13 Free.",
       "summary": "OpenCode Console is the OpenCode team's curated, pay-as-you-go model gateway for coding agents. Its docs list a set of free-tier models with free input and output tokens, which require the OpenCode client.",
       "who_qualifies": "Anyone with an OpenCode sign-in; free models work only from the OpenCode client",
       "how_to_claim": "Sign in to OpenCode, pick a model ending in Free (or Big Pickle) with /models, and use it from the OpenCode client",
       "expiry": "ongoing",
-      "caveats": "Free for a limited time with no single end date. Free chat models need the OpenCode client. During the free period, collected data may be used to improve Big Pickle, Tidepool Alpha Free, Seaglass Alpha Free and Iceman Free.",
+      "caveats": "Free for a limited time with no single end date. Free chat models need the OpenCode client. Muse Ember 1.1 Free is only available in certain regions and has its own daily request limit; SubQ Savant 1.4 Free also has its own daily request limit. Data notes from the docs: Muse Ember 1.1 Free is not used for training and data is retained 30 days; Flint 1.1 Free data may be used to improve the model and is retained 30 days; during the free period collected data may be used to improve Big Pickle, and is retained and used to improve Tidepool Alpha Free, Seaglass Alpha Free and Iceman Free. Tinsel Alpha Free and Flint 40B Free are no longer listed.",
       "why_it_matters": null,
       "official_url": "https://opencode.ai/v2/docs/console/models/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-28T19:58:41Z",
-      "updated_at": "2026-12-08T08:12:33Z"
+      "updated_at": "2026-12-10T05:51:02Z"
     },
     {
       "slug": "traveltime-free-plan",
@@ -6035,9 +6066,9 @@
       "why_it_matters": null,
       "official_url": "https://traveltime.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-28T13:57:31Z",
-      "updated_at": "2026-12-08T08:14:42Z"
+      "updated_at": "2026-12-10T05:43:54Z"
     },
     {
       "slug": "gnani-ai-free-credits",
@@ -6066,9 +6097,9 @@
       "why_it_matters": null,
       "official_url": "https://www.gnani.ai/resources/prisma-v3",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-28T13:57:22Z",
-      "updated_at": "2026-12-08T08:14:42Z"
+      "updated_at": "2026-12-10T05:43:55Z"
     },
     {
       "slug": "videogen-model-1-free-ai-credits",
@@ -6097,9 +6128,9 @@
       "why_it_matters": null,
       "official_url": "https://videogen.io/model-1",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-28T06:28:21Z",
-      "updated_at": "2026-12-08T08:14:43Z"
+      "updated_at": "2026-12-10T05:43:56Z"
     },
     {
       "slug": "supermicro-jumpstart-free-remote-gpu-access",
@@ -6128,9 +6159,9 @@
       "why_it_matters": null,
       "official_url": "https://www.supermicro.com/en/jumpstart",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-28T06:27:57Z",
-      "updated_at": "2026-12-08T08:14:44Z"
+      "updated_at": "2026-12-10T05:43:58Z"
     },
     {
       "slug": "vapi-free-credits",
@@ -6159,9 +6190,9 @@
       "why_it_matters": null,
       "official_url": "https://vapi.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-28T00:59:35Z",
-      "updated_at": "2026-12-08T08:14:44Z"
+      "updated_at": "2026-12-10T05:44:00Z"
     },
     {
       "slug": "parallel-web-systems-decisions-api",
@@ -6190,9 +6221,9 @@
       "why_it_matters": null,
       "official_url": "https://parallel.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-27T21:38:46Z",
-      "updated_at": "2026-12-08T08:14:45Z"
+      "updated_at": "2026-12-10T05:44:01Z"
     },
     {
       "slug": "3am-super-intelligence-90-day-free-trial",
@@ -6221,9 +6252,9 @@
       "why_it_matters": null,
       "official_url": "https://3am.si/legal/licence",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-27T20:32:38Z",
-      "updated_at": "2026-12-08T08:14:46Z"
+      "updated_at": "2026-12-10T05:44:03Z"
     },
     {
       "slug": "hasdata-free-plan",
@@ -6252,9 +6283,9 @@
       "why_it_matters": null,
       "official_url": "https://hasdata.com/prices",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-27T17:00:38Z",
-      "updated_at": "2026-12-08T08:14:46Z"
+      "updated_at": "2026-12-10T05:44:04Z"
     },
     {
       "slug": "ecomgen-250-free-credits",
@@ -6283,9 +6314,9 @@
       "why_it_matters": null,
       "official_url": "https://ecomgen.io/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-27T16:15:01Z",
-      "updated_at": "2026-12-08T08:14:47Z"
+      "updated_at": "2026-12-10T05:44:05Z"
     },
     {
       "slug": "popcraft-100-free-credits",
@@ -6314,9 +6345,9 @@
       "why_it_matters": null,
       "official_url": "https://popcraft.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-27T16:14:44Z",
-      "updated_at": "2026-12-08T08:14:48Z"
+      "updated_at": "2026-12-10T05:44:07Z"
     },
     {
       "slug": "fathom-free-plan",
@@ -6345,9 +6376,9 @@
       "why_it_matters": null,
       "official_url": "https://www.fathom.ai/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-27T16:14:27Z",
-      "updated_at": "2026-12-08T08:14:48Z"
+      "updated_at": "2026-12-10T05:44:09Z"
     },
     {
       "slug": "browserbase-free-plan",
@@ -6376,9 +6407,9 @@
       "why_it_matters": null,
       "official_url": "https://www.browserbase.com/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-27T16:13:39Z",
-      "updated_at": "2026-12-08T08:14:49Z"
+      "updated_at": "2026-12-10T05:44:10Z"
     },
     {
       "slug": "google-gemini-api-free-tier",
@@ -6407,9 +6438,9 @@
       "why_it_matters": null,
       "official_url": "https://aistudio.google.com/docs/pricing",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-27T12:41:09Z",
-      "updated_at": "2026-12-08T08:14:50Z"
+      "updated_at": "2026-12-10T05:44:12Z"
     },
     {
       "slug": "reachira-free-ai-credits",
@@ -6429,18 +6460,18 @@
       "promo_code_needed": null,
       "card_required": null,
       "promo_code": null,
-      "value": "100 free AI credits on the Free plan, no card",
-      "summary": "Reachira turns your App Store or website link into short-form product videos and can schedule posts. New Free accounts get 100 AI credits to start, with no card.",
+      "value": "10 AI credits, one time, on the Free plan, no card",
+      "summary": "Reachira turns your App Store or website link into short-form product videos and can schedule posts. The Free plan includes 10 AI credits (one time) with no card, per the pricing page.",
       "who_qualifies": "Anyone who signs up for Reachira",
-      "how_to_claim": "Click Start free on reachira.com and sign up for the Free plan; it needs no card and starts with 100 AI credits.",
+      "how_to_claim": "Click Start free on reachira.com and sign up for the Free plan; it needs no card and includes 10 AI credits, one time.",
       "expiry": "ongoing",
-      "caveats": "Free plan videos may include a Reachira watermark. Paid Growth starts higher; the 7-day Growth trial requires a card.",
+      "caveats": "The official pages disagree: the pricing page says the Free plan has 10 AI credits, one time, while the homepage says 100 AI credits to start; the pricing page figure is used here. The pricing page also says new accounts get 7 days of Growth free with up to 100 AI credits, and the homepage FAQ says that Growth trial asks for a card at checkout and turns into paid Growth on day 8 unless cancelled. Free plan videos may include a Reachira watermark.",
       "why_it_matters": null,
       "official_url": "https://reachira.com/",
       "released_at": null,
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-10",
       "added_at": "2026-10-27T09:40:19Z",
-      "updated_at": "2026-12-08T08:14:50Z"
+      "updated_at": "2026-12-10T05:51:13Z"
     },
     {
       "slug": "microlink-free-plan",
