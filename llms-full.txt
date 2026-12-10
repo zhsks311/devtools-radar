@@ -1504,6 +1504,14 @@ Recorded price: 7700 KRW. Seller price observation dated 2026-11-18T02:28:37.655
 Delivery / activation countries with evidence: JP, KR.
 Discounts and historical-low claims are not established by this export.
 
+### NotchNook Pro · lifetime for 2 Macs
+Seller: lo.cafe · Stripe
+Product URL: https://lo.cafe/notchnook/
+Product-link review: 2026-12-10T00:15:58Z (not a stock check)
+Recorded price: 15 USD. Seller price observation dated 2026-12-10T00:15:58Z.
+Delivery / activation countries with evidence: KR.
+Discounts and historical-low claims are not established by this export.
+
 ### Dropzone 5 Pro · lifetime for Mac
 Seller: Aptonic · Paddle
 Product URL: https://aptonic.com/
