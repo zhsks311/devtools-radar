@@ -4407,5 +4407,49 @@
       "conditions": "MKE 600 vendu seul, sans kit sans fil ni MKE 200. B&H indique du stock et ne précise pas la date de fin.",
       "shipping_summary": "B&H États-Unis affiche 279 $ US et la livraison gratuite. Livraison et taxes à vérifier par code postal ; envoi international non vérifié."
     }
+  },
+  "zhiyun-molus-b300-us-bh": {
+    "en": {
+      "product": "Zhiyun MOLUS B300",
+      "summary": "A 300 W plug-in studio light for video and portraits. Set it to match warm indoor lighting or daylight, and use the Bowens mount for a compatible softbox.",
+      "purpose": "A 300 W plug-in studio light for video and portraits. Set it to match warm indoor lighting or daylight, and use the Bowens mount for a compatible softbox.",
+      "conditions": "One B300, not the 500 W model or a two-pack. B&H shows stock; no cutoff listed.",
+      "shipping_summary": "B&H U.S. shows $288 and free delivery to Houston, TX. Check delivery and tax for your ZIP."
+    },
+    "ko": {
+      "product": "지윤 MOLUS B300",
+      "summary": "영상이나 인물 사진을 찍을 때 쓰는 300W 스튜디오 조명이에요. 실내 전구색부터 자연광까지 맞출 수 있고, 보웬스 마운트에 호환 소프트박스를 달 수 있어요.",
+      "purpose": "영상이나 인물 사진을 찍을 때 쓰는 300W 스튜디오 조명이에요. 실내 전구색부터 자연광까지 맞출 수 있고, 보웬스 마운트에 호환 소프트박스를 달 수 있어요.",
+      "conditions": "B300 한 대예요. B500이나 2대 세트가 아니에요. B&H 재고 표시 확인, 종료일 미공개.",
+      "shipping_summary": "미국 B&H 표시가 $288. 텍사스 휴스턴 기준 무료 배송이며, 지역별 배송과 세금은 구매 전에 확인하세요."
+    },
+    "zh": {
+      "product": "智云 MOLUS B300",
+      "summary": "这款 300 W 插电式摄影灯适合拍摄视频和人像。色温可从暖光调到日光，可加装保荣卡口柔光箱。",
+      "purpose": "这款 300 W 插电式摄影灯适合拍摄视频和人像。色温可从暖光调到日光，可加装保荣卡口柔光箱。",
+      "conditions": "单台 B300，不是 B500 或双灯套装。B&H 显示有货，未公布截止日期。",
+      "shipping_summary": "美国 B&H 标价 288 美元，送往得州休斯敦免运费。请按邮编核查运费和税费。"
+    },
+    "ja": {
+      "product": "ジーウン MOLUS B300",
+      "summary": "動画やポートレート用の300Wスタジオライト。室内の暖色から昼光まで色温度を合わせられ、Bowensマウント対応のソフトボックスを付けられます。",
+      "purpose": "動画やポートレート用の300Wスタジオライト。室内の暖色から昼光まで色温度を合わせられ、Bowensマウント対応のソフトボックスを付けられます。",
+      "conditions": "B300単品。B500や2台セットではありません。B&Hは在庫あり表示で終了日は未公表です。",
+      "shipping_summary": "米国B&Hで288米ドル。テキサス州ヒューストンへの配送は無料表示。配送と税額は郵便番号でご確認ください。"
+    },
+    "es": {
+      "product": "Zhiyun MOLUS B300",
+      "summary": "Foco de estudio de 300 W para video y retratos. Ajusta la luz de cálida a diurna y admite cajas de luz con montura Bowens.",
+      "purpose": "Foco de estudio de 300 W para video y retratos. Ajusta la luz de cálida a diurna y admite cajas de luz con montura Bowens.",
+      "conditions": "Una unidad B300, no el B500 ni un paquete de dos. B&H indica existencias sin fecha de fin.",
+      "shipping_summary": "B&H EE. UU. muestra 288 USD y envío gratis a Houston, Texas. Comprueba el envío y los impuestos por código postal."
+    },
+    "fr": {
+      "product": "Zhiyun MOLUS B300",
+      "summary": "Projecteur de studio de 300 W pour la vidéo et le portrait. Réglez la température de la lumière et ajoutez une boîte à lumière compatible avec la monture Bowens.",
+      "purpose": "Projecteur de studio de 300 W pour la vidéo et le portrait. Réglez la température de la lumière et ajoutez une boîte à lumière compatible avec la monture Bowens.",
+      "conditions": "Un seul B300, ni B500 ni lot de deux. B&H indique du stock sans date de fin.",
+      "shipping_summary": "B&H États-Unis affiche 288 $ US et la livraison gratuite à Houston, au Texas. Vérifiez livraison et taxes selon votre code postal."
+    }
   }
 }

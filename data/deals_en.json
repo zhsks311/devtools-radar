@@ -1,11 +1,133 @@
 {
-  "generated_at": "2026-12-10T02:07:08Z",
+  "generated_at": "2026-12-10T03:56:46Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "zhiyun-molus-b300-us-bh",
+      "region": "global",
+      "target": "en",
+      "category": "hardware",
+      "category_label": "Hardware",
+      "title_raw": "Zhiyun MOLUS B300",
+      "product": "Zhiyun MOLUS B300",
+      "store": "B&H",
+      "storefront_country": "US",
+      "price": 288,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-10",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "C040047AM1 · B&H #1822732 · 300 W · one new light",
+      "shipping": "B&H U.S. storefront shows free delivery. Verify shipping and tax for your ZIP; international delivery was not verified.",
+      "briefing": [
+        "B&H shows the exact new C040047AM1 single 300 W light at USD 288, crossed-out USD 429, Holiday Savings USD 141, In Stock, Add to Cart and Free Delivery on its U.S. storefront. No code required for this displayed price. Destination-specific tax, international delivery, final checkout and offer cutoff unverified."
+      ],
+      "source": {
+        "url": "https://www.bhphotovideo.com/c/product/1822732-REG/zhiyun_c040047am1_molus_b300_300w_cob.html",
+        "label": "B&H · MOLUS B300 #1822732"
+      },
+      "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+      "link": {
+        "url": "https://www.bhphotovideo.com/c/product/1822732-REG/zhiyun_c040047am1_molus_b300_300w_cob.html",
+        "tracked": false,
+        "label": "View exact product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-10T03:56:46Z",
+        "url": "https://www.bhphotovideo.com/c/product/1822732-REG/zhiyun_c040047am1_molus_b300_300w_cob.html",
+        "product_match": true,
+        "evidence": "B&H shows the exact new C040047AM1 single 300 W light at USD 288, crossed-out USD 429, Holiday Savings USD 141, In Stock, Add to Cart and Free Delivery on its U.S. storefront. No code required for this displayed price. Destination-specific tax, international delivery, final checkout and offer cutoff unverified."
+      },
+      "price_review": {
+        "id": "zhiyun-molus-b300-us-bh",
+        "product": "Zhiyun MOLUS B300",
+        "seller_url": "https://www.bhphotovideo.com/c/product/1822732-REG/zhiyun_c040047am1_molus_b300_300w_cob.html",
+        "recorded_price": 288,
+        "verified_price": 288,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-10T03:56:46Z",
+        "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1822732-REG/zhiyun_c040047am1_molus_b300_300w_cob.html",
+            "observed_at": "2026-12-10T03:56:46Z",
+            "result": "B&H shows the exact new C040047AM1 single 300 W light at USD 288, crossed-out USD 429, Holiday Savings USD 141, In Stock, Add to Cart and Free Delivery on its U.S. storefront. No code required for this displayed price. Destination-specific tax, international delivery, final checkout and offer cutoff unverified."
+          }
+        ],
+        "limitations": [
+          "B&H comparison is seller-displayed, not independent price history. Final checkout, cutoff and address-specific tax unverified. Not the B500 or the two-pack."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "zhiyun-molus-b300-us-bh",
+          "variant": "C040047AM1 · B&H #1822732 · 300 W · one new light",
+          "currency": "USD",
+          "source_url": "https://www.bhphotovideo.com/c/product/1822732-REG/zhiyun_c040047am1_molus_b300_300w_cob.html",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 288,
+          "reference_price": 429,
+          "current_checked_at": "2026-12-10T03:56:46Z",
+          "reference_observed_at": "2026-12-10T03:56:46Z",
+          "evidence": "B&H shows the exact new C040047AM1 single 300 W light at USD 288, crossed-out USD 429, Holiday Savings USD 141, In Stock, Add to Cart and Free Delivery on its U.S. storefront. No code required for this displayed price. Destination-specific tax, international delivery, final checkout and offer cutoff unverified."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-10T03:56:46Z",
+        "price": 288,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/1822732-REG/zhiyun_c040047am1_molus_b300_300w_cob.html",
+        "evidence": "B&H shows the exact new C040047AM1 single 300 W light at USD 288, crossed-out USD 429, Holiday Savings USD 141, In Stock, Add to Cart and Free Delivery on its U.S. storefront. No code required for this displayed price. Destination-specific tax, international delivery, final checkout and offer cutoff unverified."
+      },
+      "country_targeting": {
+        "countries": [
+          "US"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-10T03:56:46Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "B&H U.S. storefront shows free delivery. Verify shipping and tax for your ZIP; international delivery was not verified.",
+        "activation": "Single 300 W AC-powered COB studio light with adjustable 2700–6500 K color temperature and a Bowens mount. A stand or softbox is not included in this listing.",
+        "payment": "No coupon required for the advertised price. Checkout not tested.",
+        "tax": "Final tax not tested.",
+        "returns": "The retailer lists extended returns through February 1, 2027, subject to its policy.",
+        "evidence_url": "https://www.bhphotovideo.com/c/product/1822732-REG/zhiyun_c040047am1_molus_b300_300w_cob.html",
+        "checked_at": "2026-12-10"
+      },
+      "image": {
+        "kind": "official_product_photo",
+        "path": "/assets/deals/zhiyun-molus-b300-press-9b8279.webp",
+        "alt": "Side view of the black Zhiyun MOLUS B300 COB studio light, showing its fan and mounting handle.",
+        "credit": "ZHIYUN / GlobalPR · MOLUS B300 product press photo",
+        "credit_url": "https://globalpr.agency/press-room/zhiyun/press-releases/article/zhiyun-unveils-the-new-affordable-b-series-studio-lights",
+        "source_page": "https://globalpr.agency/press-room/zhiyun/press-releases/article/zhiyun-unveils-the-new-affordable-b-series-studio-lights",
+        "source_url": "https://globalpr.agency/fileadmin/Press/Zhiyun/MOLUS_B_Series/ZHIYUN_MOLUS_B_Series_Product_Images.zip",
+        "rights_basis": "ZHIYUN official launch release distributed by its press agency provides a public product photo ZIP with this exact B300 image for media. Credited use for independent editorial coverage with an untracked link. Not an open license.",
+        "processing": "B300/MOLUS_B_SERIES_B300_01.jpg extracted from the official press archive, resized proportionally and encoded to WebP without crop.",
+        "source_sha256": "50dc243c25741c8dab26a58f9367a5b04d8078ca1e339fcc77c76b05cc3eb26c",
+        "sha256": "9b8279007bf0219017500c56425024717e3885b9510618e5b48bfed00a9c812d",
+        "width": 840,
+        "height": 840,
+        "checked_at": "2026-12-10T03:56:46Z"
+      }
+    },
     {
       "id": "sennheiser-mke-600-us-bh",
       "region": "global",
@@ -11619,7 +11741,7 @@
     }
   },
   "stats": {
-    "feed": 63,
+    "feed": 64,
     "sources": 13
   }
 }
