@@ -4451,5 +4451,49 @@
       "conditions": "Un seul B300, ni B500 ni lot de deux. B&H indique du stock sans date de fin.",
       "shipping_summary": "B&H États-Unis affiche 288 $ US et la livraison gratuite à Houston, au Texas. Vérifiez livraison et taxes selon votre code postal."
     }
+  },
+  "model-kit-shop-simulator-steam-kr": {
+    "en": {
+      "product": "Model Kit Shop Simulator",
+      "summary": "Run a hobby shop, assemble model kits and put your builds on display for customers. Grow from a small storefront into a bigger business.",
+      "purpose": "Run a hobby shop, assemble model kits and put your builds on display for customers. Grow from a small storefront into a bigger business.",
+      "conditions": "Windows base game, not the free demo or a bundle. Steam lists December 17 as the end date; exact time not verified.",
+      "shipping_summary": "₩6,820 on Korean Steam. Digital download; Steam account required."
+    },
+    "ko": {
+      "product": "모형 가게 시뮬레이터",
+      "summary": "프라모델을 조립해 진열하고 손님에게 파는 가게 운영 게임이에요. 작은 매장으로 시작해서 취급하는 모형과 전시 공간을 늘려갈 수 있어요.",
+      "purpose": "프라모델을 조립해 진열하고 손님에게 파는 가게 운영 게임이에요. 작은 매장으로 시작해서 취급하는 모형과 전시 공간을 늘려갈 수 있어요.",
+      "conditions": "윈도우용 본편이에요. 무료 데모나 번들은 제외예요. 스팀 표기상 12월 17일 종료이며 정확한 시각은 확인되지 않았어요.",
+      "shipping_summary": "한국 스팀 6,820원. 스팀 계정이 필요한 다운로드판이에요."
+    },
+    "zh": {
+      "product": "Model Kit Shop Simulator · 模型店模拟器",
+      "summary": "经营模型店，组装套件并把成品摆上货架。你可以把一家小店慢慢扩成更大的模型商店。",
+      "purpose": "经营模型店，组装套件并把成品摆上货架。你可以把一家小店慢慢扩成更大的模型商店。",
+      "conditions": "Windows 游戏本体，不是免费试玩版或捆绑包。Steam 显示 12 月 17 日结束，具体时间未确认。",
+      "shipping_summary": "韩国 Steam 标价 6,820 韩元。数字下载，需要 Steam 账户。"
+    },
+    "ja": {
+      "product": "Model Kit Shop Simulator",
+      "summary": "模型を組み立て、店頭に並べて販売するお店経営ゲーム。小さな店舗から始めて品ぞろえや売り場を広げます。",
+      "purpose": "模型を組み立て、店頭に並べて販売するお店経営ゲーム。小さな店舗から始めて品ぞろえや売り場を広げます。",
+      "conditions": "Windows用の本編。無料体験版やセット商品ではありません。Steamの終了日表示は12月17日で、時刻は未確認です。",
+      "shipping_summary": "韓国Steamで6,820ウォン。ダウンロード版でSteamアカウントが必要です。"
+    },
+    "es": {
+      "product": "Model Kit Shop Simulator",
+      "summary": "Gestiona una tienda de maquetas, monta los kits y muestra tus montajes a los clientes. Empieza con un local pequeño y amplíalo poco a poco.",
+      "purpose": "Gestiona una tienda de maquetas, monta los kits y muestra tus montajes a los clientes. Empieza con un local pequeño y amplíalo poco a poco.",
+      "conditions": "Juego base para Windows, no demo ni paquete. Steam indica el 17 de diciembre como fin de la oferta, sin hora confirmada.",
+      "shipping_summary": "6.820 ₩ en Steam Corea. Descarga digital con cuenta de Steam."
+    },
+    "fr": {
+      "product": "Model Kit Shop Simulator",
+      "summary": "Gérez une boutique de maquettes : assemblez les kits, exposez vos créations et vendez-les aux clients. Agrandissez la boutique au fil des ventes.",
+      "purpose": "Gérez une boutique de maquettes : assemblez les kits, exposez vos créations et vendez-les aux clients. Agrandissez la boutique au fil des ventes.",
+      "conditions": "Jeu de base pour Windows, ni démo gratuite ni lot. Steam indique le 17 décembre comme date de fin, sans heure vérifiée.",
+      "shipping_summary": "6 820 ₩ sur Steam Corée. Téléchargement numérique avec compte Steam."
+    }
   }
 }
