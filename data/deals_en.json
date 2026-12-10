@@ -1,11 +1,133 @@
 {
-  "generated_at": "2026-12-10T00:35:58Z",
+  "generated_at": "2026-12-10T02:07:08Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "sennheiser-mke-600-us-bh",
+      "region": "global",
+      "target": "en",
+      "category": "hardware",
+      "category_label": "Hardware",
+      "title_raw": "Sennheiser MKE 600",
+      "product": "Sennheiser MKE 600",
+      "store": "B&H",
+      "storefront_country": "US",
+      "price": 279,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-10",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "505453 · B&H #878340 · new standalone shotgun microphone",
+      "shipping": "B&H U.S. storefront shows free delivery to Houston, Texas. Verify shipping and tax for your ZIP; international delivery was not verified.",
+      "briefing": [
+        "B&H shows the exact new Sennheiser 505453 at USD 279, crossed-out USD 329, Holiday Savings USD 50, In Stock, Add to Cart and Free Delivery to Houston, Texas on its U.S. storefront. No code required for this displayed price. Destination-specific tax, international delivery, final checkout and offer cutoff unverified."
+      ],
+      "source": {
+        "url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
+        "label": "B&H · MKE 600 #878340"
+      },
+      "disclosure": "Independent editorial listing; untracked link. Seller comparison is not price history.",
+      "link": {
+        "url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
+        "tracked": false,
+        "label": "View exact product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-10T02:07:08Z",
+        "url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
+        "product_match": true,
+        "evidence": "B&H shows the exact new Sennheiser 505453 at USD 279, crossed-out USD 329, Holiday Savings USD 50, In Stock, Add to Cart and Free Delivery to Houston, Texas on its U.S. storefront. No code required for this displayed price. Destination-specific tax, international delivery, final checkout and offer cutoff unverified."
+      },
+      "price_review": {
+        "id": "sennheiser-mke-600-us-bh",
+        "product": "Sennheiser MKE 600",
+        "seller_url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
+        "recorded_price": 279,
+        "verified_price": 279,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-10T02:07:08Z",
+        "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
+            "observed_at": "2026-12-10T02:07:08Z",
+            "result": "B&H shows the exact new Sennheiser 505453 at USD 279, crossed-out USD 329, Holiday Savings USD 50, In Stock, Add to Cart and Free Delivery to Houston, Texas on its U.S. storefront. No code required for this displayed price. Destination-specific tax, international delivery, final checkout and offer cutoff unverified."
+          }
+        ],
+        "limitations": [
+          "B&H comparison is seller-displayed, not independent price history. Final checkout, cutoff and address-specific tax unverified. The 2022 MKE 200 promo is unrelated."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "sennheiser-mke-600-us-bh",
+          "variant": "505453 · B&H #878340 · new standalone shotgun microphone",
+          "currency": "USD",
+          "source_url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 279,
+          "reference_price": 329,
+          "current_checked_at": "2026-12-10T02:07:08Z",
+          "reference_observed_at": "2026-12-10T02:07:08Z",
+          "evidence": "B&H shows the exact new Sennheiser 505453 at USD 279, crossed-out USD 329, Holiday Savings USD 50, In Stock, Add to Cart and Free Delivery to Houston, Texas on its U.S. storefront. No code required for this displayed price. Destination-specific tax, international delivery, final checkout and offer cutoff unverified."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-10T02:07:08Z",
+        "price": 279,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
+        "evidence": "B&H shows the exact new Sennheiser 505453 at USD 279, crossed-out USD 329, Holiday Savings USD 50, In Stock, Add to Cart and Free Delivery to Houston, Texas on its U.S. storefront. No code required for this displayed price. Destination-specific tax, international delivery, final checkout and offer cutoff unverified."
+      },
+      "country_targeting": {
+        "countries": [
+          "US"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-10T02:07:08Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "B&H U.S. storefront shows free delivery to Houston, Texas. Verify shipping and tax for your ZIP; international delivery was not verified.",
+        "activation": "Single directional XLR shotgun microphone. Runs on an AA battery or 48 V phantom power. Not the historic MKE 200 bundle.",
+        "payment": "No coupon required for the advertised price. Checkout not tested.",
+        "tax": "Final tax not tested.",
+        "returns": "The retailer lists extended returns through February 1, 2027, subject to its policy.",
+        "evidence_url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
+        "checked_at": "2026-12-10"
+      },
+      "image": {
+        "kind": "official_product_photo",
+        "path": "/assets/deals/sennheiser-mke-600-press-4dd941.webp",
+        "alt": "The black Sennheiser MKE 600 shotgun microphone on a white background.",
+        "credit": "Sennheiser · MKE 600 press photo",
+        "credit_url": "https://newsroom.sennheiser.com/sennheiser-a-camb-cam-promotion-bbtu3n",
+        "source_page": "https://newsroom.sennheiser.com/sennheiser-a-camb-cam-promotion-bbtu3n",
+        "source_url": "https://cdn.uc.assets.prezly.com/27ef6005-d533-4118-a113-01e0796df6df/-/inline/no/Sennheiser%20A-cam%20B-cam%20Promo.pdf",
+        "rights_basis": "Manufacturer newsroom press release expressly offers accompanying images for download. Standalone MKE 600 product photo embedded on page 2 of the official downloadable press release, used with credit in an independent editorial listing with an untracked link. Not an open license.",
+        "processing": "Exact 460×225 embedded press photograph extracted as JPEG and encoded to WebP, without crop.",
+        "source_sha256": "56a809cd09788a77d180a5e18b24da809545579ca5037a118d148746965dac65",
+        "sha256": "4dd941ebaa89db373676fe494b4328a46bc4649b521f8bb378acde29c8e6db80",
+        "width": 460,
+        "height": 225,
+        "checked_at": "2026-12-10T02:07:08Z"
+      }
+    },
     {
       "id": "kounts-lifetime-kr-app-store",
       "region": "global",
@@ -11497,7 +11619,7 @@
     }
   },
   "stats": {
-    "feed": 62,
+    "feed": 63,
     "sources": 13
   }
 }

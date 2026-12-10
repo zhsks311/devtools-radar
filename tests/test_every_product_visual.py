@@ -16,7 +16,7 @@ class EveryProductVisualTest(unittest.TestCase):
     self.assertNotIn('<pre',card)
    for card in candidate_cards(lang):
     self.assertIn('<svg',card); self.assertRegex(card,r'class="product-summary">[^<]+</p>')
-  self.assertEqual(len(rows)+len(load_candidates()),115)
+  self.assertEqual(len(rows)+len(load_candidates()),116)
 
  def test_steam_kr_deep_rock_uses_verified_base_game_price_and_media(self):
   rows=json.loads(Path('data/deals.json').read_text())['feed']
@@ -62,6 +62,19 @@ class EveryProductVisualTest(unittest.TestCase):
   self.assertTrue(publishable_link(d))
   self.assertEqual((d['price'],d['price_review']['seller_reference']['reference_price']),(199.99,329.99))
   self.assertFalse(direct_product_url(d['link']['url']+'/accessories'))
+  loc=json.loads(Path('data/deal_localizations.json').read_text())
+  for lang in site_i18n.LANGS:
+   card=site_i18n.catalogue(lang,[d],loc)
+   self.assertIn(d['image']['path'],card)
+   self.assertIn(d['link']['url'],card)
+
+ def test_mke_600_is_standalone_and_uses_us_seller_reference(self):
+  from tools.product_links import direct_product_url
+  d=next(x for x in json.loads(Path('data/deals_en.json').read_text())['feed'] if x['id']=='sennheiser-mke-600-us-bh')
+  self.assertTrue(publishable_link(d))
+  self.assertFalse(direct_product_url(d['link']['url']+'/accessories'))
+  self.assertEqual((d['price'],d['price_review']['seller_reference']['reference_price']),(279,329))
+  self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['US'])
   loc=json.loads(Path('data/deal_localizations.json').read_text())
   for lang in site_i18n.LANGS:
    card=site_i18n.catalogue(lang,[d],loc)

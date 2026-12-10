@@ -99,6 +99,7 @@ def direct_product_url(url):
             '/c/product/1778213-reg/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html',
             '/c/product/1835811-reg/logitech_960_001558_mx_brio_4k_webcam.html',
             '/c/product/1857845-reg/sennheiser_700266_profile_2_person_clip_on_wireless.html',
+            '/c/product/878340-reg/sennheiser_mke_600_shotgun.html',
             '/c/product/1103930-reg/blue_836213002070_yeti_usb_microphone_black.html',
         } and not query and not u.fragment
     if u.hostname == 'www.logitech-gamingstore.com':
