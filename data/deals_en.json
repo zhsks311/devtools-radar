@@ -1,11 +1,123 @@
 {
-  "generated_at": "2026-12-10T00:15:58Z",
+  "generated_at": "2026-12-10T00:35:58Z",
   "site": {
     "name": "DevTeardown Deals",
     "url": "https://devteardown.com/deals/",
     "lang": "en"
   },
   "feed": [
+    {
+      "id": "kounts-lifetime-kr-app-store",
+      "region": "global",
+      "target": "en",
+      "category": "software",
+      "category_label": "Software",
+      "title_raw": "Kounts · Lifetime Member",
+      "product": "Kounts · Lifetime Member",
+      "store": "Apple App Store (Korea)",
+      "storefront_country": "KR",
+      "price": 28000,
+      "currency": "KRW",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-10",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "Kounts Lifetime Member IAP · Apple App Store South Korea · app 6745823863",
+      "shipping": "Digital license",
+      "briefing": [
+        "Apple Korea App Store shows the exact Kounts Lifetime Member in-app purchase at KRW 28,000. The developer changelog lists the Christmas Lifetime promotion through January 6, 2027 with no exact cutoff; it does not publish a Korea-specific comparison amount. Other countries and actual authorization not verified."
+      ],
+      "source": {
+        "url": "https://apps.apple.com/kr/app/kounts-%EB%94%94%EB%8D%B0%EC%9D%B4-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%EC%9C%84%EC%A0%AF/id6745823863",
+        "label": "Apple Korea · Kounts in-app purchases"
+      },
+      "disclosure": "Independent editorial listing; untracked seller link. No purchase or personal data submitted.",
+      "link": {
+        "url": "https://apps.apple.com/kr/app/kounts-%EB%94%94%EB%8D%B0%EC%9D%B4-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%EC%9C%84%EC%A0%AF/id6745823863",
+        "tracked": false,
+        "label": "View Kounts on the Korean App Store",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-10T00:35:58Z",
+        "url": "https://apps.apple.com/kr/app/kounts-%EB%94%94%EB%8D%B0%EC%9D%B4-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%EC%9C%84%EC%A0%AF/id6745823863",
+        "product_match": true,
+        "evidence": "Apple Korea App Store shows the exact Kounts Lifetime Member in-app purchase at KRW 28,000. The developer changelog lists the Christmas Lifetime promotion through January 6, 2027 with no exact cutoff; it does not publish a Korea-specific comparison amount. Other countries and actual authorization not verified."
+      },
+      "price_review": {
+        "id": "kounts-lifetime-kr-app-store",
+        "product": "Kounts · Lifetime Member",
+        "seller_url": "https://apps.apple.com/kr/app/kounts-%EB%94%94%EB%8D%B0%EC%9D%B4-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%EC%9C%84%EC%A0%AF/id6745823863",
+        "recorded_price": 28000,
+        "verified_price": 28000,
+        "currency": "KRW",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-10T00:35:58Z",
+        "evidence": [
+          {
+            "url": "https://apps.apple.com/kr/app/kounts-%EB%94%94%EB%8D%B0%EC%9D%B4-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%EC%9C%84%EC%A0%AF/id6745823863",
+            "observed_at": "2026-12-10T00:35:58Z",
+            "result": "Apple Korea App Store shows the exact Kounts Lifetime Member in-app purchase at KRW 28,000. The developer changelog lists the Christmas Lifetime promotion through January 6, 2027 with no exact cutoff; it does not publish a Korea-specific comparison amount. Other countries and actual authorization not verified."
+          },
+          {
+            "url": "https://kounts.app/changelog",
+            "observed_at": "2026-12-10T00:35:58Z",
+            "result": "Developer describes the Christmas Lifetime promotion to January 6; Korean comparison amount not stated."
+          }
+        ],
+        "limitations": [
+          "No Korean comparison price certified. No payment made."
+        ],
+        "billing": {
+          "type": "one_time",
+          "initial_total": 28000,
+          "currency": "KRW",
+          "checkout_verified": false
+        }
+      },
+      "latest_offer_check": {
+        "status": "seller_text_observed",
+        "observed_at": "2026-12-10T00:35:58Z",
+        "price": 28000,
+        "currency": "KRW",
+        "source_url": "https://apps.apple.com/kr/app/kounts-%EB%94%94%EB%8D%B0%EC%9D%B4-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%EC%9C%84%EC%A0%AF/id6745823863",
+        "evidence": "Apple Korea App Store shows the exact Kounts Lifetime Member in-app purchase at KRW 28,000. The developer changelog lists the Christmas Lifetime promotion through January 6, 2027 with no exact cutoff; it does not publish a Korea-specific comparison amount. Other countries and actual authorization not verified."
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "KR"
+        ],
+        "status": "verified_activation",
+        "delivery": "App Store in-app purchase.",
+        "activation": "Apple system version 26 or later, not Kounts Trip.",
+        "payment": "Korean Apple Account; App Store public IAP display only. No payment attempted.",
+        "tax": "Final payment not tested.",
+        "returns": "Apple App Store terms apply.",
+        "evidence_url": "https://apps.apple.com/kr/app/kounts-%EB%94%94%EB%8D%B0%EC%9D%B4-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%EC%9C%84%EC%A0%AF/id6745823863",
+        "checked_at": "2026-12-10"
+      },
+      "image": {
+        "kind": "official_product_ui",
+        "path": "/assets/deals/kounts-press-c04b12.webp",
+        "alt": "The Kounts countdown app displaying upcoming events on Mac.",
+        "credit": "Kounts · official press kit",
+        "credit_url": "https://kounts.app/press",
+        "source_page": "https://kounts.app/press",
+        "source_url": "https://kounts.app/assets/press/kounts-press-kit.zip",
+        "rights_basis": "Developer press kit explicitly permits use in articles and lists. Official kounts-mac-home.jpg.",
+        "processing": "Resized proportionally and converted to WebP without cropping.",
+        "source_sha256": "54a9f0a625f3d3d4802fd81e70028654b56fd27b9be92903b12e7e13f37706ca",
+        "sha256": "c04b127a5667eef571fc3fd6c48ad115e34c699ba40228bd1eb9a89b6336e0a0",
+        "width": 840,
+        "height": 550,
+        "checked_at": "2026-12-10T00:35:58Z"
+      },
+      "campaign_end_date": "2027-01-06"
+    },
     {
       "id": "notchnook-pro-lifetime-kr-christmas",
       "region": "global",
@@ -11385,7 +11497,7 @@
     }
   },
   "stats": {
-    "feed": 61,
+    "feed": 62,
     "sources": 13
   }
 }

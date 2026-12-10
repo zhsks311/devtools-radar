@@ -63,6 +63,8 @@ def direct_product_url(url):
     if u.hostname == 'aptonic.com':
         # Single product homepage; its exact Pro purchase modal was verified.
         return url == 'https://aptonic.com/'
+    if u.hostname == 'apps.apple.com' and path == '/kr/app/kounts-디데이-카운트다운-위젯/id6745823863':
+        return True
     if u.hostname == 'lo.cafe':
         return url == 'https://lo.cafe/notchnook/'
     if u.hostname == 'launchultra.app':

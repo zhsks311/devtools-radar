@@ -4319,5 +4319,49 @@
       "conditions": "Paiement unique pour deux Mac Apple silicon sous macOS 14.6 ou ultérieur. Ni Classic, ni Windows, ni lot. Le vendeur indique le 25 décembre, sans heure précise.",
       "shipping_summary": "Stripe affiche 15 USD pour une facturation en Corée du Sud. Aucun paiement effectué ; taxes finales non vérifiées."
     }
+  },
+  "kounts-lifetime-kr-app-store": {
+    "en": {
+      "product": "Kounts · Lifetime Member",
+      "summary": "Count down to trips, birthdays or events in widgets on your phone, Mac or Apple Watch.",
+      "purpose": "Count down to trips, birthdays or events in widgets on your phone, Mac or Apple Watch.",
+      "conditions": "One-time Lifetime Member upgrade, not a subscription or Kounts Trip. Requires system version 26 or later on supported Apple devices. The developer lists January 6, 2027 as the holiday offer end date, without an exact time.",
+      "shipping_summary": "Korean App Store lists ₩28,000 for Lifetime Member. Buy in the app with a Korean Apple Account; no purchase was made."
+    },
+    "ko": {
+      "product": "Kounts · 디데이 위젯 평생 이용권",
+      "summary": "여행이나 생일까지 며칠 남았는지 아이폰·맥·애플워치 위젯에서 바로 볼 수 있어요.",
+      "purpose": "여행이나 생일까지 며칠 남았는지 아이폰·맥·애플워치 위젯에서 바로 볼 수 있어요.",
+      "conditions": "구독이 아닌 Lifetime Member 앱 내 구입이에요. 지원 기기는 운영체제 26 이상이 필요하며 Kounts Trip과는 별개예요. 개발사는 2027년 1월 6일까지로 안내하지만 마감 시각은 공개하지 않았어요.",
+      "shipping_summary": "한국 앱스토어에 평생 이용권이 28,000원으로 표시돼요. 한국 애플 계정으로 앱 안에서 구매하며 실제 결제는 하지 않았어요."
+    },
+    "zh": {
+      "product": "Kounts · 终身会员",
+      "summary": "在 iPhone、Mac 或 Apple Watch 小组件上查看旅行、生日和活动的倒计时。",
+      "purpose": "在 iPhone、Mac 或 Apple Watch 小组件上查看旅行、生日和活动的倒计时。",
+      "conditions": "一次性应用内购买，非订阅或 Kounts Trip。支持的设备需系统版本 26 或更高。开发者公布活动至 2027 年 1 月 6 日，未公布具体时刻。",
+      "shipping_summary": "韩国 App Store 显示终身会员 28,000 韩元；用韩国 Apple 账户在应用内购买。未付款。"
+    },
+    "ja": {
+      "product": "Kounts · 買い切りメンバーシップ",
+      "summary": "旅行や誕生日までの日数をiPhone、Mac、Apple Watchのウィジェットで確認できます。",
+      "purpose": "旅行や誕生日までの日数をiPhone、Mac、Apple Watchのウィジェットで確認できます。",
+      "conditions": "アプリ内の買い切り。サブスクやKounts Tripとは別です。対応機種でOS 26以降が必要。開発元の案内は2027年1月6日までで、時刻は未公表。",
+      "shipping_summary": "韓国App Storeで買い切りが28,000ウォン。韓国のAppleアカウントが必要で、購入は未実施です。"
+    },
+    "es": {
+      "product": "Kounts · acceso permanente",
+      "summary": "Consulta los días que faltan para un viaje, cumpleaños o evento desde un widget del iPhone, Mac o Apple Watch.",
+      "purpose": "Consulta los días que faltan para un viaje, cumpleaños o evento desde un widget del iPhone, Mac o Apple Watch.",
+      "conditions": "Compra única dentro de la app, no suscripción ni Kounts Trip. Requiere la versión 26 del sistema o posterior. El desarrollador indica el 6 de enero de 2027 como fin de la oferta, sin hora exacta.",
+      "shipping_summary": "App Store de Corea muestra 28.000 ₩ para el acceso permanente. Se compra en la app con una cuenta coreana. No se efectuó el pago."
+    },
+    "fr": {
+      "product": "Kounts · accès permanent",
+      "summary": "Voyez les jours qui restent avant un voyage, un anniversaire ou un événement dans un widget sur iPhone, Mac ou Apple Watch.",
+      "purpose": "Voyez les jours qui restent avant un voyage, un anniversaire ou un événement dans un widget sur iPhone, Mac ou Apple Watch.",
+      "conditions": "Achat unique dans l’app, ni abonnement ni Kounts Trip. Version 26 du système ou ultérieure requise. Le développeur indique le 6 janvier 2027 comme fin de l’offre, sans heure précise.",
+      "shipping_summary": "L’App Store coréen affiche 28 000 ₩ pour l’accès permanent. Achat dans l’app avec un compte Apple coréen. Aucun paiement effectué."
+    }
   }
 }
