@@ -2077,14 +2077,14 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-07",
+      "checked_date": "2026-12-10",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
       "price_variant": "Sony MDR-7506 · black wired headphones · new retail package · B&H #49510",
-      "shipping": "Free shipping was displayed for Atlanta, Georgia. Other addresses and international delivery were not tested.",
+      "shipping": "B&H calculates shipping by address; current fees and delivery to South Korea were not verified.",
       "briefing": [
-        "B&H item 49510 / SOMDR7506 identifies model MDR-7506. The new standard retail package was marked In Stock and displayed USD 98.00 with a crossed-out seller reference of USD 113.00 and free delivery to Atlanta, Georgia. No coupon required. Separate kits, used listings, tax, checkout, international delivery and the sale cutoff were not verified."
+        "B&H item 49510 / SOMDR7506, new black MDR-7506 standard package: $98, seller comparison $113, in stock, Add to Cart and Calculate Shipping displayed. No coupon shown. Shipping amount, regional delivery, tax, checkout and promotion cutoff were not rechecked or verified."
       ],
       "source": {
         "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
@@ -2101,8 +2101,8 @@
         "status": "verified_detail",
         "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
         "product_match": true,
-        "checked_at": "2026-12-07T21:15:59Z",
-        "evidence": "B&H item 49510 / SOMDR7506 identifies model MDR-7506. The new standard retail package was marked In Stock and displayed USD 98.00 with a crossed-out seller reference of USD 113.00 and free delivery to Atlanta, Georgia. No coupon required. Separate kits, used listings, tax, checkout, international delivery and the sale cutoff were not verified."
+        "checked_at": "2026-12-10T20:35:40Z",
+        "evidence": "B&H item 49510 / SOMDR7506, new black MDR-7506 standard package: $98, seller comparison $113, in stock, Add to Cart and Calculate Shipping displayed. No coupon shown. Shipping amount, regional delivery, tax, checkout and promotion cutoff were not rechecked or verified."
       },
       "price_review": {
         "id": "sony-mdr-7506-us-bh",
@@ -2113,8 +2113,13 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-07T21:15:59Z",
+        "review_completed_at": "2026-12-10T20:35:40Z",
         "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
+            "observed_at": "2026-12-10T20:35:40Z",
+            "result": "B&H item 49510 / SOMDR7506, new black MDR-7506 standard package: $98, seller comparison $113, in stock, Add to Cart and Calculate Shipping displayed. No coupon shown. Shipping amount, regional delivery, tax, checkout and promotion cutoff were not rechecked or verified."
+          },
           {
             "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
             "observed_at": "2026-12-07T21:15:59Z",
@@ -2134,18 +2139,18 @@
           "unconditional": true,
           "current_price": 98,
           "reference_price": 113,
-          "current_checked_at": "2026-12-07T21:15:59Z",
-          "reference_observed_at": "2026-12-07T21:15:59Z",
-          "evidence": "B&H item 49510 / SOMDR7506 identifies model MDR-7506. The new standard retail package was marked In Stock and displayed USD 98.00 with a crossed-out seller reference of USD 113.00 and free delivery to Atlanta, Georgia. No coupon required. Separate kits, used listings, tax, checkout, international delivery and the sale cutoff were not verified."
+          "current_checked_at": "2026-12-10T20:35:40Z",
+          "reference_observed_at": "2026-12-10T20:35:40Z",
+          "evidence": "B&H item 49510 / SOMDR7506, new black MDR-7506 standard package: $98, seller comparison $113, in stock, Add to Cart and Calculate Shipping displayed. No coupon shown. Shipping amount, regional delivery, tax, checkout and promotion cutoff were not rechecked or verified."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-07T21:15:59Z",
+        "observed_at": "2026-12-10T20:35:40Z",
         "price": 98,
         "currency": "USD",
         "source_url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
-        "evidence": "B&H item 49510 / SOMDR7506 identifies model MDR-7506. The new standard retail package was marked In Stock and displayed USD 98.00 with a crossed-out seller reference of USD 113.00 and free delivery to Atlanta, Georgia. No coupon required. Separate kits, used listings, tax, checkout, international delivery and the sale cutoff were not verified."
+        "evidence": "B&H item 49510 / SOMDR7506, new black MDR-7506 standard package: $98, seller comparison $113, in stock, Add to Cart and Calculate Shipping displayed. No coupon shown. Shipping amount, regional delivery, tax, checkout and promotion cutoff were not rechecked or verified."
       },
       "country_targeting": {
         "countries": [
@@ -2160,7 +2165,7 @@
           "US"
         ],
         "status": "retailer_delivery_statement",
-        "delivery": "Free shipping was displayed for Atlanta, Georgia. Other addresses and international delivery were not tested.",
+        "delivery": "Previously showed free delivery to Atlanta on December 7. Now lists Calculate Shipping; address-specific fees and international delivery were not confirmed.",
         "activation": "Passive wired headphones. No software activation.",
         "payment": "Public sale price without a coupon. No checkout performed.",
         "tax": "Final checkout tax and total unverified.",
