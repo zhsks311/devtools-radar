@@ -4370,42 +4370,42 @@
       "summary": "Point this wired shotgun mic at a speaker to pick up dialogue for interviews and video shoots. It runs on an AA battery or 48 V phantom power.",
       "purpose": "Point this wired shotgun mic at a speaker to pick up dialogue for interviews and video shoots. It runs on an AA battery or 48 V phantom power.",
       "conditions": "Standalone MKE 600, not a wireless kit or MKE 200 bundle. In stock at B&H; cutoff not listed.",
-      "shipping_summary": "B&H U.S. shows $279 and free delivery. Verify shipping and tax by ZIP; international shipping unverified."
+      "shipping_summary": "B&H calculates shipping by address. Current shipping fees, tax and delivery to South Korea were not verified."
     },
     "ko": {
       "product": "젠하이저 MKE 600",
       "summary": "인터뷰나 영상 촬영 때 말하는 사람 쪽 소리를 집중해서 담는 유선 샷건 마이크예요. AA 건전지나 48V 팬텀 전원으로 작동해요.",
       "purpose": "인터뷰나 영상 촬영 때 말하는 사람 쪽 소리를 집중해서 담는 유선 샷건 마이크예요. AA 건전지나 48V 팬텀 전원으로 작동해요.",
       "conditions": "MKE 600 단품이에요. 무선 세트나 MKE 200 번들이 아니에요. B&H 재고 표시 확인, 종료일 미공개.",
-      "shipping_summary": "미국 B&H 표시가 $279, 무료 배송 표시. 우편번호별 배송과 세금, 해외 배송은 확인하지 않았어요."
+      "shipping_summary": "배송비는 주소를 넣어 확인하세요. 현재 배송비·세금과 한국 직배송 여부는 확인되지 않았어요."
     },
     "zh": {
       "product": "森海塞尔 MKE 600",
       "summary": "这款有线枪式麦克风能定向收录采访或拍摄时的人声。可用 AA 电池或 48 V 幻象电源供电。",
       "purpose": "这款有线枪式麦克风能定向收录采访或拍摄时的人声。可用 AA 电池或 48 V 幻象电源供电。",
       "conditions": "仅 MKE 600，不是无线套装或 MKE 200 捆绑套装。B&H 显示有货，未公布结束日期。",
-      "shipping_summary": "美国 B&H 显示 279 美元和免运费。请按邮编确认运费和税费；未核实国际配送。"
+      "shipping_summary": "运费按地址计算。当前运费、税费和是否可直邮韩国均未核实。"
     },
     "ja": {
       "product": "ゼンハイザー MKE 600",
       "summary": "インタビューや動画撮影で話し声を狙って収録しやすい有線ショットガンマイク。単3電池または48Vファンタム電源で動作します。",
       "purpose": "インタビューや動画撮影で話し声を狙って収録しやすい有線ショットガンマイク。単3電池または48Vファンタム電源で動作します。",
       "conditions": "MKE 600単品。ワイヤレスセットやMKE 200とのセットではありません。B&Hは在庫あり表示、終了日は未公表。",
-      "shipping_summary": "米国B&Hで279米ドル、送料無料表示。郵便番号ごとの送料と税額、海外配送は未確認です。"
+      "shipping_summary": "送料は配送先住所でご確認ください。現在の送料、税額、韓国への直送は未確認です。"
     },
     "es": {
       "product": "Sennheiser MKE 600",
       "summary": "Micrófono de cañón con cable para captar la voz en entrevistas y rodajes. Funciona con una pila AA o alimentación fantasma de 48 V.",
       "purpose": "Micrófono de cañón con cable para captar la voz en entrevistas y rodajes. Funciona con una pila AA o alimentación fantasma de 48 V.",
       "conditions": "MKE 600 vendido por separado, no kit inalámbrico ni paquete con MKE 200. B&H indica existencias y no publica fecha de fin.",
-      "shipping_summary": "B&H EE. UU. muestra 279 USD y envío gratuito. Comprueba el envío y los impuestos por código postal; envío internacional sin verificar."
+      "shipping_summary": "B&H calcula el envío según la dirección. No se han verificado el coste actual, los impuestos ni el envío a Corea del Sur."
     },
     "fr": {
       "product": "Sennheiser MKE 600",
       "summary": "Ce micro canon filaire cible la voix pour les interviews et les tournages. Il fonctionne sur pile AA ou alimentation fantôme 48 V.",
       "purpose": "Ce micro canon filaire cible la voix pour les interviews et les tournages. Il fonctionne sur pile AA ou alimentation fantôme 48 V.",
       "conditions": "MKE 600 vendu seul, sans kit sans fil ni MKE 200. B&H indique du stock et ne précise pas la date de fin.",
-      "shipping_summary": "B&H États-Unis affiche 279 $ US et la livraison gratuite. Livraison et taxes à vérifier par code postal ; envoi international non vérifié."
+      "shipping_summary": "B&H calcule les frais de livraison selon l’adresse. Le coût actuel, les taxes et la livraison en Corée du Sud ne sont pas vérifiés."
     }
   },
   "zhiyun-molus-b300-us-bh": {

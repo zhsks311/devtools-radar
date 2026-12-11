@@ -73,7 +73,7 @@ class EveryProductVisualTest(unittest.TestCase):
   d=next(x for x in json.loads(Path('data/deals_en.json').read_text())['feed'] if x['id']=='sennheiser-mke-600-us-bh')
   self.assertTrue(publishable_link(d))
   self.assertFalse(direct_product_url(d['link']['url']+'/accessories'))
-  self.assertEqual((d['price'],d['price_review']['seller_reference']['reference_price']),(279,329))
+  self.assertEqual((d['price'],d['price_review']['seller_reference']['reference_price']),(299,349))
   self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['US'])
   loc=json.loads(Path('data/deal_localizations.json').read_text())
   for lang in site_i18n.LANGS:
