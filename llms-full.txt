@@ -1363,8 +1363,8 @@ Discounts and historical-low claims are not established by this export.
 ### Logitech C920 PRO HD · Korean retail unit
 Seller: Compuzone
 Product URL: https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160
-Product-link review: 2026-12-07T11:26:56Z (not a stock check)
-Recorded price: 79000 KRW. Seller price observation dated 2026-12-07T11:26:56Z.
+Product-link review: 2026-12-11T23:05:44Z (not a stock check)
+Recorded price: 79000 KRW. Seller price observation dated 2026-12-11T23:05:44Z.
 Delivery / activation countries with evidence: KR.
 Discounts and historical-low claims are not established by this export.
 
