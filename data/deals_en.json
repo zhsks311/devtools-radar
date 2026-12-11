@@ -381,14 +381,14 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-10",
+      "checked_date": "2026-12-11",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
       "price_variant": "NotchNook Pro · standalone macOS lifetime license · 2 Macs",
       "shipping": "Digital license",
       "briefing": [
-        "lo.cafe product page shows USD 15 against a USD 19 seller comparison for the same standalone lifetime license on two Macs. The Stripe checkout showed NotchNook Pro at USD 15 with South Korea selected in billing country. No personal or payment details submitted. Tax treatment, final charge and exact cutoff time/time zone not verified. Seller displays December 25 as the end date."
+        "lo.cafe lists USD 15 versus its USD 19 comparison for the standalone lifetime license on two Macs, and now shows December 31 as the end date. Stripe displayed USD 15 with South Korea already selected for billing. Final tax, charges and cutoff time zone were not verified; no payment or personal data was submitted."
       ],
       "source": {
         "url": "https://lo.cafe/notchnook/",
@@ -403,10 +403,10 @@
       },
       "link_review": {
         "status": "verified_detail",
-        "checked_at": "2026-12-10T00:15:58Z",
+        "checked_at": "2026-12-11T11:16:31Z",
         "url": "https://lo.cafe/notchnook/",
         "product_match": true,
-        "evidence": "lo.cafe product page shows USD 15 against a USD 19 seller comparison for the same standalone lifetime license on two Macs. The Stripe checkout showed NotchNook Pro at USD 15 with South Korea selected in billing country. No personal or payment details submitted. Tax treatment, final charge and exact cutoff time/time zone not verified. Seller displays December 25 as the end date."
+        "evidence": "lo.cafe lists USD 15 versus its USD 19 comparison for the standalone lifetime license on two Macs, and now shows December 31 as the end date. Stripe displayed USD 15 with South Korea already selected for billing. Final tax, charges and cutoff time zone were not verified; no payment or personal data was submitted."
       },
       "price_review": {
         "id": "notchnook-pro-lifetime-kr-christmas",
@@ -417,8 +417,13 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-10T00:15:58Z",
+        "review_completed_at": "2026-12-11T11:16:31Z",
         "evidence": [
+          {
+            "url": "https://lo.cafe/notchnook/",
+            "observed_at": "2026-12-11T11:16:31Z",
+            "result": "lo.cafe lists USD 15 versus its USD 19 comparison for the standalone lifetime license on two Macs, and now shows December 31 as the end date. Stripe displayed USD 15 with South Korea already selected for billing. Final tax, charges and cutoff time zone were not verified; no payment or personal data was submitted."
+          },
           {
             "url": "https://lo.cafe/notchnook/",
             "observed_at": "2026-12-10T00:15:58Z",
@@ -444,18 +449,18 @@
           "unconditional": true,
           "current_price": 15,
           "reference_price": 19,
-          "current_checked_at": "2026-12-10T00:15:58Z",
-          "reference_observed_at": "2026-12-10T00:15:58Z",
-          "evidence": "lo.cafe product page shows USD 15 against a USD 19 seller comparison for the same standalone lifetime license on two Macs. The Stripe checkout showed NotchNook Pro at USD 15 with South Korea selected in billing country. No personal or payment details submitted. Tax treatment, final charge and exact cutoff time/time zone not verified. Seller displays December 25 as the end date."
+          "current_checked_at": "2026-12-11T11:16:31Z",
+          "reference_observed_at": "2026-12-11T11:16:31Z",
+          "evidence": "lo.cafe lists USD 15 versus its USD 19 comparison for the standalone lifetime license on two Macs, and now shows December 31 as the end date. Stripe displayed USD 15 with South Korea already selected for billing. Final tax, charges and cutoff time zone were not verified; no payment or personal data was submitted."
         }
       },
       "latest_offer_check": {
         "status": "seller_text_observed",
-        "observed_at": "2026-12-10T00:15:58Z",
+        "observed_at": "2026-12-11T11:16:31Z",
         "price": 15,
         "currency": "USD",
         "source_url": "https://lo.cafe/notchnook/",
-        "evidence": "lo.cafe product page shows USD 15 against a USD 19 seller comparison for the same standalone lifetime license on two Macs. The Stripe checkout showed NotchNook Pro at USD 15 with South Korea selected in billing country. No personal or payment details submitted. Tax treatment, final charge and exact cutoff time/time zone not verified. Seller displays December 25 as the end date."
+        "evidence": "lo.cafe lists USD 15 versus its USD 19 comparison for the standalone lifetime license on two Macs, and now shows December 31 as the end date. Stripe displayed USD 15 with South Korea already selected for billing. Final tax, charges and cutoff time zone were not verified; no payment or personal data was submitted."
       },
       "purchase_eligibility": {
         "countries_confirmed": [
@@ -468,7 +473,7 @@
         "tax": "Final taxes and charges not verified.",
         "returns": "Seller lists a full refund within 7 days.",
         "evidence_url": "https://lo.cafe/notchnook/",
-        "checked_at": "2026-12-10"
+        "checked_at": "2026-12-11"
       },
       "image": {
         "kind": "official_product_ui",
@@ -486,7 +491,7 @@
         "height": 473,
         "checked_at": "2026-12-10T00:15:58Z"
       },
-      "campaign_end_date": "2026-12-25"
+      "campaign_end_date": "2026-12-31"
     },
     {
       "id": "dropzone-5-pro-lifetime-kr-paddle",

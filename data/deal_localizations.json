@@ -4281,42 +4281,42 @@
       "product": "NotchNook Pro · lifetime for 2 Macs",
       "summary": "Use your Mac’s notch to control music, see your next meeting or keep files within reach.",
       "purpose": "Use your Mac’s notch to control music, see your next meeting or keep files within reach.",
-      "conditions": "One payment for up to two Apple silicon Macs on macOS 14.6 or later. Not Classic, Windows or a bundle. Seller lists December 25; no exact time given.",
+      "conditions": "One payment for up to two Apple silicon Macs on macOS 14.6 or later. Not Classic, Windows or a bundle. Seller lists December 31; no exact time given.",
       "shipping_summary": "Stripe displayed USD 15 with South Korea selected. No payment made; final tax and charges may vary."
     },
     "ko": {
       "product": "NotchNook Pro · 맥 2대 평생 이용권",
       "summary": "맥 화면 상단 노치에서 음악을 제어하고 다음 회의를 보거나 파일을 잠깐 모아둘 수 있어요.",
       "purpose": "맥 화면 상단 노치에서 음악을 제어하고 다음 회의를 보거나 파일을 잠깐 모아둘 수 있어요.",
-      "conditions": "한 번 결제하면 애플 실리콘 맥 2대까지 써요. macOS 14.6 이상이 필요하며 Classic·윈도우판·묶음과는 별개예요. 판매처는 12월 25일까지로 안내하지만 마감 시각은 공개하지 않았어요.",
+      "conditions": "한 번 결제하면 애플 실리콘 맥 2대까지 써요. macOS 14.6 이상이 필요하며 Classic·윈도우판·묶음과는 별개예요. 판매처는 12월 31일까지로 안내하지만 마감 시각은 공개하지 않았어요.",
       "shipping_summary": "Stripe 결제 화면에서 청구 국가 한국, 표시가 15달러를 확인했어요. 결제하지 않았고 최종 세금·청구액은 미확인이에요."
     },
     "zh": {
       "product": "NotchNook Pro · 两台 Mac 终身许可",
       "summary": "在 Mac 刘海区域控制音乐、查看下一场会议或暂存文件。",
       "purpose": "在 Mac 刘海区域控制音乐、查看下一场会议或暂存文件。",
-      "conditions": "一次付款，最多两台搭载 Apple 芯片且运行 macOS 14.6 或更高版本的 Mac。不是 Classic、Windows 版或套装。卖家标注 12 月 25 日截止，未公布时刻。",
+      "conditions": "一次付款，最多两台搭载 Apple 芯片且运行 macOS 14.6 或更高版本的 Mac。不是 Classic、Windows 版或套装。卖家标注 12 月 31 日截止，未公布时刻。",
       "shipping_summary": "Stripe 的韩国账单页面显示 15 美元。未付款，最终税费未核实。"
     },
     "ja": {
       "product": "NotchNook Pro · Mac 2台の買い切り版",
       "summary": "Macのノッチから音楽を操作したり、次の会議を見たり、ファイルを一時的に置いたりできます。",
       "purpose": "Macのノッチから音楽を操作したり、次の会議を見たり、ファイルを一時的に置いたりできます。",
-      "conditions": "Appleシリコン搭載、macOS 14.6以降のMac 2台まで。Classic、Windows版、セットとは別。販売元の表示は12月25日までで、時刻は未公表。",
+      "conditions": "Appleシリコン搭載、macOS 14.6以降のMac 2台まで。Classic、Windows版、セットとは別。販売元の表示は12月31日までで、時刻は未公表。",
       "shipping_summary": "Stripeで請求先が韓国の場合の表示は15米ドル。決済はせず、最終税額は未確認。"
     },
     "es": {
       "product": "NotchNook Pro · licencia permanente para 2 Mac",
       "summary": "Controla la música, consulta tu próxima reunión o ten archivos a mano desde la muesca de tu Mac.",
       "purpose": "Controla la música, consulta tu próxima reunión o ten archivos a mano desde la muesca de tu Mac.",
-      "conditions": "Pago único para dos Mac con Apple silicon y macOS 14.6 o posterior. No incluye Classic, Windows ni el paquete. La tienda indica el 25 de diciembre, sin hora exacta.",
+      "conditions": "Pago único para dos Mac con Apple silicon y macOS 14.6 o posterior. No incluye Classic, Windows ni el paquete. La tienda indica el 31 de diciembre, sin hora exacta.",
       "shipping_summary": "Stripe mostró 15 USD con Corea del Sur como país de facturación. Sin pago realizado; impuestos finales sin verificar."
     },
     "fr": {
       "product": "NotchNook Pro · licence permanente pour 2 Mac",
       "summary": "Pilotez la musique, consultez votre prochaine réunion ou gardez des fichiers à portée de main depuis l’encoche du Mac.",
       "purpose": "Pilotez la musique, consultez votre prochaine réunion ou gardez des fichiers à portée de main depuis l’encoche du Mac.",
-      "conditions": "Paiement unique pour deux Mac Apple silicon sous macOS 14.6 ou ultérieur. Ni Classic, ni Windows, ni lot. Le vendeur indique le 25 décembre, sans heure précise.",
+      "conditions": "Paiement unique pour deux Mac Apple silicon sous macOS 14.6 ou ultérieur. Ni Classic, ni Windows, ni lot. Le vendeur indique le 31 décembre, sans heure précise.",
       "shipping_summary": "Stripe affiche 15 USD pour une facturation en Corée du Sud. Aucun paiement effectué ; taxes finales non vérifiées."
     }
   },
