@@ -750,14 +750,14 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-09",
+      "checked_date": "2026-12-11",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
       "price_variant": "700266 · B&H #1857845 · 2 transmitters, no extra lavaliers",
-      "shipping": "Free delivery shown to the sample U.S. destination Des Moines, IA. Other addresses and international shipping unverified.",
+      "shipping": "B&H calculates shipping by address. Delivery to Des Moines, IA was shown; the fee and international shipping were not verified.",
       "briefing": [
-        "B&H exact new manufacturer SKU 700266 shows USD 199.99, crossed-out USD 329.99, Holiday Savings USD 130, In Stock and Add to Cart. Free delivery shown to sample location Des Moines, IA. No code or card needed for the displayed price. Actual tax, final checkout and offer cutoff not verified."
+        "B&H lists new SKU 700266 (2-person Wireless System Only) in stock at USD 199.99, with a crossed-out USD 329.99 and USD 130 Holiday Savings. This display price needs no coupon or store card. B&H shows delivery to Des Moines, IA, but does not show a shipping fee in the observed view. Tax, other destinations, final checkout and offer cutoff are unverified."
       ],
       "source": {
         "url": "https://www.bhphotovideo.com/c/product/1857845-REG/sennheiser_700266_profile_2_person_clip_on_wireless.html",
@@ -772,10 +772,10 @@
       },
       "link_review": {
         "status": "verified_detail",
-        "checked_at": "2026-12-09T13:06:44Z",
+        "checked_at": "2026-12-11T08:55:00Z",
         "url": "https://www.bhphotovideo.com/c/product/1857845-REG/sennheiser_700266_profile_2_person_clip_on_wireless.html",
         "product_match": true,
-        "evidence": "B&H exact new manufacturer SKU 700266 shows USD 199.99, crossed-out USD 329.99, Holiday Savings USD 130, In Stock and Add to Cart. Free delivery shown to sample location Des Moines, IA. No code or card needed for the displayed price. Actual tax, final checkout and offer cutoff not verified."
+        "evidence": "B&H lists new SKU 700266 (2-person Wireless System Only) in stock at USD 199.99, with a crossed-out USD 329.99 and USD 130 Holiday Savings. This display price needs no coupon or store card. B&H shows delivery to Des Moines, IA, but does not show a shipping fee in the observed view. Tax, other destinations, final checkout and offer cutoff are unverified."
       },
       "price_review": {
         "id": "sennheiser-profile-wireless-2-channel-us-bh",
@@ -786,12 +786,17 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-09T13:06:44Z",
+        "review_completed_at": "2026-12-11T08:55:00Z",
         "evidence": [
           {
             "url": "https://www.bhphotovideo.com/c/product/1857845-REG/sennheiser_700266_profile_2_person_clip_on_wireless.html",
             "observed_at": "2026-12-09T13:06:44Z",
             "result": "B&H exact new manufacturer SKU 700266 shows USD 199.99, crossed-out USD 329.99, Holiday Savings USD 130, In Stock and Add to Cart. Free delivery shown to sample location Des Moines, IA. No code or card needed for the displayed price. Actual tax, final checkout and offer cutoff not verified."
+          },
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1857845-REG/sennheiser_700266_profile_2_person_clip_on_wireless.html",
+            "observed_at": "2026-12-11T08:55:00Z",
+            "result": "B&H lists new SKU 700266 (2-person Wireless System Only) in stock at USD 199.99, with a crossed-out USD 329.99 and USD 130 Holiday Savings. This display price needs no coupon or store card. B&H shows delivery to Des Moines, IA, but does not show a shipping fee in the observed view. Tax, other destinations, final checkout and offer cutoff are unverified."
           }
         ],
         "limitations": [
@@ -807,18 +812,18 @@
           "unconditional": true,
           "current_price": 199.99,
           "reference_price": 329.99,
-          "current_checked_at": "2026-12-09T13:06:44Z",
-          "reference_observed_at": "2026-12-09T13:06:44Z",
-          "evidence": "B&H exact new manufacturer SKU 700266 shows USD 199.99, crossed-out USD 329.99, Holiday Savings USD 130, In Stock and Add to Cart. Free delivery shown to sample location Des Moines, IA. No code or card needed for the displayed price. Actual tax, final checkout and offer cutoff not verified."
+          "current_checked_at": "2026-12-11T08:55:00Z",
+          "reference_observed_at": "2026-12-11T08:55:00Z",
+          "evidence": "B&H lists new SKU 700266 (2-person Wireless System Only) in stock at USD 199.99, with a crossed-out USD 329.99 and USD 130 Holiday Savings. This display price needs no coupon or store card. B&H shows delivery to Des Moines, IA, but does not show a shipping fee in the observed view. Tax, other destinations, final checkout and offer cutoff are unverified."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-09T13:06:44Z",
+        "observed_at": "2026-12-11T08:55:00Z",
         "price": 199.99,
         "currency": "USD",
         "source_url": "https://www.bhphotovideo.com/c/product/1857845-REG/sennheiser_700266_profile_2_person_clip_on_wireless.html",
-        "evidence": "B&H exact new manufacturer SKU 700266 shows USD 199.99, crossed-out USD 329.99, Holiday Savings USD 130, In Stock and Add to Cart. Free delivery shown to sample location Des Moines, IA. No code or card needed for the displayed price. Actual tax, final checkout and offer cutoff not verified."
+        "evidence": "B&H lists new SKU 700266 (2-person Wireless System Only) in stock at USD 199.99, with a crossed-out USD 329.99 and USD 130 Holiday Savings. This display price needs no coupon or store card. B&H shows delivery to Des Moines, IA, but does not show a shipping fee in the observed view. Tax, other destinations, final checkout and offer cutoff are unverified."
       },
       "country_targeting": {
         "countries": [
@@ -826,20 +831,20 @@
         ],
         "basis": "reviewed_seller_audience",
         "fulfilment": "physical",
-        "reviewed_at": "2026-12-09T13:06:44Z"
+        "reviewed_at": "2026-12-11T08:55:00Z"
       },
       "purchase_eligibility": {
         "countries_confirmed": [
           "US"
         ],
         "status": "retailer_delivery_statement",
-        "delivery": "Free delivery shown to the sample U.S. destination Des Moines, IA. Other addresses and international shipping unverified.",
+        "delivery": "B&H calculates shipping by address. Delivery to Des Moines, IA was shown; the fee and international shipping were not verified.",
         "activation": "Physical microphone kit; two clip-on transmitters and one receiver. No subscription required.",
         "payment": "No coupon required for the advertised price. Checkout not tested.",
         "tax": "Final tax not tested.",
         "returns": "The retailer lists extended returns through February 1, 2027, subject to its policy.",
         "evidence_url": "https://www.bhphotovideo.com/c/product/1857845-REG/sennheiser_700266_profile_2_person_clip_on_wireless.html",
-        "checked_at": "2026-12-09"
+        "checked_at": "2026-12-11"
       },
       "image": {
         "kind": "official_product_photo",
