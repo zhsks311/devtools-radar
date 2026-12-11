@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:55:49Z",
+  "generated_at": "2026-12-11T23:05:44Z",
   "site": {
     "name": "DevTeardown KR",
     "url": "https://devteardown.com/ko/",
@@ -1271,14 +1271,14 @@
       "currency": "KRW",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-07",
+      "checked_date": "2026-12-11",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
       "price_variant": "C920 PRO HD · Korean retail unit · 1 webcam · Compuzone #520160",
       "shipping": "Free standard delivery within South Korea is shown; remote-area charges, address coverage and final checkout were not tested.",
       "briefing": [
-        "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+        "Compuzone #520160 shows KRW 79,000 for one Korean-market C920 PRO HD, retailer comparison KRW 139,000, free vendor-direct delivery, and a Buy button. The lower hidden number is excluded. No precise stock, destination-specific charges, final checkout or expiry verified."
       ],
       "source": {
         "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
@@ -1293,10 +1293,10 @@
       },
       "link_review": {
         "status": "verified_detail",
-        "checked_at": "2026-12-07T11:26:56Z",
+        "checked_at": "2026-12-11T23:05:44Z",
         "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
         "product_match": true,
-        "evidence": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+        "evidence": "Compuzone #520160 shows KRW 79,000 for one Korean-market C920 PRO HD, retailer comparison KRW 139,000, free vendor-direct delivery, and a Buy button. The lower hidden number is excluded. No precise stock, destination-specific charges, final checkout or expiry verified."
       },
       "price_review": {
         "id": "logitech-c920-pro-hd-kr-compuzone",
@@ -1307,8 +1307,13 @@
         "currency": "KRW",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-07T11:26:56Z",
+        "review_completed_at": "2026-12-11T23:05:44Z",
         "evidence": [
+          {
+            "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+            "observed_at": "2026-12-11T23:05:44Z",
+            "result": "Compuzone #520160 shows KRW 79,000 for one Korean-market C920 PRO HD, retailer comparison KRW 139,000, free vendor-direct delivery, and a Buy button. The lower hidden number is excluded. No precise stock, destination-specific charges, final checkout or expiry verified."
+          },
           {
             "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
             "observed_at": "2026-12-07T11:26:56Z",
@@ -1328,18 +1333,18 @@
           "unconditional": true,
           "current_price": 79000,
           "reference_price": 139000,
-          "current_checked_at": "2026-12-07T11:26:56Z",
-          "reference_observed_at": "2026-12-07T11:26:56Z",
-          "evidence": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+          "current_checked_at": "2026-12-11T23:05:44Z",
+          "reference_observed_at": "2026-12-11T23:05:44Z",
+          "evidence": "Compuzone #520160 shows KRW 79,000 for one Korean-market C920 PRO HD, retailer comparison KRW 139,000, free vendor-direct delivery, and a Buy button. The lower hidden number is excluded. No precise stock, destination-specific charges, final checkout or expiry verified."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-07T11:26:56Z",
+        "observed_at": "2026-12-11T23:05:44Z",
         "price": 79000,
         "currency": "KRW",
         "source_url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
-        "evidence": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+        "evidence": "Compuzone #520160 shows KRW 79,000 for one Korean-market C920 PRO HD, retailer comparison KRW 139,000, free vendor-direct delivery, and a Buy button. The lower hidden number is excluded. No precise stock, destination-specific charges, final checkout or expiry verified."
       },
       "country_targeting": {
         "countries": [
@@ -1347,7 +1352,7 @@
         ],
         "basis": "reviewed_seller_audience",
         "fulfilment": "physical",
-        "reviewed_at": "2026-12-07T11:26:56Z"
+        "reviewed_at": "2026-12-11T23:05:44Z"
       },
       "purchase_eligibility": {
         "countries_confirmed": [
@@ -1360,7 +1365,7 @@
         "tax": "Final checkout total not tested.",
         "returns": "Retailer lists returns within 7 days of receipt, subject to its condition and return shipping policy.",
         "evidence_url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
-        "checked_at": "2026-12-07"
+        "checked_at": "2026-12-11"
       },
       "image": {
         "path": "/assets/deals/logitech-c920-commons.webp",
