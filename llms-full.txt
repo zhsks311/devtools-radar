@@ -1539,8 +1539,8 @@ Discounts and historical-low claims are not established by this export.
 ### Sennheiser MKE 600
 Seller: B&H
 Product URL: https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html
-Product-link review: 2026-12-10T02:07:08Z (not a stock check)
-Recorded price: 279 USD. Seller price observation dated 2026-12-10T02:07:08Z.
+Product-link review: 2026-12-12T08:06:42Z (not a stock check)
+Recorded price: 279 USD. Seller price observation dated 2026-12-12T08:06:42Z.
 Delivery / activation countries with evidence: US.
 Discounts and historical-low claims are not established by this export.
 
