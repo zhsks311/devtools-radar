@@ -8030,6 +8030,127 @@
         "sha256": "2df7722b518aa88ff92c81f1c5010b99876440b3b9c0077c452cce7d995bf51e",
         "unmodified": true
       }
+    },
+    {
+      "id": "insta360-link-2-black-us-bh",
+      "region": "global",
+      "target": "en",
+      "category": "hardware",
+      "category_label": "Hardware",
+      "title_raw": "Insta360 Link 2 · Black",
+      "product": "Insta360 Link 2 · Black",
+      "store": "B&H",
+      "storefront_country": "US",
+      "price": 149.99,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-12",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "Insta360 Link 2 · black · CINSABNB · new webcam only · B&H #1846367",
+      "shipping": "Free U.S. shipping shown to Moncks Corner, South Carolina. Delivery to South Korea, import fees and final taxes not verified.",
+      "briefing": [
+        "B&H shows the new black Link 2 CINSABNB, webcam only, in stock at USD 149.99 against its own USD 199.99 comparison. No code or card required for that price. Free shipping shown to Moncks Corner, SC. No exact end time or final checkout total verified. No order placed."
+      ],
+      "source": {
+        "url": "https://www.bhphotovideo.com/c/product/1846367-REG/insta360_cinsabnb_link_2_4k_ai.html",
+        "label": "B&H product page · CINSABNB"
+      },
+      "disclosure": "Untracked seller link; seller comparison is not historical price.",
+      "link": {
+        "url": "https://www.bhphotovideo.com/c/product/1846367-REG/insta360_cinsabnb_link_2_4k_ai.html",
+        "tracked": false,
+        "label": "View product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "url": "https://www.bhphotovideo.com/c/product/1846367-REG/insta360_cinsabnb_link_2_4k_ai.html",
+        "product_match": true,
+        "checked_at": "2026-12-12T22:36:26Z",
+        "evidence": "B&H shows the new black Link 2 CINSABNB, webcam only, in stock at USD 149.99 against its own USD 199.99 comparison. No code or card required for that price. Free shipping shown to Moncks Corner, SC. No exact end time or final checkout total verified. No order placed."
+      },
+      "price_review": {
+        "id": "insta360-link-2-black-us-bh",
+        "product": "Insta360 Link 2 · Black",
+        "seller_url": "https://www.bhphotovideo.com/c/product/1846367-REG/insta360_cinsabnb_link_2_4k_ai.html",
+        "recorded_price": 149.99,
+        "verified_price": 149.99,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-12T22:36:26Z",
+        "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1846367-REG/insta360_cinsabnb_link_2_4k_ai.html",
+            "observed_at": "2026-12-12T22:36:26Z",
+            "result": "B&H shows the new black Link 2 CINSABNB, webcam only, in stock at USD 149.99 against its own USD 199.99 comparison. No code or card required for that price. Free shipping shown to Moncks Corner, SC. No exact end time or final checkout total verified. No order placed."
+          }
+        ],
+        "limitations": [
+          "Seller comparison is not an independent prior price. No order placed."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "insta360-link-2-black-us-bh",
+          "variant": "Insta360 Link 2 · black · CINSABNB · new webcam only · B&H #1846367",
+          "currency": "USD",
+          "source_url": "https://www.bhphotovideo.com/c/product/1846367-REG/insta360_cinsabnb_link_2_4k_ai.html",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 149.99,
+          "reference_price": 199.99,
+          "current_checked_at": "2026-12-12T22:36:26Z",
+          "reference_observed_at": "2026-12-12T22:36:26Z",
+          "evidence": "B&H shows the new black Link 2 CINSABNB, webcam only, in stock at USD 149.99 against its own USD 199.99 comparison. No code or card required for that price. Free shipping shown to Moncks Corner, SC. No exact end time or final checkout total verified. No order placed."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-12T22:36:26Z",
+        "price": 149.99,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/1846367-REG/insta360_cinsabnb_link_2_4k_ai.html",
+        "evidence": "B&H shows the new black Link 2 CINSABNB, webcam only, in stock at USD 149.99 against its own USD 199.99 comparison. No code or card required for that price. Free shipping shown to Moncks Corner, SC. No exact end time or final checkout total verified. No order placed."
+      },
+      "country_targeting": {
+        "countries": [
+          "US"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-12T22:36:26Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "Free U.S. shipping shown to Moncks Corner, South Carolina. Delivery to South Korea, import fees and final taxes not verified.",
+        "activation": "USB webcam for Windows and macOS. Check Link Controller requirements for software features. No speakerphone included.",
+        "payment": "Public sale price; no card or coupon required. No checkout performed.",
+        "tax": "Final checkout tax and total unverified.",
+        "returns": "B&H shows extended returns through February 1, 2027, subject to terms.",
+        "evidence_url": "https://www.bhphotovideo.com/c/product/1846367-REG/insta360_cinsabnb_link_2_4k_ai.html",
+        "checked_at": "2026-12-12"
+      },
+      "image": {
+        "path": "/assets/deals/insta360-link-2-black-press.webp",
+        "alt": "Black Insta360 Link 2 webcam viewed from the front, with its two-axis gimbal and magnetic mount.",
+        "kind": "official_product_photo",
+        "credit": "Insta360 / Transcontinenta",
+        "credit_url": "https://newsroom.notified.com/transcontinentagroup/presskits/36901/new-insta360-link-2-and-link-2c-for-premium-quality-image-and-sound",
+        "source_page": "https://newsroom.notified.com/transcontinentagroup/presskits/36901/new-insta360-link-2-and-link-2c-for-premium-quality-image-and-sound",
+        "source_url": "https://cdn.filestackcontent.com/d7V1vVxuTdWCA2rqfyl0",
+        "rights_basis": "Insta360 Link 2 front photo, asset 289226, is labeled mediaUse in the distributor press kit. Credited editorial illustration for an untracked offer.",
+        "processing": "Proportionately resized and converted to WebP; metadata omitted. No crop.",
+        "source_sha256": "168e87bf82bca0297acbccd55b58e71045eae2cfc46183f16ab457cf4c2233d5",
+        "sha256": "5cba459786b6ea729dd1d8ebb98140783574c03cc4c9d1c14931987eb211b44c",
+        "width": 900,
+        "height": 900
+      }
     }
   ],
   "picks": [
@@ -11781,7 +11902,7 @@
     }
   },
   "stats": {
-    "feed": 64,
+    "feed": 65,
     "sources": 13
   }
 }

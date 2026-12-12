@@ -4583,5 +4583,49 @@
       "conditions": "Jeu de base Windows uniquement, sans coréen. Steam indique le 17 décembre comme date de fin, sans heure vérifiée.",
       "shipping_summary": "3 380 ₩ sur Steam Corée. Téléchargement numérique avec compte Steam."
     }
+  },
+  "insta360-link-2-black-us-bh": {
+    "en": {
+      "product": "Insta360 Link 2 · Black",
+      "summary": "A 4K webcam whose motorized mount follows you around during a class or stream. It can also tilt down to show your desk.",
+      "purpose": "A 4K webcam whose motorized mount follows you around during a class or stream. It can also tilt down to show your desk.",
+      "conditions": "Black CINSABNB, webcam only. The crossed-out price is B&H’s comparison, not a historical low. No code needed; end date unconfirmed.",
+      "shipping_summary": "Free shipping shown to Moncks Corner, SC. Korea shipping and final taxes unverified."
+    },
+    "ko": {
+      "product": "인스타360 Link 2 · 블랙",
+      "summary": "강의나 방송 중 움직이면 짐벌이 따라오는 4K 웹캠입니다. 카메라를 아래로 기울여 책상 위 작업도 보여줄 수 있어요.",
+      "purpose": "강의나 방송 중 움직이면 짐벌이 따라오는 4K 웹캠입니다. 카메라를 아래로 기울여 책상 위 작업도 보여줄 수 있어요.",
+      "conditions": "블랙 CINSABNB 웹캠 단품입니다. 삭선은 B&H 비교가이며 역대 최저가는 아닙니다. 쿠폰은 필요 없고 종료일은 미확인입니다.",
+      "shipping_summary": "미국 사우스캐롤라이나 몽크스 코너 무료배송 표시. 한국 직배송과 최종 세금은 미확인입니다."
+    },
+    "zh": {
+      "product": "Insta360 Link 2 · 黑色",
+      "summary": "这款 4K 摄像头的云台会跟随讲课或直播中的你，还能向下转动，拍摄桌面。",
+      "purpose": "这款 4K 摄像头的云台会跟随讲课或直播中的你，还能向下转动，拍摄桌面。",
+      "conditions": "黑色 CINSABNB 摄像头单品。划线为 B&H 的比较价，并非历史最低价。无需优惠码，截止日期未核实。",
+      "shipping_summary": "页面显示可免费送往美国南卡罗来纳州蒙克斯科纳。韩国直邮及最终税费未核实。"
+    },
+    "ja": {
+      "product": "Insta360 Link 2 · ブラック",
+      "summary": "授業や配信中にジンバルが人の動きに追従する4Kウェブカメラ。カメラを下に向けて手元も映せます。",
+      "purpose": "授業や配信中にジンバルが人の動きに追従する4Kウェブカメラ。カメラを下に向けて手元も映せます。",
+      "conditions": "ブラック CINSABNB のカメラ単品。取り消し線は B&H の比較価格で、過去最安値ではありません。クーポン不要、終了日は未確認。",
+      "shipping_summary": "米国サウスカロライナ州モンクスコーナーへの送料無料表示。韓国への直送と最終税額は未確認。"
+    },
+    "es": {
+      "product": "Insta360 Link 2 · Negra",
+      "summary": "Cámara web 4K con un soporte motorizado que te sigue durante clases o emisiones. También puede inclinarse para mostrar el escritorio.",
+      "purpose": "Cámara web 4K con un soporte motorizado que te sigue durante clases o emisiones. También puede inclinarse para mostrar el escritorio.",
+      "conditions": "CINSABNB negra, solo la cámara. El precio tachado es la referencia de B&H, no un mínimo histórico. Sin código; fecha de fin sin verificar.",
+      "shipping_summary": "Envío gratuito indicado a Moncks Corner, Carolina del Sur. Envío a Corea del Sur e impuestos finales sin verificar."
+    },
+    "fr": {
+      "product": "Insta360 Link 2 · Noire",
+      "summary": "Webcam 4K sur un support motorisé qui suit vos mouvements en cours ou en direct. Elle peut aussi s’incliner pour filmer le bureau.",
+      "purpose": "Webcam 4K sur un support motorisé qui suit vos mouvements en cours ou en direct. Elle peut aussi s’incliner pour filmer le bureau.",
+      "conditions": "CINSABNB noire, webcam seule. Le prix barré est la référence de B&H, pas un plus bas historique. Sans code ; fin de l’offre non vérifiée.",
+      "shipping_summary": "Livraison gratuite affichée vers Moncks Corner, en Caroline du Sud. Envoi en Corée du Sud et taxes finales non vérifiés."
+    }
   }
 }
