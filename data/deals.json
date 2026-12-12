@@ -1659,11 +1659,11 @@
       "product": "Logitech G304 LIGHTSPEED · Black",
       "store": "Logitech G Gaming Store Korea",
       "storefront_country": "KR",
-      "price": 35900,
+      "price": 34900,
       "currency": "KRW",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-07",
+      "checked_date": "2026-12-12",
       "published_at": null,
       "expires_at": null,
       "previous_campaign_end_date": "2026-12-01",
@@ -1671,7 +1671,7 @@
       "price_variant": "G304 LIGHTSPEED · Black · seller item 20",
       "shipping": "Free domestic delivery per Logitech G Korea storefront. Exact address not tested.",
       "briefing": [
-        "Official Korean store item 20: selecting the exact Black option displayed one unit and an order preview total of KRW 35,900, with free standard domestic shipping advertised and a KRW 59,900 seller comparison. No cart or checkout was opened, and address and real-time stock were not confirmed.",
+        "Official Korean store item 20: selecting one Black mouse displayed KRW 34,900 in the product-page order total, with a KRW 59,900 seller comparison and free standard domestic shipping. No cart or checkout was opened; address-specific delivery and live inventory were not tested.",
         "The earlier G FESTA offer (KRW 34,900 observed November 24) ended December 1. The new seller display is not an extension of that promotion."
       ],
       "source": {
@@ -1687,22 +1687,27 @@
       },
       "link_review": {
         "status": "verified_detail",
-        "checked_at": "2026-12-07T07:16:54Z",
+        "checked_at": "2026-12-12T13:06:06Z",
         "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
         "product_match": true,
-        "evidence": "Official Korean store item 20: selecting the exact Black option displayed one unit and an order preview total of KRW 35,900, with free standard domestic shipping advertised and a KRW 59,900 seller comparison. No cart or checkout was opened, and address and real-time stock were not confirmed."
+        "evidence": "Official Korean store item 20: selecting one Black mouse displayed KRW 34,900 in the product-page order total, with a KRW 59,900 seller comparison and free standard domestic shipping. No cart or checkout was opened; address-specific delivery and live inventory were not tested."
       },
       "price_review": {
         "id": "logitech-g304-lightspeed-black-kr-gfesta",
         "product": "Logitech G304 LIGHTSPEED · Black",
         "seller_url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
-        "recorded_price": 35900,
-        "verified_price": 35900,
+        "recorded_price": 34900,
+        "verified_price": 34900,
         "currency": "KRW",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-07T07:16:54Z",
+        "review_completed_at": "2026-12-12T13:06:06Z",
         "evidence": [
+          {
+            "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
+            "observed_at": "2026-12-12T13:06:06Z",
+            "result": "Official Korean store item 20: selecting one Black mouse displayed KRW 34,900 in the product-page order total, with a KRW 59,900 seller comparison and free standard domestic shipping. No cart or checkout was opened; address-specific delivery and live inventory were not tested."
+          },
           {
             "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
             "observed_at": "2026-12-07T07:16:54Z",
@@ -1736,20 +1741,20 @@
           "source_url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
           "same_terms": true,
           "unconditional": true,
-          "current_price": 35900,
+          "current_price": 34900,
           "reference_price": 59900,
-          "current_checked_at": "2026-12-07T07:16:54Z",
-          "reference_observed_at": "2026-12-07T07:16:54Z",
-          "evidence": "Official Korean store item 20: selecting the exact Black option displayed one unit and an order preview total of KRW 35,900, with free standard domestic shipping advertised and a KRW 59,900 seller comparison. No cart or checkout was opened, and address and real-time stock were not confirmed."
+          "current_checked_at": "2026-12-12T13:06:06Z",
+          "reference_observed_at": "2026-12-12T13:06:06Z",
+          "evidence": "Official Korean store item 20: selecting one Black mouse displayed KRW 34,900 in the product-page order total, with a KRW 59,900 seller comparison and free standard domestic shipping. No cart or checkout was opened; address-specific delivery and live inventory were not tested."
         }
       },
       "latest_offer_check": {
         "status": "seller_text_observed",
-        "checked_at": "2026-12-07T07:16:54Z",
-        "price": 35900,
+        "checked_at": "2026-12-12T13:06:06Z",
+        "price": 34900,
         "currency": "KRW",
         "source_url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
-        "evidence": "Official Korean store item 20: selecting the exact Black option displayed one unit and an order preview total of KRW 35,900, with free standard domestic shipping advertised and a KRW 59,900 seller comparison. No cart or checkout was opened, and address and real-time stock were not confirmed."
+        "evidence": "Official Korean store item 20: selecting one Black mouse displayed KRW 34,900 in the product-page order total, with a KRW 59,900 seller comparison and free standard domestic shipping. No cart or checkout was opened; address-specific delivery and live inventory were not tested."
       },
       "country_targeting": {
         "countries": [
@@ -1757,7 +1762,7 @@
         ],
         "basis": "reviewed_seller_audience",
         "fulfilment": "physical",
-        "reviewed_at": "2026-12-07T07:16:54Z"
+        "reviewed_at": "2026-12-12T13:06:06Z"
       },
       "purchase_eligibility": {
         "countries_confirmed": [
@@ -1770,7 +1775,7 @@
         "tax": "Final checkout total not verified.",
         "returns": "See the official seller’s purchase terms.",
         "evidence_url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
-        "checked_at": "2026-12-07"
+        "checked_at": "2026-12-12"
       },
       "alternative_review": {
         "checked_at": "2026-11-24T09:50:55Z",

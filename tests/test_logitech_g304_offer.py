@@ -35,7 +35,9 @@ class LogitechG304OfferTests(unittest.TestCase):
         self.assertIsNone(self.deal['expires_at'])
         self.assertIsNone(publication_deadline(self.deal))
         self.assertEqual(self.deal['previous_campaign_end_date'], '2026-12-01')
-        self.assertEqual(self.deal['price'], 35900)
+        self.assertEqual(self.deal['price'], self.deal['price_review']['verified_price'])
+        self.assertEqual(self.deal['price'], self.deal['price_review']['seller_reference']['current_price'])
+        self.assertEqual(self.deal['price'], self.deal['latest_offer_check']['price'])
         self.assertEqual(self.deal['price_review']['seller_reference']['reference_price'], 59900)
 
     def test_real_image_attributed_and_captioned(self):
