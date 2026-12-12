@@ -138,18 +138,18 @@
       "product": "Sennheiser MKE 600",
       "store": "B&H",
       "storefront_country": "US",
-      "price": 299,
+      "price": 279,
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-11",
+      "checked_date": "2026-12-12",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
       "price_variant": "505453 · B&H #878340 · new standalone shotgun microphone",
       "shipping": "B&H calculates shipping by address. Current shipping fees, tax and delivery to South Korea were not verified.",
       "briefing": [
-        "B&H exact new Sennheiser 505453 / #878340, Mic Only, in stock: USD 299, seller comparison USD 349, Holiday Savings USD 50. No coupon displayed. Calculate Shipping displayed; address-specific shipping, tax, checkout and end time not verified. The previous USD 279 display was not reproduced."
+        "B&H lists the new Sennheiser 505453 / #878340 (Mic Only) in stock at USD 279, with a crossed-out USD 329 and USD 50 holiday savings. No coupon displayed. Calculate Shipping displayed; address-specific shipping, international delivery, tax, checkout and end time were not verified."
       ],
       "source": {
         "url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
@@ -164,22 +164,27 @@
       },
       "link_review": {
         "status": "verified_detail",
-        "checked_at": "2026-12-11T00:43:21Z",
+        "checked_at": "2026-12-12T08:06:42Z",
         "url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
         "product_match": true,
-        "evidence": "B&H exact new Sennheiser 505453 / #878340, Mic Only, in stock: USD 299, seller comparison USD 349, Holiday Savings USD 50. No coupon displayed. Calculate Shipping displayed; address-specific shipping, tax, checkout and end time not verified. The previous USD 279 display was not reproduced."
+        "evidence": "B&H lists the new Sennheiser 505453 / #878340 (Mic Only) in stock at USD 279, with a crossed-out USD 329 and USD 50 holiday savings. No coupon displayed. Calculate Shipping displayed; address-specific shipping, international delivery, tax, checkout and end time were not verified."
       },
       "price_review": {
         "id": "sennheiser-mke-600-us-bh",
         "product": "Sennheiser MKE 600",
         "seller_url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
-        "recorded_price": 299,
-        "verified_price": 299,
+        "recorded_price": 279,
+        "verified_price": 279,
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-11T00:43:21Z",
+        "review_completed_at": "2026-12-12T08:06:42Z",
         "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
+            "observed_at": "2026-12-12T08:06:42Z",
+            "result": "B&H lists the new Sennheiser 505453 / #878340 (Mic Only) in stock at USD 279, with a crossed-out USD 329 and USD 50 holiday savings. No coupon displayed. Calculate Shipping displayed; address-specific shipping, international delivery, tax, checkout and end time were not verified."
+          },
           {
             "url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
             "observed_at": "2026-12-11T00:43:21Z",
@@ -202,20 +207,20 @@
           "source_url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
           "same_terms": true,
           "unconditional": true,
-          "current_price": 299,
-          "reference_price": 349,
-          "current_checked_at": "2026-12-11T00:43:21Z",
-          "reference_observed_at": "2026-12-11T00:43:21Z",
-          "evidence": "B&H exact new Sennheiser 505453 / #878340, Mic Only, in stock: USD 299, seller comparison USD 349, Holiday Savings USD 50. No coupon displayed. Calculate Shipping displayed; address-specific shipping, tax, checkout and end time not verified. The previous USD 279 display was not reproduced."
+          "current_price": 279,
+          "reference_price": 329,
+          "current_checked_at": "2026-12-12T08:06:42Z",
+          "reference_observed_at": "2026-12-12T08:06:42Z",
+          "evidence": "B&H lists the new Sennheiser 505453 / #878340 (Mic Only) in stock at USD 279, with a crossed-out USD 329 and USD 50 holiday savings. No coupon displayed. Calculate Shipping displayed; address-specific shipping, international delivery, tax, checkout and end time were not verified."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-11T00:43:21Z",
-        "price": 299,
+        "observed_at": "2026-12-12T08:06:42Z",
+        "price": 279,
         "currency": "USD",
         "source_url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
-        "evidence": "B&H exact new Sennheiser 505453 / #878340, Mic Only, in stock: USD 299, seller comparison USD 349, Holiday Savings USD 50. No coupon displayed. Calculate Shipping displayed; address-specific shipping, tax, checkout and end time not verified. The previous USD 279 display was not reproduced."
+        "evidence": "B&H lists the new Sennheiser 505453 / #878340 (Mic Only) in stock at USD 279, with a crossed-out USD 329 and USD 50 holiday savings. No coupon displayed. Calculate Shipping displayed; address-specific shipping, international delivery, tax, checkout and end time were not verified."
       },
       "country_targeting": {
         "countries": [
