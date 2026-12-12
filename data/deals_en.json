@@ -1724,14 +1724,14 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-08",
+      "checked_date": "2026-12-12",
       "published_at": null,
-      "expires_at": null,
+      "expires_at": "2026-12-14T04:59:00Z",
       "price_source": "retailer_product_page",
       "price_variant": "Logitech G305 LIGHTSPEED black · 910-005280 · new retail package · B&H #1418029",
-      "shipping": "B&H showed delivery to Atlanta, Georgia and free delivery on orders over USD 49; this mouse alone is below that threshold. Korea delivery not verified.",
+      "shipping": "B&H showed delivery to Spokane, WA; free delivery on orders over USD 49. Korea delivery unverified.",
       "briefing": [
-        "B&H item 1418029 / LOG305B, manufacturer 910-005280, black and new, showed in stock at USD 29.99 against the crossed-out B&H reference USD 49.99. Atlanta delivery was displayed, free on orders over USD 49. No coupon required for the shown price; tax, shipping charge for this item alone, Korea delivery and exact end time unverified."
+        "B&H #1418029, black 910-005280, in stock at USD 29.99 vs its displayed USD 49.99 reference, without coupon or card. Public delivery preview showed Spokane, WA; free delivery on orders over USD 49. Seller structured offer gives Dec 13 at 11:59 PM ET. Shipping below threshold, Korea delivery and checkout total unverified."
       ],
       "source": {
         "url": "https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html",
@@ -1748,8 +1748,8 @@
         "status": "verified_detail",
         "url": "https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html",
         "product_match": true,
-        "checked_at": "2026-12-08T00:26:55Z",
-        "evidence": "B&H item 1418029 / LOG305B, manufacturer 910-005280, black and new, showed in stock at USD 29.99 against the crossed-out B&H reference USD 49.99. Atlanta delivery was displayed, free on orders over USD 49. No coupon required for the shown price; tax, shipping charge for this item alone, Korea delivery and exact end time unverified."
+        "checked_at": "2026-12-12T16:55:41Z",
+        "evidence": "B&H #1418029, black 910-005280, in stock at USD 29.99 vs its displayed USD 49.99 reference, without coupon or card. Public delivery preview showed Spokane, WA; free delivery on orders over USD 49. Seller structured offer gives Dec 13 at 11:59 PM ET. Shipping below threshold, Korea delivery and checkout total unverified."
       },
       "price_review": {
         "id": "logitech-g305-lightspeed-black-us-bh",
@@ -1760,12 +1760,17 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-08T00:26:55Z",
+        "review_completed_at": "2026-12-12T16:55:41Z",
         "evidence": [
           {
             "url": "https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html",
             "observed_at": "2026-12-08T00:26:55Z",
             "result": "B&H item 1418029 / LOG305B, manufacturer 910-005280, black and new, showed in stock at USD 29.99 against the crossed-out B&H reference USD 49.99. Atlanta delivery was displayed, free on orders over USD 49. No coupon required for the shown price; tax, shipping charge for this item alone, Korea delivery and exact end time unverified."
+          },
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html",
+            "observed_at": "2026-12-12T16:55:41Z",
+            "result": "B&H #1418029, black 910-005280, in stock at USD 29.99 vs its displayed USD 49.99 reference, without coupon or card. Public delivery preview showed Spokane, WA; free delivery on orders over USD 49. Seller structured offer gives Dec 13 at 11:59 PM ET. Shipping below threshold, Korea delivery and checkout total unverified."
           }
         ],
         "limitations": [
@@ -1781,18 +1786,18 @@
           "unconditional": true,
           "current_price": 29.99,
           "reference_price": 49.99,
-          "current_checked_at": "2026-12-08T00:26:55Z",
-          "reference_observed_at": "2026-12-08T00:26:55Z",
-          "evidence": "B&H item 1418029 / LOG305B, manufacturer 910-005280, black and new, showed in stock at USD 29.99 against the crossed-out B&H reference USD 49.99. Atlanta delivery was displayed, free on orders over USD 49. No coupon required for the shown price; tax, shipping charge for this item alone, Korea delivery and exact end time unverified."
+          "current_checked_at": "2026-12-12T16:55:41Z",
+          "reference_observed_at": "2026-12-12T16:55:41Z",
+          "evidence": "B&H #1418029, black 910-005280, in stock at USD 29.99 vs its displayed USD 49.99 reference, without coupon or card. Public delivery preview showed Spokane, WA; free delivery on orders over USD 49. Seller structured offer gives Dec 13 at 11:59 PM ET. Shipping below threshold, Korea delivery and checkout total unverified."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-08T00:26:55Z",
+        "observed_at": "2026-12-12T16:55:41Z",
         "price": 29.99,
         "currency": "USD",
         "source_url": "https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html",
-        "evidence": "B&H item 1418029 / LOG305B, manufacturer 910-005280, black and new, showed in stock at USD 29.99 against the crossed-out B&H reference USD 49.99. Atlanta delivery was displayed, free on orders over USD 49. No coupon required for the shown price; tax, shipping charge for this item alone, Korea delivery and exact end time unverified."
+        "evidence": "B&H #1418029, black 910-005280, in stock at USD 29.99 vs its displayed USD 49.99 reference, without coupon or card. Public delivery preview showed Spokane, WA; free delivery on orders over USD 49. Seller structured offer gives Dec 13 at 11:59 PM ET. Shipping below threshold, Korea delivery and checkout total unverified."
       },
       "country_targeting": {
         "countries": [
@@ -1800,20 +1805,20 @@
         ],
         "basis": "reviewed_seller_audience",
         "fulfilment": "physical",
-        "reviewed_at": "2026-12-08T00:26:55Z"
+        "reviewed_at": "2026-12-12T16:55:41Z"
       },
       "purchase_eligibility": {
         "countries_confirmed": [
           "US"
         ],
         "status": "retailer_delivery_statement",
-        "delivery": "B&H showed delivery to Atlanta, Georgia and free delivery on orders over USD 49; this mouse alone is below that threshold. Korea delivery not verified.",
+        "delivery": "B&H showed delivery to Spokane, WA; free delivery on orders over USD 49. Korea delivery unverified.",
         "activation": "Connects through the USB receiver, not Bluetooth.",
         "payment": "Public sale price; no card or coupon required. No checkout performed.",
         "tax": "Final checkout tax and total unverified.",
         "returns": "B&H shows extended returns through February 1, 2027, subject to terms.",
         "evidence_url": "https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html",
-        "checked_at": "2026-12-08"
+        "checked_at": "2026-12-12"
       },
       "image": {
         "path": "/assets/deals/logitech-g304-lightspeed-black.webp",
