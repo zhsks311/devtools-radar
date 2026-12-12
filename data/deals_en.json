@@ -887,7 +887,7 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-08",
+      "checked_date": "2026-12-12",
       "published_at": null,
       "expires_at": null,
       "campaign_end_date": "2026-12-31",
@@ -896,7 +896,7 @@
       "shipping": "Digital license",
       "briefing": [
         "Official pricing lists a USD 5 launch offer through December 31, 2026, for a one-time license covering two Macs and 1.x updates.",
-        "The public Paddle order summary displayed Korea, quantity 1, LaunchUltra license (2 Macs), subtotal USD 9.09, discount USD 4.55, VAT USD 0.46, and total USD 5.00 including VAT. No email, payment details or purchase submitted.",
+        "The public Paddle order summary displayed South Korea and a USD 5.00 total including VAT. No email or payment information was entered and no purchase was made.",
         "The advertised USD 10 standard price is a launch comparison, not independently verified past price history. The seller does not give a cutoff hour or timezone."
       ],
       "source": {
@@ -912,10 +912,10 @@
       },
       "link_review": {
         "status": "verified_detail",
-        "checked_at": "2026-12-08T11:27:00Z",
+        "checked_at": "2026-12-12T19:16:54Z",
         "url": "https://launchultra.app/ko/#pricing",
         "product_match": true,
-        "evidence": "The public Paddle order summary displayed Korea, quantity 1, LaunchUltra license (2 Macs), subtotal USD 9.09, discount USD 4.55, VAT USD 0.46, and total USD 5.00 including VAT. No email, payment details or purchase submitted."
+        "evidence": "Official pricing displays USD 5 for two Macs, with 1.x updates, through December 31, 2026. In the public Paddle order summary South Korea was selected and the displayed total was USD 5.00 including VAT. No email or payment information entered and no purchase made. The advertised USD 10 is the post-launch price, not verified price history."
       },
       "price_review": {
         "id": "launchultra-launch-kr-paddle",
@@ -926,7 +926,7 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-08T11:27:00Z",
+        "review_completed_at": "2026-12-12T19:16:54Z",
         "evidence": [
           {
             "url": "https://launchultra.app/ko/#pricing",
@@ -942,6 +942,11 @@
             "url": "https://launchultra.app/ko/#pricing",
             "observed_at": "2026-12-08T11:27:00Z",
             "result": "The advertised USD 10 standard price is a launch comparison, not independently verified past price history. The seller does not give a cutoff hour or timezone."
+          },
+          {
+            "url": "https://launchultra.app/#pricing",
+            "observed_at": "2026-12-12T19:16:54Z",
+            "result": "Official pricing displays USD 5 for two Macs, with 1.x updates, through December 31, 2026. In the public Paddle order summary South Korea was selected and the displayed total was USD 5.00 including VAT. No email or payment information entered and no purchase made. The advertised USD 10 is the post-launch price, not verified price history."
           }
         ],
         "limitations": [
@@ -957,11 +962,11 @@
       },
       "latest_offer_check": {
         "status": "seller_text_observed",
-        "observed_at": "2026-12-08T11:27:00Z",
+        "observed_at": "2026-12-12T19:16:54Z",
         "price": 5,
         "currency": "USD",
-        "source_url": "https://launchultra.app/ko/#pricing",
-        "evidence": "The public Paddle order summary displayed Korea, quantity 1, LaunchUltra license (2 Macs), subtotal USD 9.09, discount USD 4.55, VAT USD 0.46, and total USD 5.00 including VAT. No email, payment details or purchase submitted."
+        "source_url": "https://launchultra.app/#pricing",
+        "evidence": "Official pricing displays USD 5 for two Macs, with 1.x updates, through December 31, 2026. In the public Paddle order summary South Korea was selected and the displayed total was USD 5.00 including VAT. No email or payment information entered and no purchase made. The advertised USD 10 is the post-launch price, not verified price history."
       },
       "purchase_eligibility": {
         "countries_confirmed": [
@@ -971,10 +976,10 @@
         "delivery": "Digital license.",
         "activation": "Requires macOS 26 Tahoe or later. For two Macs; 1.x updates included.",
         "payment": "Korea was selected in the Paddle order summary. Payment not submitted; other countries not checked.",
-        "tax": "Korea: USD 5.00 including USD 0.46 VAT was shown; card conversion fees not tested.",
+        "tax": "Korea: USD 5.00 including VAT was displayed. Actual charge and card conversion fees were not tested.",
         "returns": "Seller advertises a 30-day money-back guarantee. See their refund policy.",
         "evidence_url": "https://launchultra.app/ko/#pricing",
-        "checked_at": "2026-12-08"
+        "checked_at": "2026-12-12"
       },
       "image": {
         "kind": "official_product_ui",
