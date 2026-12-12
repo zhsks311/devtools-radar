@@ -1587,8 +1587,8 @@ Discounts and historical-low claims are not established by this export.
 ### LaunchUltra · Korean Paddle checkout
 Seller: LaunchUltra · Paddle
 Product URL: https://launchultra.app/ko/#pricing
-Product-link review: 2026-12-08T11:27:00Z (not a stock check)
-Recorded price: 5.0 USD. Seller price observation dated 2026-12-08T11:27:00Z.
+Product-link review: 2026-12-12T19:16:54Z (not a stock check)
+Recorded price: 5.0 USD. Seller price observation dated 2026-12-12T19:16:54Z.
 Delivery / activation countries with evidence: KR.
 Discounts and historical-low claims are not established by this export.
 
