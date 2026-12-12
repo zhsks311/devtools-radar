@@ -1579,8 +1579,8 @@ Discounts and historical-low claims are not established by this export.
 ### Sennheiser Profile Wireless · 2-person kit
 Seller: B&H
 Product URL: https://www.bhphotovideo.com/c/product/1857845-REG/sennheiser_700266_profile_2_person_clip_on_wireless.html
-Product-link review: 2026-12-09T13:06:44Z (not a stock check)
-Recorded price: 199.99 USD. Seller price observation dated 2026-12-09T13:06:44Z.
+Product-link review: 2026-12-11T08:55:00Z (not a stock check)
+Recorded price: 199.99 USD. Seller price observation dated 2026-12-11T08:55:00Z.
 Delivery / activation countries with evidence: US.
 Discounts and historical-low claims are not established by this export.
 
@@ -1667,8 +1667,8 @@ Discounts and historical-low claims are not established by this export.
 ### Sony MDR-7506 wired studio headphones
 Seller: B&H
 Product URL: https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html
-Product-link review: 2026-12-07T21:15:59Z (not a stock check)
-Recorded price: 98 USD. Seller price observation dated 2026-12-07T21:15:59Z.
+Product-link review: 2026-12-10T20:35:40Z (not a stock check)
+Recorded price: 98 USD. Seller price observation dated 2026-12-10T20:35:40Z.
 Delivery / activation countries with evidence: US.
 Discounts and historical-low claims are not established by this export.
 
@@ -1998,6 +1998,14 @@ Product URL: https://www.mailerlite.com/black-friday-deal
 Product-link review: 2026-12-07T11:07:56Z (not a stock check)
 Recorded price: 270 USD. Seller price observation dated 2026-12-07T11:07:56Z.
 Delivery / activation countries with evidence: unverified.
+Discounts and historical-low claims are not established by this export.
+
+### Insta360 Link 2 · Black
+Seller: B&H
+Product URL: https://www.bhphotovideo.com/c/product/1846367-REG/insta360_cinsabnb_link_2_4k_ai.html
+Product-link review: 2026-12-12T22:36:26Z (not a stock check)
+Recorded price: 149.99 USD. Seller price observation dated 2026-12-12T22:36:26Z.
+Delivery / activation countries with evidence: US.
 Discounts and historical-low claims are not established by this export.
 
 18 held source records are omitted from this export; their purchase links are not verified.
