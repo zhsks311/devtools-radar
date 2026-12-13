@@ -1668,7 +1668,7 @@
       "currency": "KRW",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-12",
+      "checked_date": "2026-12-13",
       "published_at": null,
       "expires_at": null,
       "previous_campaign_end_date": "2026-12-01",
@@ -1692,7 +1692,7 @@
       },
       "link_review": {
         "status": "verified_detail",
-        "checked_at": "2026-12-12T13:06:06Z",
+        "checked_at": "2026-12-13T18:36:47Z",
         "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
         "product_match": true,
         "evidence": "Official Korean store item 20: selecting one Black mouse displayed KRW 34,900 in the product-page order total, with a KRW 59,900 seller comparison and free standard domestic shipping. No cart or checkout was opened; address-specific delivery and live inventory were not tested."
@@ -1706,8 +1706,13 @@
         "currency": "KRW",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-12T13:06:06Z",
+        "review_completed_at": "2026-12-13T18:36:47Z",
         "evidence": [
+          {
+            "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
+            "observed_at": "2026-12-13T18:36:47Z",
+            "result": "Official Korean store item 20: selecting one Black mouse displayed KRW 34,900 in the product-page order total, with a KRW 59,900 seller comparison and free standard domestic shipping. No cart or checkout was opened; address-specific delivery and live inventory were not tested."
+          },
           {
             "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
             "observed_at": "2026-12-12T13:06:06Z",
@@ -1748,14 +1753,14 @@
           "unconditional": true,
           "current_price": 34900,
           "reference_price": 59900,
-          "current_checked_at": "2026-12-12T13:06:06Z",
-          "reference_observed_at": "2026-12-12T13:06:06Z",
+          "current_checked_at": "2026-12-13T18:36:47Z",
+          "reference_observed_at": "2026-12-13T18:36:47Z",
           "evidence": "Official Korean store item 20: selecting one Black mouse displayed KRW 34,900 in the product-page order total, with a KRW 59,900 seller comparison and free standard domestic shipping. No cart or checkout was opened; address-specific delivery and live inventory were not tested."
         }
       },
       "latest_offer_check": {
         "status": "seller_text_observed",
-        "checked_at": "2026-12-12T13:06:06Z",
+        "checked_at": "2026-12-13T18:36:47Z",
         "price": 34900,
         "currency": "KRW",
         "source_url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
@@ -1767,7 +1772,7 @@
         ],
         "basis": "reviewed_seller_audience",
         "fulfilment": "physical",
-        "reviewed_at": "2026-12-12T13:06:06Z"
+        "reviewed_at": "2026-12-13T18:36:47Z"
       },
       "purchase_eligibility": {
         "countries_confirmed": [
@@ -1780,7 +1785,7 @@
         "tax": "Final checkout total not verified.",
         "returns": "See the official seller’s purchase terms.",
         "evidence_url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
-        "checked_at": "2026-12-12"
+        "checked_at": "2026-12-13"
       },
       "alternative_review": {
         "checked_at": "2026-11-24T09:50:55Z",
