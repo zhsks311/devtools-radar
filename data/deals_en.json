@@ -2112,14 +2112,14 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-10",
+      "checked_date": "2026-12-13",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
       "price_variant": "Sony MDR-7506 · black wired headphones · new retail package · B&H #49510",
-      "shipping": "B&H calculates shipping by address; current fees and delivery to South Korea were not verified.",
+      "shipping": "Free shipping shown to Moncks Corner, South Carolina. Check other addresses; South Korea delivery unverified.",
       "briefing": [
-        "B&H item 49510 / SOMDR7506, new black MDR-7506 standard package: $98, seller comparison $113, in stock, Add to Cart and Calculate Shipping displayed. No coupon shown. Shipping amount, regional delivery, tax, checkout and promotion cutoff were not rechecked or verified."
+        "B&H #49510, new black Sony MDR-7506 headphones, standard one-unit package: USD 98.00 against seller-displayed USD 113.00, no coupon required for that price, In Stock and free delivery shown to Moncks Corner, South Carolina. Final taxes, other delivery addresses, Korea shipping and cutoff not verified."
       ],
       "source": {
         "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
@@ -2136,8 +2136,8 @@
         "status": "verified_detail",
         "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
         "product_match": true,
-        "checked_at": "2026-12-10T20:35:40Z",
-        "evidence": "B&H item 49510 / SOMDR7506, new black MDR-7506 standard package: $98, seller comparison $113, in stock, Add to Cart and Calculate Shipping displayed. No coupon shown. Shipping amount, regional delivery, tax, checkout and promotion cutoff were not rechecked or verified."
+        "checked_at": "2026-12-13T03:26:02Z",
+        "evidence": "B&H #49510, new black Sony MDR-7506 headphones, standard one-unit package: USD 98.00 against seller-displayed USD 113.00, no coupon required for that price, In Stock and free delivery shown to Moncks Corner, South Carolina. Final taxes, other delivery addresses, Korea shipping and cutoff not verified."
       },
       "price_review": {
         "id": "sony-mdr-7506-us-bh",
@@ -2148,8 +2148,13 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-10T20:35:40Z",
+        "review_completed_at": "2026-12-13T03:26:02Z",
         "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
+            "observed_at": "2026-12-13T03:26:02Z",
+            "result": "B&H #49510, new black Sony MDR-7506 headphones, standard one-unit package: USD 98.00 against seller-displayed USD 113.00, no coupon required for that price, In Stock and free delivery shown to Moncks Corner, South Carolina. Final taxes, other delivery addresses, Korea shipping and cutoff not verified."
+          },
           {
             "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
             "observed_at": "2026-12-10T20:35:40Z",
@@ -2174,18 +2179,18 @@
           "unconditional": true,
           "current_price": 98,
           "reference_price": 113,
-          "current_checked_at": "2026-12-10T20:35:40Z",
-          "reference_observed_at": "2026-12-10T20:35:40Z",
-          "evidence": "B&H item 49510 / SOMDR7506, new black MDR-7506 standard package: $98, seller comparison $113, in stock, Add to Cart and Calculate Shipping displayed. No coupon shown. Shipping amount, regional delivery, tax, checkout and promotion cutoff were not rechecked or verified."
+          "current_checked_at": "2026-12-13T03:26:02Z",
+          "reference_observed_at": "2026-12-13T03:26:02Z",
+          "evidence": "B&H #49510, new black Sony MDR-7506 headphones, standard one-unit package: USD 98.00 against seller-displayed USD 113.00, no coupon required for that price, In Stock and free delivery shown to Moncks Corner, South Carolina. Final taxes, other delivery addresses, Korea shipping and cutoff not verified."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-10T20:35:40Z",
+        "observed_at": "2026-12-13T03:26:02Z",
         "price": 98,
         "currency": "USD",
         "source_url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
-        "evidence": "B&H item 49510 / SOMDR7506, new black MDR-7506 standard package: $98, seller comparison $113, in stock, Add to Cart and Calculate Shipping displayed. No coupon shown. Shipping amount, regional delivery, tax, checkout and promotion cutoff were not rechecked or verified."
+        "evidence": "B&H #49510, new black Sony MDR-7506 headphones, standard one-unit package: USD 98.00 against seller-displayed USD 113.00, no coupon required for that price, In Stock and free delivery shown to Moncks Corner, South Carolina. Final taxes, other delivery addresses, Korea shipping and cutoff not verified."
       },
       "country_targeting": {
         "countries": [
@@ -2193,20 +2198,20 @@
         ],
         "basis": "reviewed_seller_audience",
         "fulfilment": "physical",
-        "reviewed_at": "2026-12-07T21:15:59Z"
+        "reviewed_at": "2026-12-13T03:26:02Z"
       },
       "purchase_eligibility": {
         "countries_confirmed": [
           "US"
         ],
         "status": "retailer_delivery_statement",
-        "delivery": "Previously showed free delivery to Atlanta on December 7. Now lists Calculate Shipping; address-specific fees and international delivery were not confirmed.",
+        "delivery": "Free shipping shown to Moncks Corner, South Carolina. Check other addresses; South Korea delivery unverified.",
         "activation": "Passive wired headphones. No software activation.",
         "payment": "Public sale price without a coupon. No checkout performed.",
         "tax": "Final checkout tax and total unverified.",
         "returns": "Retailer lists extended returns through February 1, 2027, subject to its terms.",
         "evidence_url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
-        "checked_at": "2026-12-07"
+        "checked_at": "2026-12-13"
       },
       "image": {
         "path": "/assets/deals/sony-mdr-7506-commons.webp",
