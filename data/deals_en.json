@@ -2520,11 +2520,12 @@
         "label_kind": "retailer"
       },
       "link_review": {
-        "status": "verified_detail",
-        "checked_at": "2026-12-07T16:07:00Z",
+        "status": "held",
+        "checked_at": "2026-12-13T05:15:25Z",
         "url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
         "product_match": true,
-        "evidence": "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+        "evidence": "The B&H no-kit product #1778213, SCARLETT-2I2-4G, now displays USD 224.99 in stock, with no USD 189.99 sale or crossed reference shown on the exact product page. Free delivery shown to Moncks Corner, SC. The previous USD 189.99 offer is retired from the active catalog; the product itself is not sold out. The exact time the lower price ended is unknown.",
+        "reason": "The B&H no-kit product #1778213, SCARLETT-2I2-4G, now displays USD 224.99 in stock, with no USD 189.99 sale or crossed reference shown on the exact product page. Free delivery shown to Moncks Corner, SC. The previous USD 189.99 offer is retired from the active catalog; the product itself is not sold out. The exact time the lower price ended is unknown."
       },
       "price_review": {
         "id": "focusrite-scarlett-2i2-4th-gen-us-bh",
@@ -2533,14 +2534,19 @@
         "recorded_price": 189.99,
         "verified_price": 189.99,
         "currency": "USD",
-        "price_status": "seller_page_display_confirmed",
-        "deal_status": "comparison_unverified",
+        "price_status": "historical_only",
+        "deal_status": "expired",
         "review_completed_at": "2026-12-07T16:07:00Z",
         "evidence": [
           {
             "url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
             "observed_at": "2026-12-07T16:07:00Z",
             "result": "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+          },
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+            "observed_at": "2026-12-13T05:15:25Z",
+            "result": "The B&H no-kit product #1778213, SCARLETT-2I2-4G, now displays USD 224.99 in stock, with no USD 189.99 sale or crossed reference shown on the exact product page. Free delivery shown to Moncks Corner, SC. The previous USD 189.99 offer is retired from the active catalog; the product itself is not sold out. The exact time the lower price ended is unknown."
           }
         ],
         "limitations": [
@@ -2559,15 +2565,16 @@
           "current_checked_at": "2026-12-07T16:07:00Z",
           "reference_observed_at": "2026-12-07T16:07:00Z",
           "evidence": "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
-        }
+        },
+        "historical_price_status": "seller_page_display_confirmed"
       },
       "latest_offer_check": {
-        "status": "purchase_ui_observed",
-        "observed_at": "2026-12-07T16:07:00Z",
-        "price": 189.99,
+        "status": "expired",
+        "observed_at": "2026-12-13T05:15:25Z",
+        "price": 224.99,
         "currency": "USD",
         "source_url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
-        "evidence": "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+        "evidence": "The B&H no-kit product #1778213, SCARLETT-2I2-4G, now displays USD 224.99 in stock, with no USD 189.99 sale or crossed reference shown on the exact product page. Free delivery shown to Moncks Corner, SC. The previous USD 189.99 offer is retired from the active catalog; the product itself is not sold out. The exact time the lower price ended is unknown."
       },
       "country_targeting": {
         "countries": [
@@ -2605,6 +2612,28 @@
         "width": 1050,
         "height": 385,
         "checked_at": "2026-12-07T16:07:00Z"
+      },
+      "previous_link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-07T16:07:00Z",
+        "url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+        "product_match": true,
+        "evidence": "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+      },
+      "previous_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-07T16:07:00Z",
+        "price": 189.99,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+        "evidence": "B&H item 1778213 shows the new Scarlett 2i2 4th Gen without a kit at USD 189.99, crossed-out USD 224.99 and USD 35 Holiday Savings. In Stock, Add to Cart and free delivery to the sample Ashburn, VA destination were shown. No financing, card benefit, or coupon included. Exact cutoff and checkout unverified."
+      },
+      "availability_review": {
+        "status": "expired",
+        "basis": "seller_exact_variant_price_and_missing_previous_promotion",
+        "checked_at": "2026-12-13T05:15:25Z",
+        "source_url": "https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html",
+        "notes": "The B&H no-kit product #1778213, SCARLETT-2I2-4G, now displays USD 224.99 in stock, with no USD 189.99 sale or crossed reference shown on the exact product page. Free delivery shown to Moncks Corner, SC. The previous USD 189.99 offer is retired from the active catalog; the product itself is not sold out. The exact time the lower price ended is unknown."
       }
     },
     {

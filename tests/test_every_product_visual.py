@@ -92,14 +92,21 @@ class EveryProductVisualTest(unittest.TestCase):
  def test_scarlett_2i2_exact_us_offer_and_product_photo(self):
   from tools.product_links import direct_product_url
   d=next(x for x in json.loads(Path('data/deals_en.json').read_text())['feed'] if x['id']=='focusrite-scarlett-2i2-4th-gen-us-bh')
-  self.assertTrue(publishable_link(d))
+  self.assertFalse(publishable_link(d))
+  self.assertEqual(d["availability_review"]["status"], "expired")
+  self.assertEqual(d["latest_offer_check"]["price"], 224.99)
+  self.assertNotIn("seller_price_reference", d.get("latest_offer_check",{}))
   self.assertFalse(direct_product_url('https://www.bhphotovideo.com/c/product/1823536-REG/focusrite_scarlett_2i2_usb_c_audio.html'))
   self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['US'])
   self.assertEqual(d['price'],189.99)
   self.assertEqual(d['price_review']['seller_reference']['reference_price'],224.99)
   loc=json.loads(Path('data/deal_localizations.json').read_text())
   for lang in site_i18n.LANGS:
-   self.assertIn('/assets/deals/focusrite-scarlett-2i2-4th-gen.webp',site_i18n.catalogue(lang,[d],loc))
+   card=site_i18n.catalogue(lang,[d],loc)
+   self.assertIn('/assets/deals/focusrite-scarlett-2i2-4th-gen.webp',card)
+   self.assertIn('data-offer-expired="true"',card)
+   self.assertNotIn('USD 189.99',card)
+   self.assertNotIn(d['link']['url'],card)
 
  def test_yeti_blackout_product_photo_and_exact_price(self):
   d=next(x for x in json.loads(Path('data/deals_en.json').read_text())['feed'] if x['id']=='blue-yeti-blackout-us-bh')
