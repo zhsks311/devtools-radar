@@ -1688,14 +1688,6 @@ Recorded price: 109.99 USD. Seller price observation dated 2026-12-07T18:15:00Z.
 Delivery / activation countries with evidence: US.
 Discounts and historical-low claims are not established by this export.
 
-### Focusrite Scarlett 2i2 (4th Gen) · interface only
-Seller: B&H
-Product URL: https://www.bhphotovideo.com/c/product/1778213-REG/focusrite_scarlett_2i2_4g_scarlett_2i2_usb_c_audio.html
-Product-link review: 2026-12-07T16:07:00Z (not a stock check)
-Recorded price: 189.99 USD. Seller price observation dated 2026-12-07T16:07:00Z.
-Delivery / activation countries with evidence: US.
-Discounts and historical-low claims are not established by this export.
-
 ### Paste · Annual plan
 Seller: Paste
 Product URL: https://pasteapp.io/black-friday-2026
@@ -2040,5 +2032,5 @@ Recorded price: 349 USD. Seller price observation dated 2026-12-13T04:46:34Z.
 Delivery / activation countries with evidence: US.
 Discounts and historical-low claims are not established by this export.
 
-18 held source records are omitted from this export; their purchase links are not verified.
+19 held source records are omitted from this export; their purchase links are not verified.
 7 ended offers are omitted from this export.
