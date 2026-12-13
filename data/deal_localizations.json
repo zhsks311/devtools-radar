@@ -4803,5 +4803,49 @@
       "conditions": "64 Go intégrés, environ 48 Go utilisables. Activation avec DJI Mimo. Le prix barré est la référence de B&H ; la date de fin reste inconnue.",
       "shipping_summary": "Livraison gratuite affichée à Moncks Corner, Caroline du Sud. Livraison en Corée du Sud et taxes finales non vérifiées."
     }
+  },
+  "dji-mic-mini-2tx-us-bh": {
+    "en": {
+      "product": "DJI Mic Mini · 2 transmitters + charging case",
+      "summary": "Clip a mic on each speaker for interviews or videos. The receiver connects to your camera or a compatible USB-C phone.",
+      "purpose": "Clip a mic on each speaker for interviews or videos. The receiver connects to your camera or a compatible USB-C phone.",
+      "conditions": "First-generation Mic Mini. Two transmitters, one receiver and charging case. Lightning adapter sold separately. B&H comparison price; end date unknown.",
+      "shipping_summary": "Free delivery shown to Moncks Corner, SC. Korean shipping and final tax not verified."
+    },
+    "ko": {
+      "product": "DJI 마이크 미니 · 송신기 2개와 충전 케이스",
+      "summary": "두 사람 옷에 마이크를 하나씩 달고 인터뷰나 영상을 찍을 때 쓰는 무선 마이크예요. 수신기를 카메라나 호환 USB-C 휴대폰에 연결해요.",
+      "purpose": "두 사람 옷에 마이크를 하나씩 달고 인터뷰나 영상을 찍을 때 쓰는 무선 마이크예요. 수신기를 카메라나 호환 USB-C 휴대폰에 연결해요.",
+      "conditions": "1세대 마이크 미니. 송신기 2개, 수신기 1개, 충전 케이스 구성입니다. 라이트닝 어댑터는 별도예요. 삭선은 B&H 비교가이고 종료일은 미확인입니다.",
+      "shipping_summary": "미국 사우스캐롤라이나주 몽크스코너에 무료 배송이 표시됐어요. 한국 배송과 최종 세금은 미확인입니다."
+    },
+    "zh": {
+      "product": "DJI 大疆 Mic Mini · 两发一收含充电盒",
+      "summary": "两个人各夹一个麦克风，适合采访或双人视频。接收器可连接相机或兼容的 USB-C 手机。",
+      "purpose": "两个人各夹一个麦克风，适合采访或双人视频。接收器可连接相机或兼容的 USB-C 手机。",
+      "conditions": "第一代 Mic Mini，含两个发射器、一个接收器及充电盒。Lightning 转接头另购。划线价为 B&H 对比价，结束日期未核实。",
+      "shipping_summary": "美国南卡罗来纳州 Moncks Corner 显示免运费。韩国配送和最终税费未核实。"
+    },
+    "ja": {
+      "product": "DJI Mic Mini · 送信機2台・充電ケース付き",
+      "summary": "2人に1台ずつ取り付けて、インタビューや動画の音声を収録。受信機はカメラや対応USB-Cスマートフォンにつなげます。",
+      "purpose": "2人に1台ずつ取り付けて、インタビューや動画の音声を収録。受信機はカメラや対応USB-Cスマートフォンにつなげます。",
+      "conditions": "初代Mic Mini。送信機2台、受信機1台、充電ケース付き。Lightningアダプターは別売。取り消し線はB&Hの比較価格で、終了日は未確認です。",
+      "shipping_summary": "米国サウスカロライナ州モンクスコーナーへの送料無料表示あり。韓国配送と最終税額は未確認。"
+    },
+    "es": {
+      "product": "DJI Mic Mini · dos transmisores y estuche de carga",
+      "summary": "Coloca un micrófono a cada persona al grabar entrevistas o vídeos. El receptor se conecta a una cámara o a un móvil USB-C compatible.",
+      "purpose": "Coloca un micrófono a cada persona al grabar entrevistas o vídeos. El receptor se conecta a una cámara o a un móvil USB-C compatible.",
+      "conditions": "Mic Mini original. Dos transmisores, un receptor y estuche de carga. Adaptador Lightning aparte. Precio tachado de B&H; fecha final sin verificar.",
+      "shipping_summary": "Envío gratis indicado a Moncks Corner, Carolina del Sur. Envío a Corea del Sur e impuestos finales sin verificar."
+    },
+    "fr": {
+      "product": "DJI Mic Mini · deux émetteurs et boîtier de charge",
+      "summary": "Fixez un micro à chaque personne pour une interview ou une vidéo. Le récepteur se branche sur un appareil photo ou un téléphone USB-C compatible.",
+      "purpose": "Fixez un micro à chaque personne pour une interview ou une vidéo. Le récepteur se branche sur un appareil photo ou un téléphone USB-C compatible.",
+      "conditions": "Mic Mini de première génération. Deux émetteurs, un récepteur et un boîtier de charge. Adaptateur Lightning vendu séparément. Prix barré B&H, fin non vérifiée.",
+      "shipping_summary": "Livraison gratuite affichée à Moncks Corner, Caroline du Sud. Livraison en Corée du Sud et taxes finales non vérifiées."
+    }
   }
 }

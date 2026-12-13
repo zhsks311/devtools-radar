@@ -8668,6 +8668,127 @@
         "width": 746,
         "height": 746
       }
+    },
+    {
+      "id": "dji-mic-mini-2tx-us-bh",
+      "region": "global",
+      "target": "en",
+      "category": "hardware",
+      "category_label": "Hardware",
+      "title_raw": "DJI Mic Mini · 2 transmitters + charging case",
+      "product": "DJI Mic Mini · 2 transmitters + charging case",
+      "store": "B&H",
+      "storefront_country": "US",
+      "price": 79,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-13",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "DJI Mic Mini original · 2 TX, 1 RX, charging case · CP.RN.00000433.01",
+      "shipping": "Free U.S. shipping shown to Moncks Corner, South Carolina. Delivery to South Korea, import fees and final taxes not verified.",
+      "briefing": [
+        "B&H lists the original two-transmitter Mic Mini kit CP.RN.00000433.01 in stock at USD 79, with USD 99 crossed out and free delivery to Moncks Corner, SC. Price displayed without a code or card. Final tax, checkout and end date not verified."
+      ],
+      "source": {
+        "url": "https://www.bhphotovideo.com/c/product/1858480-REG/dji_cp_rn_00000433_01_mic_mini_2_person_compact.html",
+        "label": "B&H product page · CP.RN.00000433.01"
+      },
+      "disclosure": "Untracked seller link; seller comparison is not historical price.",
+      "link": {
+        "url": "https://www.bhphotovideo.com/c/product/1858480-REG/dji_cp_rn_00000433_01_mic_mini_2_person_compact.html",
+        "tracked": false,
+        "label": "View product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "url": "https://www.bhphotovideo.com/c/product/1858480-REG/dji_cp_rn_00000433_01_mic_mini_2_person_compact.html",
+        "product_match": true,
+        "checked_at": "2026-12-13T15:35:37Z",
+        "evidence": "B&H lists the original two-transmitter Mic Mini kit CP.RN.00000433.01 in stock at USD 79, with USD 99 crossed out and free delivery to Moncks Corner, SC. Price displayed without a code or card. Final tax, checkout and end date not verified."
+      },
+      "price_review": {
+        "id": "dji-mic-mini-2tx-us-bh",
+        "product": "DJI Mic Mini · 2 transmitters + charging case",
+        "seller_url": "https://www.bhphotovideo.com/c/product/1858480-REG/dji_cp_rn_00000433_01_mic_mini_2_person_compact.html",
+        "recorded_price": 79,
+        "verified_price": 79,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-13T15:35:37Z",
+        "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1858480-REG/dji_cp_rn_00000433_01_mic_mini_2_person_compact.html",
+            "observed_at": "2026-12-13T15:35:37Z",
+            "result": "B&H lists the original two-transmitter Mic Mini kit CP.RN.00000433.01 in stock at USD 79, with USD 99 crossed out and free delivery to Moncks Corner, SC. Price displayed without a code or card. Final tax, checkout and end date not verified."
+          }
+        ],
+        "limitations": [
+          "Seller comparison is not an independent prior price. No order placed."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "dji-mic-mini-2tx-us-bh",
+          "variant": "DJI Mic Mini original · 2 TX, 1 RX, charging case · CP.RN.00000433.01",
+          "currency": "USD",
+          "source_url": "https://www.bhphotovideo.com/c/product/1858480-REG/dji_cp_rn_00000433_01_mic_mini_2_person_compact.html",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 79,
+          "reference_price": 99,
+          "current_checked_at": "2026-12-13T15:35:37Z",
+          "reference_observed_at": "2026-12-13T15:35:37Z",
+          "evidence": "B&H lists the original two-transmitter Mic Mini kit CP.RN.00000433.01 in stock at USD 79, with USD 99 crossed out and free delivery to Moncks Corner, SC. Price displayed without a code or card. Final tax, checkout and end date not verified."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-13T15:35:37Z",
+        "price": 79,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/1858480-REG/dji_cp_rn_00000433_01_mic_mini_2_person_compact.html",
+        "evidence": "B&H lists the original two-transmitter Mic Mini kit CP.RN.00000433.01 in stock at USD 79, with USD 99 crossed out and free delivery to Moncks Corner, SC. Price displayed without a code or card. Final tax, checkout and end date not verified."
+      },
+      "country_targeting": {
+        "countries": [
+          "US"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-13T15:35:37Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "Free U.S. shipping shown to Moncks Corner, South Carolina. Delivery to South Korea, import fees and final taxes not verified.",
+        "activation": "First-generation Mic Mini, not Mini 2. Two transmitters, one receiver and a charging case. Lightning adapter sold separately.",
+        "payment": "Public sale price; no card or coupon required. No checkout performed.",
+        "tax": "Final checkout tax and total unverified.",
+        "returns": "B&H shows extended returns through February 1, 2027, subject to terms.",
+        "evidence_url": "https://www.bhphotovideo.com/c/product/1858480-REG/dji_cp_rn_00000433_01_mic_mini_2_person_compact.html",
+        "checked_at": "2026-12-13"
+      },
+      "image": {
+        "path": "/assets/deals/dji-mic-mini-2tx-cn.webp",
+        "alt": "DJI Mic Mini product photo showing a clip-on transmitter and the open charging case.",
+        "kind": "official_product_photo",
+        "credit": "DJI Europe",
+        "credit_url": "https://www.mynewsdesk.com/uk/dji/images/kv-with-dji-mic-mini-2tx-plus-1rx-plus-charging-case-dot-jpg-3146332",
+        "source_page": "https://www.mynewsdesk.com/uk/dji/images/kv-with-dji-mic-mini-2tx-plus-1rx-plus-charging-case-dot-jpg-3146332",
+        "source_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/g5k3f4ik1zfsh2ehm50ui4",
+        "rights_basis": "DJI Europe labels this official photograph Media Use for attributed editorial coverage. Composition and content preserved.",
+        "processing": "Proportionately resized and encoded to WebP without crop, overlay or retouching.",
+        "source_sha256": "67e60d356ffd4f8020c60c5feeb2b979153787639de0f46addd5013b3080d279",
+        "sha256": "6f1d5965e586f134ce149fccabd1e716a901762197fee3991bfbcbcbce643248",
+        "width": 900,
+        "height": 553
+      }
     }
   ],
   "picks": [
@@ -12419,7 +12540,7 @@
     }
   },
   "stats": {
-    "feed": 69,
+    "feed": 70,
     "sources": 13
   }
 }

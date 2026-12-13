@@ -89,6 +89,7 @@ def direct_product_url(url):
         return path == '/products/558472' and not query and not u.fragment
     if u.hostname == 'www.bhphotovideo.com':
         return path in {
+            '/c/product/1858480-reg/dji_cp_rn_00000433_01_mic_mini_2_person_compact.html',
             '/c/product/1913591-reg/dji_cp_os_00000461_01_osmo_nano_standard_combo.html',
             '/c/product/1846367-reg/insta360_cinsabnb_link_2_4k_ai.html',
             '/c/product/1875527-reg/wacom_ptk670k0a_intuos_pro_creative_pen.html',
