@@ -8151,6 +8151,126 @@
         "width": 900,
         "height": 900
       }
+    },
+    {
+      "id": "dji-osmo-360-standard-cn",
+      "region": "global",
+      "target": "en",
+      "category": "hardware",
+      "category_label": "Hardware",
+      "title_raw": "DJI Osmo 360 · Standard Combo",
+      "product": "DJI Osmo 360 · Standard Combo",
+      "store": "DJI China",
+      "storefront_country": "CN",
+      "price": 2599,
+      "currency": "CNY",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-13",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "Osmo 360 Standard Combo · DJI China variant 194091",
+      "shipping": "DJI China storefront, for mainland China. Check stock, delivery and fees for your address; no cross-border delivery verified.",
+      "briefing": [
+        "DJI China shows the Standard Combo (selected variant 194091) at CNY 2,599 with CNY 2,999 crossed out. The page marks the offer InStock and shows Add to Cart and Buy Now. Address-specific stock, delivery and final total were not tested."
+      ],
+      "source": {
+        "url": "https://store.dji.com/cn/product/osmo-360-standard-combo?set_region=CN&vid=194091",
+        "label": "DJI China official product page · 194091"
+      },
+      "disclosure": "Untracked seller link. DJI’s displayed comparison is not an independent prior price.",
+      "link": {
+        "url": "https://store.dji.com/cn/product/osmo-360-standard-combo?set_region=CN&vid=194091",
+        "tracked": false,
+        "label": "View product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "url": "https://store.dji.com/cn/product/osmo-360-standard-combo?set_region=CN&vid=194091",
+        "product_match": true,
+        "checked_at": "2026-12-13T01:16:52Z",
+        "evidence": "DJI China shows the Standard Combo (selected variant 194091) at CNY 2,599 with CNY 2,999 crossed out. The page marks the offer InStock and shows Add to Cart and Buy Now. Address-specific stock, delivery and final total were not tested."
+      },
+      "price_review": {
+        "id": "dji-osmo-360-standard-cn",
+        "product": "DJI Osmo 360 · Standard Combo",
+        "seller_url": "https://store.dji.com/cn/product/osmo-360-standard-combo?set_region=CN&vid=194091",
+        "recorded_price": 2599,
+        "verified_price": 2599,
+        "currency": "CNY",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-13T01:16:52Z",
+        "evidence": [
+          {
+            "url": "https://store.dji.com/cn/product/osmo-360-standard-combo?set_region=CN&vid=194091",
+            "observed_at": "2026-12-13T01:16:52Z",
+            "result": "DJI China shows the Standard Combo (selected variant 194091) at CNY 2,599 with CNY 2,999 crossed out. The page marks the offer InStock and shows Add to Cart and Buy Now. Address-specific stock, delivery and final total were not tested."
+          }
+        ],
+        "limitations": [
+          "The struck comparison is from DJI, not independent price history. No promotion deadline or completed order verified."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "dji-osmo-360-standard-cn",
+          "variant": "Osmo 360 Standard Combo · DJI China variant 194091",
+          "currency": "CNY",
+          "source_url": "https://store.dji.com/cn/product/osmo-360-standard-combo?set_region=CN&vid=194091",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 2599,
+          "reference_price": 2999,
+          "current_checked_at": "2026-12-13T01:16:52Z",
+          "reference_observed_at": "2026-12-13T01:16:52Z",
+          "evidence": "DJI China shows the Standard Combo (selected variant 194091) at CNY 2,599 with CNY 2,999 crossed out. The page marks the offer InStock and shows Add to Cart and Buy Now. Address-specific stock, delivery and final total were not tested."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-13T01:16:52Z",
+        "price": 2599,
+        "currency": "CNY",
+        "source_url": "https://store.dji.com/cn/product/osmo-360-standard-combo?set_region=CN&vid=194091",
+        "evidence": "DJI China shows the Standard Combo (selected variant 194091) at CNY 2,599 with CNY 2,999 crossed out. The page marks the offer InStock and shows Add to Cart and Buy Now. Address-specific stock, delivery and final total were not tested."
+      },
+      "country_targeting": {
+        "countries": [
+          "CN"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-13T01:16:52Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [],
+        "status": "storefront_observed_address_unverified",
+        "label": "China storefront; address eligibility unverified",
+        "delivery": "DJI China storefront, for mainland China. Check stock, delivery and fees for your address; no cross-border delivery verified.",
+        "activation": "Physical 360° camera. DJI Mimo is used for app features; check compatibility.",
+        "payment": "Public seller display, without subsidy or code selected. Checkout untested.",
+        "tax": "Final total and delivery charges unverified.",
+        "returns": "Seller advertises seven-day returns subject to terms.",
+        "evidence_url": "https://store.dji.com/cn/pages/help-center-shipping?set_region=CN",
+        "checked_at": "2026-12-13"
+      },
+      "image": {
+        "path": "/assets/deals/dji-osmo-360-standard-cn.webp",
+        "alt": "DJI Osmo 360 camera standing upright, with the lens and screen visible.",
+        "kind": "official_product_photo",
+        "credit": "DJI Europe",
+        "credit_url": "https://www.mynewsdesk.com/uk/dji/images/single-product-with-ui-screen-dot-jpg-3293448",
+        "source_page": "https://www.mynewsdesk.com/uk/dji/images/single-product-with-ui-screen-dot-jpg-3293448",
+        "source_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/8jmi25cu93yafkrhzyovw4",
+        "rights_basis": "DJI Europe labels this official photograph Media Use for attributed editorial coverage. Composition and content preserved.",
+        "processing": "Proportionately resized and encoded to WebP without crop, overlay or retouching.",
+        "source_sha256": "998997a7ee2e8033e9697b570718f47ac3966480433a6e317c84db1cfff81b32",
+        "sha256": "9d02ffc0b779171689e1ad137a46a3e0062ff618b681a63f65633318ea8af9de",
+        "width": 900,
+        "height": 675
+      }
     }
   ],
   "picks": [
@@ -11902,7 +12022,7 @@
     }
   },
   "stats": {
-    "feed": 65,
+    "feed": 66,
     "sources": 13
   }
 }

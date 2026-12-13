@@ -4627,5 +4627,49 @@
       "conditions": "CINSABNB noire, webcam seule. Le prix barré est la référence de B&H, pas un plus bas historique. Sans code ; fin de l’offre non vérifiée.",
       "shipping_summary": "Livraison gratuite affichée vers Moncks Corner, en Caroline du Sud. Envoi en Corée du Sud et taxes finales non vérifiés."
     }
+  },
+  "dji-osmo-360-standard-cn": {
+    "en": {
+      "product": "DJI Osmo 360 · Standard Combo",
+      "summary": "Film your surroundings in 8K 360° and choose the framing later. The Standard Combo has 105 GB built in; it does not include a microSD card.",
+      "purpose": "Film your surroundings in 8K 360° and choose the framing later. The Standard Combo has 105 GB built in; it does not include a microSD card.",
+      "conditions": "DJI China variant 194091. The crossed-out figure is DJI’s comparison, not a historical low. No code needed; sale end unverified.",
+      "shipping_summary": "DJI China storefront, for mainland China. Check stock, delivery and fees for your address; no cross-border delivery verified."
+    },
+    "ko": {
+      "product": "DJI 오즈모 360 · 표준 세트",
+      "summary": "주변을 8K 360도로 촬영한 뒤 편집할 때 원하는 방향을 고를 수 있는 카메라예요. 내장 저장 공간은 105GB이고 microSD 카드는 포함되지 않아요.",
+      "purpose": "주변을 8K 360도로 촬영한 뒤 편집할 때 원하는 방향을 고를 수 있는 카메라예요. 내장 저장 공간은 105GB이고 microSD 카드는 포함되지 않아요.",
+      "conditions": "DJI 중국몰 표준 세트(194091). 삭선은 판매처 비교가예요. 쿠폰은 필요 없고 종료일은 확인되지 않았어요.",
+      "shipping_summary": "중국 본토 판매 상품이에요. 주소별 재고·배송비와 한국 직배송은 미확인입니다."
+    },
+    "zh": {
+      "product": "DJI 大疆 Osmo 360 · 标准套装",
+      "summary": "拍摄 8K 全景视频，后期再选取视角。内置 105GB 存储，不含 microSD 卡。",
+      "purpose": "拍摄 8K 全景视频，后期再选取视角。内置 105GB 存储，不含 microSD 卡。",
+      "conditions": "大疆中国商城标准套装（194091）。划线价是商城对比价，不代表历史低价。无需优惠码，活动截止时间未确认。",
+      "shipping_summary": "面向中国大陆。具体地址的库存、运费及跨境配送未核实。"
+    },
+    "ja": {
+      "product": "DJI Osmo 360 · 標準コンボ",
+      "summary": "8Kの360度映像を撮影し、編集時に見せたい方向を選べます。内蔵ストレージは105GBで、microSDカードは付属しません。",
+      "purpose": "8Kの360度映像を撮影し、編集時に見せたい方向を選べます。内蔵ストレージは105GBで、microSDカードは付属しません。",
+      "conditions": "DJI中国ストアの標準コンボ（194091）。取り消し線は販売店の比較価格です。コード不要、終了日未確認。",
+      "shipping_summary": "中国本土向け。住所別の在庫、送料、海外配送は未確認です。"
+    },
+    "es": {
+      "product": "DJI Osmo 360 · Kit estándar",
+      "summary": "Graba vídeo 360° en 8K y elige el encuadre al editar. Incluye 105 GB de almacenamiento interno, sin tarjeta microSD.",
+      "purpose": "Graba vídeo 360° en 8K y elige el encuadre al editar. Incluye 105 GB de almacenamiento interno, sin tarjeta microSD.",
+      "conditions": "Kit estándar 194091 de DJI China. El precio tachado es la referencia de DJI, no un mínimo histórico. Sin código; fin no confirmado.",
+      "shipping_summary": "Para China continental. Existencias y portes por domicilio, y envío internacional, sin verificar."
+    },
+    "fr": {
+      "product": "DJI Osmo 360 · Kit standard",
+      "summary": "Filmez à 360° en 8K et cadrez au montage. Le kit dispose de 105 Go de stockage intégré, sans carte microSD.",
+      "purpose": "Filmez à 360° en 8K et cadrez au montage. Le kit dispose de 105 Go de stockage intégré, sans carte microSD.",
+      "conditions": "Kit standard 194091 de DJI Chine. Le prix barré est la référence affichée par DJI, pas un minimum historique. Sans code, date de fin non confirmée.",
+      "shipping_summary": "Pour la Chine continentale. Stock et frais selon l’adresse, ainsi que la livraison internationale, non vérifiés."
+    }
   }
 }
