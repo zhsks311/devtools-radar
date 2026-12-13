@@ -8271,6 +8271,126 @@
         "width": 900,
         "height": 675
       }
+    },
+    {
+      "id": "dji-mic-mini-2tx-cn",
+      "region": "global",
+      "target": "en",
+      "category": "hardware",
+      "category_label": "Hardware",
+      "title_raw": "DJI Mic Mini · 2 transmitters + charging case",
+      "product": "DJI Mic Mini · 2 transmitters + charging case",
+      "store": "DJI China",
+      "storefront_country": "CN",
+      "price": 399,
+      "currency": "CNY",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-13",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "DJI Mic Mini original · 2 TX, 1 RX, charging case · DJI China 177861",
+      "shipping": "DJI China storefront, for mainland China. Check stock, delivery and fees for your address; no cross-border delivery verified.",
+      "briefing": [
+        "DJI China lists the original Mic Mini two-transmitter kit, selected variant 177861, at CNY 399 with CNY 449 crossed out. InStock structured data and Buy Now controls shown. Address-specific stock and final tax or delivery fees are unverified."
+      ],
+      "source": {
+        "url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
+        "label": "DJI China official product page · 177861"
+      },
+      "disclosure": "Untracked seller link. DJI’s displayed comparison is not an independent prior price.",
+      "link": {
+        "url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
+        "tracked": false,
+        "label": "View product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
+        "product_match": true,
+        "checked_at": "2026-12-13T02:16:48Z",
+        "evidence": "DJI China lists the original Mic Mini two-transmitter kit, selected variant 177861, at CNY 399 with CNY 449 crossed out. InStock structured data and Buy Now controls shown. Address-specific stock and final tax or delivery fees are unverified."
+      },
+      "price_review": {
+        "id": "dji-mic-mini-2tx-cn",
+        "product": "DJI Mic Mini · 2 transmitters + charging case",
+        "seller_url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
+        "recorded_price": 399,
+        "verified_price": 399,
+        "currency": "CNY",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-13T02:16:48Z",
+        "evidence": [
+          {
+            "url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
+            "observed_at": "2026-12-13T02:16:48Z",
+            "result": "DJI China lists the original Mic Mini two-transmitter kit, selected variant 177861, at CNY 399 with CNY 449 crossed out. InStock structured data and Buy Now controls shown. Address-specific stock and final tax or delivery fees are unverified."
+          }
+        ],
+        "limitations": [
+          "The struck comparison is from DJI, not independent price history. No promotion deadline or completed order verified."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "dji-mic-mini-2tx-cn",
+          "variant": "DJI Mic Mini original · 2 TX, 1 RX, charging case · DJI China 177861",
+          "currency": "CNY",
+          "source_url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 399,
+          "reference_price": 449,
+          "current_checked_at": "2026-12-13T02:16:48Z",
+          "reference_observed_at": "2026-12-13T02:16:48Z",
+          "evidence": "DJI China lists the original Mic Mini two-transmitter kit, selected variant 177861, at CNY 399 with CNY 449 crossed out. InStock structured data and Buy Now controls shown. Address-specific stock and final tax or delivery fees are unverified."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-13T02:16:48Z",
+        "price": 399,
+        "currency": "CNY",
+        "source_url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
+        "evidence": "DJI China lists the original Mic Mini two-transmitter kit, selected variant 177861, at CNY 399 with CNY 449 crossed out. InStock structured data and Buy Now controls shown. Address-specific stock and final tax or delivery fees are unverified."
+      },
+      "country_targeting": {
+        "countries": [
+          "CN"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-13T02:16:48Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [],
+        "status": "storefront_observed_address_unverified",
+        "label": "China storefront; address eligibility unverified",
+        "delivery": "DJI China storefront, for mainland China. Check stock, delivery and fees for your address; no cross-border delivery verified.",
+        "activation": "First-generation Mic Mini, not Mini 2. Two clip-on transmitters, one receiver and charging case. USB-C phone adapter included; Lightning adapter is not part of this option.",
+        "payment": "Public seller display, without subsidy or code selected. Checkout untested.",
+        "tax": "Final total and delivery charges unverified.",
+        "returns": "Seller advertises seven-day returns subject to terms.",
+        "evidence_url": "https://store.dji.com/cn/pages/help-center-shipping?set_region=CN",
+        "checked_at": "2026-12-13"
+      },
+      "image": {
+        "path": "/assets/deals/dji-mic-mini-2tx-cn.webp",
+        "alt": "DJI Mic Mini product photo showing a clip-on transmitter and the open charging case.",
+        "kind": "official_product_photo",
+        "credit": "DJI Europe",
+        "credit_url": "https://www.mynewsdesk.com/uk/dji/images/kv-with-dji-mic-mini-2tx-plus-1rx-plus-charging-case-dot-jpg-3146332",
+        "source_page": "https://www.mynewsdesk.com/uk/dji/images/kv-with-dji-mic-mini-2tx-plus-1rx-plus-charging-case-dot-jpg-3146332",
+        "source_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/g5k3f4ik1zfsh2ehm50ui4",
+        "rights_basis": "DJI Europe labels this official photograph Media Use for attributed editorial coverage. Composition and content preserved.",
+        "processing": "Proportionately resized and encoded to WebP without crop, overlay or retouching.",
+        "source_sha256": "67e60d356ffd4f8020c60c5feeb2b979153787639de0f46addd5013b3080d279",
+        "sha256": "6f1d5965e586f134ce149fccabd1e716a901762197fee3991bfbcbcbce643248",
+        "width": 900,
+        "height": 553
+      }
     }
   ],
   "picks": [
@@ -12022,7 +12142,7 @@
     }
   },
   "stats": {
-    "feed": 66,
+    "feed": 67,
     "sources": 13
   }
 }

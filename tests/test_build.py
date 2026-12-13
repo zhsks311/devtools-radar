@@ -42,7 +42,7 @@ class RendererTests(unittest.TestCase):
     def test_china_listings_are_honest_and_link_to_products(self):
         payload=json.loads((build.ROOT / 'data/deals_en.json').read_text())
         china=[d for d in payload['feed'] if d.get('storefront_country') == 'CN']
-        self.assertEqual(len(china), 5)
+        self.assertEqual(len(china), 6)
         self.assertEqual(build._won({'price':29.9, 'currency':'CNY'}), 'CNY 29.90')
         for deal in china:
             self.assertIsNone(deal['discount_pct'])
@@ -52,6 +52,9 @@ class RendererTests(unittest.TestCase):
             card=build._deal_card(deal, lang='en')
             if deal['id'] == 'dji-osmo-360-standard-cn':
                 self.assertEqual(deal['price_review']['seller_reference']['reference_price'], 2999)
+                self.assertEqual(deal['country_targeting']['countries'], ['CN'])
+            elif deal['id'] == 'dji-mic-mini-2tx-cn':
+                self.assertEqual(deal['price_review']['seller_reference']['reference_price'], 449)
                 self.assertEqual(deal['country_targeting']['countries'], ['CN'])
             else:
                 self.assertIn('not a verified discount', card)
@@ -68,7 +71,7 @@ class RendererTests(unittest.TestCase):
         parser=Parser(); parser.feed(page)
         cards=[a for t,a in parser.tags if t=='article' and a.get('class')=='deal-card']
         self.assertEqual(len(cards),len(payload['feed']))
-        self.assertEqual(sum(a['data-country']=='CN' for a in cards),5)
+        self.assertEqual(sum(a['data-country']=='CN' for a in cards),6)
         self.assertEqual(sum(a['data-country']=='AU' for a in cards),1)
         self.assertEqual(sum(a['data-country']=='unverified' for a in cards),sum(d.get('storefront_country') is None for d in payload['feed']))
         self.assertEqual(sum(a['data-topic']=='cloud' for a in cards),sum(d.get('category')=='cloud' for d in payload['feed']))
