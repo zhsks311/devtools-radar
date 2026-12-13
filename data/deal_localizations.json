@@ -4759,5 +4759,49 @@
       "conditions": "Achat unique pour tous vos Mac personnels, sous macOS 14 ou plus. Prix de lancement jusqu’au 19 janvier 2027, heure de fin non publiée.",
       "shipping_summary": "Aperçu Stripe en Corée : 17 813 KRW, dont 4 % de frais de conversion. Paiement et taxes finales non vérifiés."
     }
+  },
+  "dji-osmo-nano-64gb-us-bh": {
+    "en": {
+      "product": "DJI Osmo Nano · 64GB Standard Combo",
+      "summary": "Clip the small camera to your clothing to film hands-free in up to 4K60. Use the Vision Dock to preview the shot and charge the camera.",
+      "purpose": "Clip the small camera to your clothing to film hands-free in up to 4K60. Use the Vision Dock to preview the shot and charge the camera.",
+      "conditions": "64GB built in (about 48GB usable). Activate in DJI Mimo. The struck price is B&H’s comparison, not a historical low; the end date is unknown.",
+      "shipping_summary": "Free shipping shown to Moncks Corner, SC. South Korea delivery and final tax not checked."
+    },
+    "ko": {
+      "product": "DJI 오즈모 나노 64GB · 스탠더드 콤보",
+      "summary": "카메라를 옷에 달고 손을 쓰지 않고 최대 4K 60fps로 촬영할 수 있어요. 비전 독으로 화면을 보고 충전합니다.",
+      "purpose": "카메라를 옷에 달고 손을 쓰지 않고 최대 4K 60fps로 촬영할 수 있어요. 비전 독으로 화면을 보고 충전합니다.",
+      "conditions": "내장 64GB 중 약 48GB를 쓸 수 있어요. 처음엔 DJI Mimo로 활성화하세요. 삭선은 B&H 비교가이며 종료일은 미확인입니다.",
+      "shipping_summary": "미국 사우스캐롤라이나주 몽크스코너에 무료 배송이 표시됐어요. 한국 배송과 최종 세금은 미확인입니다."
+    },
+    "zh": {
+      "product": "DJI 大疆 Osmo Nano · 64GB 标准套装",
+      "summary": "可将小相机夹在衣服上，解放双手拍摄最高 4K60 视频。多功能图传模块可预览和充电。",
+      "purpose": "可将小相机夹在衣服上，解放双手拍摄最高 4K60 视频。多功能图传模块可预览和充电。",
+      "conditions": "内置 64GB，约 48GB 可用。用 DJI Mimo 激活。划线价为 B&H 对比价，结束日期未核实。",
+      "shipping_summary": "美国南卡罗来纳州 Moncks Corner 显示免运费。韩国配送和最终税费未核实。"
+    },
+    "ja": {
+      "product": "DJI Osmo Nano · 64GB 標準コンボ",
+      "summary": "服に取り付けて両手を空けたまま最大4K60で撮影。ビジョンドックで映像の確認と充電ができます。",
+      "purpose": "服に取り付けて両手を空けたまま最大4K60で撮影。ビジョンドックで映像の確認と充電ができます。",
+      "conditions": "内蔵64GB、使用可能容量は約48GB。DJI Mimoで有効化。取り消し線はB&Hの比較価格で、終了日は未確認です。",
+      "shipping_summary": "米国サウスカロライナ州モンクスコーナーへの送料無料表示あり。韓国配送と最終税額は未確認。"
+    },
+    "es": {
+      "product": "DJI Osmo Nano · combo estándar de 64 GB",
+      "summary": "Sujeta la cámara a la ropa para grabar sin manos hasta 4K60. Usa el Vision Dock para previsualizar y cargar.",
+      "purpose": "Sujeta la cámara a la ropa para grabar sin manos hasta 4K60. Usa el Vision Dock para previsualizar y cargar.",
+      "conditions": "64 GB integrados, unos 48 GB utilizables. Activa con DJI Mimo. El precio tachado es la referencia de B&H; no se verificó la fecha final.",
+      "shipping_summary": "Envío gratis indicado a Moncks Corner, Carolina del Sur. Envío a Corea del Sur e impuestos finales no verificados."
+    },
+    "fr": {
+      "product": "DJI Osmo Nano · pack standard 64 Go",
+      "summary": "Fixez la caméra à vos vêtements pour filmer les mains libres jusqu’en 4K60. Le Vision Dock sert à cadrer et à recharger.",
+      "purpose": "Fixez la caméra à vos vêtements pour filmer les mains libres jusqu’en 4K60. Le Vision Dock sert à cadrer et à recharger.",
+      "conditions": "64 Go intégrés, environ 48 Go utilisables. Activation avec DJI Mimo. Le prix barré est la référence de B&H ; la date de fin reste inconnue.",
+      "shipping_summary": "Livraison gratuite affichée à Moncks Corner, Caroline du Sud. Livraison en Corée du Sud et taxes finales non vérifiées."
+    }
   }
 }

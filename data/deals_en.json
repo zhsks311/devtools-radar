@@ -8513,6 +8513,127 @@
         "fulfilment": "digital",
         "reviewed_at": "2026-12-13T04:36:00Z"
       }
+    },
+    {
+      "id": "dji-osmo-nano-64gb-us-bh",
+      "region": "global",
+      "target": "en",
+      "category": "hardware",
+      "category_label": "Hardware",
+      "title_raw": "DJI Osmo Nano · 64GB Standard Combo",
+      "product": "DJI Osmo Nano · 64GB Standard Combo",
+      "store": "B&H",
+      "storefront_country": "US",
+      "price": 349,
+      "currency": "USD",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-13",
+      "published_at": null,
+      "expires_at": null,
+      "price_source": "retailer_product_page",
+      "price_variant": "DJI Osmo Nano 64GB Standard Combo · CP.OS.00000461.01 · B&H #1913591",
+      "shipping": "Free U.S. shipping shown to Moncks Corner, South Carolina. Delivery to South Korea, import fees and final taxes not verified.",
+      "briefing": [
+        "B&H shows the new 64GB Standard Combo, CP.OS.00000461.01, in stock at USD 349 with USD 389 crossed out on the same listing. No code or card required for that price. Free delivery shown to Moncks Corner, SC. End time and checkout total not verified."
+      ],
+      "source": {
+        "url": "https://www.bhphotovideo.com/c/product/1913591-REG/dji_cp_os_00000461_01_osmo_nano_standard_combo.html",
+        "label": "B&H product page · CP.OS.00000461.01"
+      },
+      "disclosure": "Untracked seller link; seller comparison is not historical price.",
+      "link": {
+        "url": "https://www.bhphotovideo.com/c/product/1913591-REG/dji_cp_os_00000461_01_osmo_nano_standard_combo.html",
+        "tracked": false,
+        "label": "View product",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "url": "https://www.bhphotovideo.com/c/product/1913591-REG/dji_cp_os_00000461_01_osmo_nano_standard_combo.html",
+        "product_match": true,
+        "checked_at": "2026-12-13T04:46:34Z",
+        "evidence": "B&H shows the new 64GB Standard Combo, CP.OS.00000461.01, in stock at USD 349 with USD 389 crossed out on the same listing. No code or card required for that price. Free delivery shown to Moncks Corner, SC. End time and checkout total not verified."
+      },
+      "price_review": {
+        "id": "dji-osmo-nano-64gb-us-bh",
+        "product": "DJI Osmo Nano · 64GB Standard Combo",
+        "seller_url": "https://www.bhphotovideo.com/c/product/1913591-REG/dji_cp_os_00000461_01_osmo_nano_standard_combo.html",
+        "recorded_price": 349,
+        "verified_price": 349,
+        "currency": "USD",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-13T04:46:34Z",
+        "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1913591-REG/dji_cp_os_00000461_01_osmo_nano_standard_combo.html",
+            "observed_at": "2026-12-13T04:46:34Z",
+            "result": "B&H shows the new 64GB Standard Combo, CP.OS.00000461.01, in stock at USD 349 with USD 389 crossed out on the same listing. No code or card required for that price. Free delivery shown to Moncks Corner, SC. End time and checkout total not verified."
+          }
+        ],
+        "limitations": [
+          "Seller comparison is not an independent prior price. No order placed."
+        ],
+        "seller_reference": {
+          "kind": "seller_displayed_compare",
+          "product_id": "dji-osmo-nano-64gb-us-bh",
+          "variant": "DJI Osmo Nano 64GB Standard Combo · CP.OS.00000461.01 · B&H #1913591",
+          "currency": "USD",
+          "source_url": "https://www.bhphotovideo.com/c/product/1913591-REG/dji_cp_os_00000461_01_osmo_nano_standard_combo.html",
+          "same_terms": true,
+          "unconditional": true,
+          "current_price": 349,
+          "reference_price": 389,
+          "current_checked_at": "2026-12-13T04:46:34Z",
+          "reference_observed_at": "2026-12-13T04:46:34Z",
+          "evidence": "B&H shows the new 64GB Standard Combo, CP.OS.00000461.01, in stock at USD 349 with USD 389 crossed out on the same listing. No code or card required for that price. Free delivery shown to Moncks Corner, SC. End time and checkout total not verified."
+        }
+      },
+      "latest_offer_check": {
+        "status": "purchase_ui_observed",
+        "observed_at": "2026-12-13T04:46:34Z",
+        "price": 349,
+        "currency": "USD",
+        "source_url": "https://www.bhphotovideo.com/c/product/1913591-REG/dji_cp_os_00000461_01_osmo_nano_standard_combo.html",
+        "evidence": "B&H shows the new 64GB Standard Combo, CP.OS.00000461.01, in stock at USD 349 with USD 389 crossed out on the same listing. No code or card required for that price. Free delivery shown to Moncks Corner, SC. End time and checkout total not verified."
+      },
+      "country_targeting": {
+        "countries": [
+          "US"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "physical",
+        "reviewed_at": "2026-12-13T04:46:34Z"
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [
+          "US"
+        ],
+        "status": "retailer_delivery_statement",
+        "delivery": "Free U.S. shipping shown to Moncks Corner, South Carolina. Delivery to South Korea, import fees and final taxes not verified.",
+        "activation": "DJI Mimo is used for activation. 64GB built-in storage, about 48GB usable per DJI.",
+        "payment": "Public sale price; no card or coupon required. No checkout performed.",
+        "tax": "Final checkout tax and total unverified.",
+        "returns": "B&H shows extended returns through February 1, 2027, subject to terms.",
+        "evidence_url": "https://www.bhphotovideo.com/c/product/1913591-REG/dji_cp_os_00000461_01_osmo_nano_standard_combo.html",
+        "checked_at": "2026-12-13"
+      },
+      "image": {
+        "path": "/assets/deals/dji-osmo-nano-64gb-us-bh.webp",
+        "alt": "DJI Osmo Nano camera attached to the Vision Dock, showing its screen and the camera lens.",
+        "kind": "official_product_photo",
+        "credit": "DJI Europe",
+        "credit_url": "https://www.mynewsdesk.com/uk/dji/images/osmo-nano-1-dot-png-3325958",
+        "source_page": "https://www.mynewsdesk.com/uk/dji/images/osmo-nano-1-dot-png-3325958",
+        "source_url": "https://mnd-assets.mynewsdesk.com/image/upload/c_fill,dpr_auto,f_auto,g_auto,q_auto:good,w_746/kto6dwh8gpyzlggyrq9j2d",
+        "rights_basis": "DJI Europe press asset labeled Media Use for credited editorial coverage.",
+        "processing": "Unmodified publisher-provided WebP preview.",
+        "source_sha256": "2d27716f1f472f71eab03dc8c29f6446982b4a44cf96c4b62f302e3c2f697455",
+        "sha256": "2d27716f1f472f71eab03dc8c29f6446982b4a44cf96c4b62f302e3c2f697455",
+        "width": 746,
+        "height": 746
+      }
     }
   ],
   "picks": [
@@ -12264,7 +12385,7 @@
     }
   },
   "stats": {
-    "feed": 68,
+    "feed": 69,
     "sources": 13
   }
 }
