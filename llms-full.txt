@@ -2016,5 +2016,13 @@ Recorded price: 2599 CNY. Seller price observation dated 2026-12-13T01:16:52Z.
 Delivery / activation countries with evidence: unverified.
 Discounts and historical-low claims are not established by this export.
 
+### DJI Mic Mini · 2 transmitters + charging case
+Seller: DJI China
+Product URL: https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861
+Product-link review: 2026-12-13T02:16:48Z (not a stock check)
+Recorded price: 399 CNY. Seller price observation dated 2026-12-13T02:16:48Z.
+Delivery / activation countries with evidence: unverified.
+Discounts and historical-low claims are not established by this export.
+
 18 held source records are omitted from this export; their purchase links are not verified.
 7 ended offers are omitted from this export.
