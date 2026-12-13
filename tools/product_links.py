@@ -34,6 +34,7 @@ DETAIL_ROUTES = {
     'appsumo.com': r'/products/[a-z0-9][a-z0-9-]+/?',
     'www.coupang.com': r'/vp/products/\d+/?',
     'www.stacksocial.com': r'/sales/[a-z0-9][a-z0-9-]+/?',
+    'trailsift.com': r'/buy/?',  # Official single-product TrailSift Pro order page.
     'store.dji.com': r'/(?:[a-z]{2}/)?product/[a-z0-9][a-z0-9-]+/?',
     'item.lenovo.com.cn': r'/product/\d+\.html',
     'www.ebgames.com.au': r'/product/[^/]+/\d+-[^/]+/?',

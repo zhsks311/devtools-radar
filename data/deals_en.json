@@ -8396,6 +8396,123 @@
         "width": 900,
         "height": 553
       }
+    },
+    {
+      "id": "trailsift-pro-launch-kr-stripe",
+      "region": "global",
+      "target": "en",
+      "category": "software",
+      "category_label": "Software",
+      "title_raw": "TrailSift Pro · launch license",
+      "product": "TrailSift Pro · launch license",
+      "store": "Itch Studio · Stripe",
+      "storefront_country": null,
+      "price": 17813,
+      "currency": "KRW",
+      "original_price": null,
+      "discount_pct": null,
+      "checked_date": "2026-12-13",
+      "published_at": null,
+      "expires_at": null,
+      "campaign_end_date": "2027-01-19",
+      "price_source": "retailer_product_page",
+      "price_variant": "TrailSift Pro · all own Macs · one-time · KRW Stripe estimate",
+      "shipping": "Digital license",
+      "briefing": [
+        "Public Stripe order summary at Itch Studio Limited identified TrailSift Pro and selected KRW: ₩17,813 due, tax shown ₩0 before entering any details; displayed rate includes a 4% conversion fee. Korean payment methods listed, payment not tested. Official seller advertises GBP 10 launch price through January 19, 2027, for one license covering the buyer’s own Macs."
+      ],
+      "source": {
+        "url": "https://trailsift.com/buy/",
+        "label": "TrailSift Pro launch pricing"
+      },
+      "disclosure": "Independent editorial listing; untracked seller link. No purchase or personal data submitted.",
+      "link": {
+        "url": "https://trailsift.com/buy/",
+        "tracked": false,
+        "label": "View official offer",
+        "label_kind": "retailer"
+      },
+      "link_review": {
+        "status": "verified_detail",
+        "checked_at": "2026-12-13T04:36:00Z",
+        "url": "https://trailsift.com/buy/",
+        "product_match": true,
+        "evidence": "Public Stripe order summary at Itch Studio Limited identified TrailSift Pro and selected KRW: ₩17,813 due, tax shown ₩0 before entering any details; displayed rate includes a 4% conversion fee. Korean payment methods listed, payment not tested. Official seller advertises GBP 10 launch price through January 19, 2027, for one license covering the buyer’s own Macs."
+      },
+      "price_review": {
+        "id": "trailsift-pro-launch-kr-stripe",
+        "product": "TrailSift Pro · launch license",
+        "seller_url": "https://trailsift.com/buy/",
+        "recorded_price": 17813,
+        "verified_price": 17813,
+        "currency": "KRW",
+        "price_status": "seller_page_display_confirmed",
+        "deal_status": "comparison_unverified",
+        "review_completed_at": "2026-12-13T04:36:00Z",
+        "evidence": [
+          {
+            "url": "https://buy.stripe.com/28E7sL4nY9tZ0LPbS497G01",
+            "observed_at": "2026-12-13T04:36:00Z",
+            "result": "Public Stripe order summary at Itch Studio Limited identified TrailSift Pro and selected KRW: ₩17,813 due, tax shown ₩0 before entering any details; displayed rate includes a 4% conversion fee. Korean payment methods listed, payment not tested. Official seller advertises GBP 10 launch price through January 19, 2027, for one license covering the buyer’s own Macs."
+          },
+          {
+            "url": "https://trailsift.com/buy/",
+            "observed_at": "2026-12-13T04:36:00Z",
+            "result": "Seller publishes GBP 10, USD 13 or EUR 11 as launch pricing through January 19, 2027. Its regular reference uses other currencies; no crossed-out KRW price was verified."
+          }
+        ],
+        "limitations": [
+          "Displayed estimate before any address or payment details. Tax and conversion can change; no checkout completed.",
+          "No independent price history or exact cutoff time verified."
+        ],
+        "billing": {
+          "type": "one_time",
+          "initial_total": 17813,
+          "currency": "KRW",
+          "checkout_verified": false
+        }
+      },
+      "latest_offer_check": {
+        "status": "seller_text_observed",
+        "observed_at": "2026-12-13T04:36:00Z",
+        "price": 17813,
+        "currency": "KRW",
+        "source_url": "https://buy.stripe.com/28E7sL4nY9tZ0LPbS497G01",
+        "evidence": "Public Stripe order summary at Itch Studio Limited identified TrailSift Pro and selected KRW: ₩17,813 due, tax shown ₩0 before entering any details; displayed rate includes a 4% conversion fee. Korean payment methods listed, payment not tested. Official seller advertises GBP 10 launch price through January 19, 2027, for one license covering the buyer’s own Macs."
+      },
+      "purchase_eligibility": {
+        "countries_confirmed": [],
+        "status": "activation_unverified",
+        "label": "Korean payment preview; purchase and activation not tested",
+        "delivery": "Digital license.",
+        "activation": "macOS 14 or later, Apple silicon or Intel. One license covers all of the buyer’s own Macs.",
+        "payment": "Stripe offered KRW and Korean payment options. No details entered or payment made.",
+        "tax": "Prepayment display: tax ₩0, total ₩17,813 including a 4% conversion fee. Actual charge can change.",
+        "returns": "Developer states a 14-day refund period.",
+        "evidence_url": "https://buy.stripe.com/28E7sL4nY9tZ0LPbS497G01",
+        "checked_at": "2026-12-13"
+      },
+      "image": {
+        "kind": "official_product_ui",
+        "path": "/assets/deals/trailsift-pro-launch-kr-stripe.webp",
+        "alt": "TrailSift overview on macOS showing the cleanup audit with demo data.",
+        "credit": "Itch Studio · TrailSift press kit",
+        "credit_url": "https://trailsift.com/press/",
+        "source_page": "https://trailsift.com/press/",
+        "source_url": "https://trailsift.com/press/screenshots/light/trailsift-1-overview-light.png",
+        "rights_basis": "The press kit expressly permits screenshots in coverage about TrailSift. Resized without cropping.",
+        "sha256": "07bd57e376449ebad3c48481869a5fc7a1c01275ead143b08fe5c1fa00ffbe24",
+        "width": 900,
+        "height": 563
+      },
+      "country_targeting": {
+        "countries": [
+          "KR"
+        ],
+        "basis": "reviewed_seller_audience",
+        "fulfilment": "digital",
+        "reviewed_at": "2026-12-13T04:36:00Z"
+      }
     }
   ],
   "picks": [
@@ -12147,7 +12264,7 @@
     }
   },
   "stats": {
-    "feed": 67,
+    "feed": 68,
     "sources": 13
   }
 }

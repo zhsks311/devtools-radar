@@ -4715,5 +4715,49 @@
       "conditions": "Mic Mini de première génération, pas le Mini 2. Deux émetteurs, un récepteur et un boîtier. Adaptateur Lightning non inclus. Prix barré du vendeur, fin non vérifiée.",
       "shipping_summary": "Pour la Chine continentale. Stock et frais selon l’adresse et livraison internationale non vérifiés."
     }
+  },
+  "trailsift-pro-launch-kr-stripe": {
+    "en": {
+      "product": "TrailSift Pro · launch license",
+      "summary": "A Mac utility for reviewing old backups, files left behind by removed apps, and other data before deciding what to delete.",
+      "purpose": "A Mac utility for reviewing old backups, files left behind by removed apps, and other data before deciding what to delete.",
+      "conditions": "One payment covers all of your own Macs. macOS 14+. Launch offer through January 19, 2027; exact cutoff not published.",
+      "shipping_summary": "Korean Stripe preview: ₩17,813 including a 4% currency conversion fee. No actual payment or final tax check."
+    },
+    "ko": {
+      "product": "TrailSift Pro · 맥 저장 공간 정리",
+      "summary": "오래된 백업이나 지운 앱이 남긴 파일을 찾아 보여주는 맥 앱이에요. 무엇을 지울지 먼저 확인하고 직접 고를 수 있어요.",
+      "purpose": "오래된 백업이나 지운 앱이 남긴 파일을 찾아 보여주는 맥 앱이에요. 무엇을 지울지 먼저 확인하고 직접 고를 수 있어요.",
+      "conditions": "한 번 결제하면 본인 맥 여러 대에서 쓸 수 있어요. macOS 14 이상. 출시가는 2027년 1월 19일까지이며 종료 시각은 미확인이에요.",
+      "shipping_summary": "한국 Stripe 결제 전 화면 기준 17,813원. 환전 수수료 4% 포함이며 실제 결제와 최종 세금은 미확인입니다."
+    },
+    "zh": {
+      "product": "TrailSift Pro · Mac 清理工具",
+      "summary": "检查旧备份和卸载应用留下的文件，先看清内容，再决定删什么。",
+      "purpose": "检查旧备份和卸载应用留下的文件，先看清内容，再决定删什么。",
+      "conditions": "一次付费，可用于本人所有 Mac；需要 macOS 14 或更新版本。首发价截至 2027 年 1 月 19 日，具体时间未知。",
+      "shipping_summary": "韩国 Stripe 预览为 17,813 韩元，含 4% 换汇费。未付款，最终税费未核实。"
+    },
+    "ja": {
+      "product": "TrailSift Pro · Macの整理ツール",
+      "summary": "古いバックアップや削除済みアプリの残りを確認してから、消すものを選べます。",
+      "purpose": "古いバックアップや削除済みアプリの残りを確認してから、消すものを選べます。",
+      "conditions": "買い切りで自分のMacすべてに利用可能。macOS 14以降。発売価格は2027年1月19日まで、締切時刻は未確認。",
+      "shipping_summary": "韓国Stripeの決済前表示は17,813ウォン、為替手数料4%込み。決済と最終税額は未確認です。"
+    },
+    "es": {
+      "product": "TrailSift Pro · limpia tu Mac",
+      "summary": "Revisa copias antiguas y archivos de apps desinstaladas antes de decidir qué borrar.",
+      "purpose": "Revisa copias antiguas y archivos de apps desinstaladas antes de decidir qué borrar.",
+      "conditions": "Pago único para todos tus Mac. Requiere macOS 14 o posterior. Precio de lanzamiento hasta el 19 de enero de 2027, sin hora confirmada.",
+      "shipping_summary": "Vista previa de Stripe en Corea: 17.813 KRW, incluida una comisión de cambio del 4%. Pago e impuestos finales sin verificar."
+    },
+    "fr": {
+      "product": "TrailSift Pro · nettoyage pour Mac",
+      "summary": "Repérez les anciennes sauvegardes et les fichiers laissés par des apps désinstallées avant de choisir quoi supprimer.",
+      "purpose": "Repérez les anciennes sauvegardes et les fichiers laissés par des apps désinstallées avant de choisir quoi supprimer.",
+      "conditions": "Achat unique pour tous vos Mac personnels, sous macOS 14 ou plus. Prix de lancement jusqu’au 19 janvier 2027, heure de fin non publiée.",
+      "shipping_summary": "Aperçu Stripe en Corée : 17 813 KRW, dont 4 % de frais de conversion. Paiement et taxes finales non vérifiés."
+    }
   }
 }
