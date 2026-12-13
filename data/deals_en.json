@@ -1869,14 +1869,14 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-07",
+      "checked_date": "2026-12-13",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
       "price_variant": "JBL Clip 5 · black · JBLCLIP5BLKAM · new standard box · B&H #1808901",
-      "shipping": "Free shipping was displayed for Atlanta, Georgia. Other addresses and international delivery were not tested.",
+      "shipping": "Free shipping was displayed for Moncks Corner, South Carolina. Other addresses and international delivery were not tested.",
       "briefing": [
-        "B&H item 1808901 / JBLCLIP5BLKAM identifies the black JBL Clip 5, UPC 050036400077. It displayed USD 49.95, crossed-out seller reference USD 79.95, in stock and free delivery to Atlanta, Georgia. No coupon was shown as required for this price. Taxes, South Korea shipping, checkout and the sale cutoff were not verified."
+        "B&H item 1808901 / JBLCLIP5BLKAM identifies the black JBL Clip 5, UPC 050036400077. It displayed USD 49.95, crossed-out seller reference USD 79.95, in stock and free delivery to Moncks Corner, South Carolina. No coupon was shown as required for this price. Taxes, South Korea shipping, checkout and the sale cutoff were not verified."
       ],
       "source": {
         "url": "https://www.bhphotovideo.com/c/product/1808901-REG/jbl_jblclip5blkam_clip_5_portable_waterproof.html",
@@ -1893,8 +1893,8 @@
         "status": "verified_detail",
         "url": "https://www.bhphotovideo.com/c/product/1808901-REG/jbl_jblclip5blkam_clip_5_portable_waterproof.html",
         "product_match": true,
-        "checked_at": "2026-12-07T22:46:00Z",
-        "evidence": "B&H item 1808901 / JBLCLIP5BLKAM identifies the black JBL Clip 5, UPC 050036400077. It displayed USD 49.95, crossed-out seller reference USD 79.95, in stock and free delivery to Atlanta, Georgia. No coupon was shown as required for this price. Taxes, South Korea shipping, checkout and the sale cutoff were not verified."
+        "checked_at": "2026-12-13T15:55:46Z",
+        "evidence": "B&H item 1808901 / JBLCLIP5BLKAM identifies the black JBL Clip 5, UPC 050036400077. It displayed USD 49.95, crossed-out seller reference USD 79.95, in stock and free delivery to Moncks Corner, South Carolina. No coupon was shown as required for this price. Taxes, South Korea shipping, checkout and the sale cutoff were not verified."
       },
       "price_review": {
         "id": "jbl-clip-5-black-us-bh",
@@ -1905,12 +1905,17 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-07T22:46:00Z",
+        "review_completed_at": "2026-12-13T15:55:46Z",
         "evidence": [
           {
             "url": "https://www.bhphotovideo.com/c/product/1808901-REG/jbl_jblclip5blkam_clip_5_portable_waterproof.html",
             "observed_at": "2026-12-07T22:46:00Z",
             "result": "B&H item 1808901 / JBLCLIP5BLKAM identifies the black JBL Clip 5, UPC 050036400077. It displayed USD 49.95, crossed-out seller reference USD 79.95, in stock and free delivery to Atlanta, Georgia. No coupon was shown as required for this price. Taxes, South Korea shipping, checkout and the sale cutoff were not verified."
+          },
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1808901-REG/jbl_jblclip5blkam_clip_5_portable_waterproof.html",
+            "observed_at": "2026-12-13T15:55:46Z",
+            "result": "B&H item 1808901 / JBLCLIP5BLKAM identifies the black JBL Clip 5, UPC 050036400077. It displayed USD 49.95, crossed-out seller reference USD 79.95, in stock and free delivery to Moncks Corner, South Carolina. No coupon was shown as required for this price. Taxes, South Korea shipping, checkout and the sale cutoff were not verified."
           }
         ],
         "limitations": [
@@ -1926,18 +1931,18 @@
           "unconditional": true,
           "current_price": 49.95,
           "reference_price": 79.95,
-          "current_checked_at": "2026-12-07T22:46:00Z",
-          "reference_observed_at": "2026-12-07T22:46:00Z",
-          "evidence": "B&H item 1808901 / JBLCLIP5BLKAM identifies the black JBL Clip 5, UPC 050036400077. It displayed USD 49.95, crossed-out seller reference USD 79.95, in stock and free delivery to Atlanta, Georgia. No coupon was shown as required for this price. Taxes, South Korea shipping, checkout and the sale cutoff were not verified."
+          "current_checked_at": "2026-12-13T15:55:46Z",
+          "reference_observed_at": "2026-12-13T15:55:46Z",
+          "evidence": "B&H item 1808901 / JBLCLIP5BLKAM identifies the black JBL Clip 5, UPC 050036400077. It displayed USD 49.95, crossed-out seller reference USD 79.95, in stock and free delivery to Moncks Corner, South Carolina. No coupon was shown as required for this price. Taxes, South Korea shipping, checkout and the sale cutoff were not verified."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-07T22:46:00Z",
+        "observed_at": "2026-12-13T15:55:46Z",
         "price": 49.95,
         "currency": "USD",
         "source_url": "https://www.bhphotovideo.com/c/product/1808901-REG/jbl_jblclip5blkam_clip_5_portable_waterproof.html",
-        "evidence": "B&H item 1808901 / JBLCLIP5BLKAM identifies the black JBL Clip 5, UPC 050036400077. It displayed USD 49.95, crossed-out seller reference USD 79.95, in stock and free delivery to Atlanta, Georgia. No coupon was shown as required for this price. Taxes, South Korea shipping, checkout and the sale cutoff were not verified."
+        "evidence": "B&H item 1808901 / JBLCLIP5BLKAM identifies the black JBL Clip 5, UPC 050036400077. It displayed USD 49.95, crossed-out seller reference USD 79.95, in stock and free delivery to Moncks Corner, South Carolina. No coupon was shown as required for this price. Taxes, South Korea shipping, checkout and the sale cutoff were not verified."
       },
       "country_targeting": {
         "countries": [
@@ -1945,20 +1950,20 @@
         ],
         "basis": "reviewed_seller_audience",
         "fulfilment": "physical",
-        "reviewed_at": "2026-12-07T22:46:00Z"
+        "reviewed_at": "2026-12-13T15:55:46Z"
       },
       "purchase_eligibility": {
         "countries_confirmed": [
           "US"
         ],
         "status": "retailer_delivery_statement",
-        "delivery": "Free shipping was displayed for Atlanta, Georgia. Other addresses and international delivery were not tested.",
+        "delivery": "Free shipping was displayed for Moncks Corner, South Carolina. Other addresses and international delivery were not tested.",
         "activation": "Physical Bluetooth speaker; no activation country restriction was asserted.",
         "payment": "Public sale price without a coupon. No checkout performed.",
         "tax": "Final checkout tax and total unverified.",
         "returns": "Retailer lists extended returns through February 1, 2027, subject to its terms.",
         "evidence_url": "https://www.bhphotovideo.com/c/product/1808901-REG/jbl_jblclip5blkam_clip_5_portable_waterproof.html",
-        "checked_at": "2026-12-07"
+        "checked_at": "2026-12-13"
       },
       "image": {
         "path": "/assets/deals/jbl-clip-5-black-commons.webp",
@@ -1976,7 +1981,7 @@
         "sha256": "f25f0fafe5b9495ffe4fa388908ce4cae4a514952fecfb7050cd20d8f214b2d2",
         "width": 596,
         "height": 920,
-        "checked_at": "2026-12-07T22:46:00Z"
+        "checked_at": "2026-12-13T15:55:46Z"
       }
     },
     {
