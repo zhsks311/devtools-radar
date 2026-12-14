@@ -256,6 +256,8 @@ function expireObservedPrices() {
     if (!Number.isFinite(observed) || Date.now() - observed > 24 * 60 * 60 * 1000) {
       node.dataset.priceState = 'historical';
       node.textContent = node.dataset.staleLabel;
+      // An option has its own timestamp; only the base status owns these article claims.
+      if (node.closest('.conditional-option')) continue;
       const card = node.closest('article');
       if (card) for (const claim of card.querySelectorAll('.current-savings, .current-shipping-summary')) claim.hidden = true;
     }

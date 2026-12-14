@@ -75,7 +75,7 @@ class SellerPriceReferenceTest(unittest.TestCase):
 const assert = require('node:assert/strict');
 const crossedOutRow = {hidden:false};
 const shippingRow = {hidden:false};
-const node = {dataset:{observedAt:'2026-11-23T09:30:00Z',staleLabel:'last checked',priceState:'observed'},closest(){return {querySelectorAll(q){assert.equal(q,'.current-savings, .current-shipping-summary');return [crossedOutRow,shippingRow]}}}};
+const node = {dataset:{observedAt:'2026-11-23T09:30:00Z',staleLabel:'last checked',priceState:'observed'},closest(selector){if(selector!=="article")return null;return {querySelectorAll(q){assert.equal(q,'.current-savings, .current-shipping-summary');return [crossedOutRow,shippingRow]}}}};
 globalThis.document = {querySelectorAll(){return [node]}};
 Date.now = () => Date.parse('2026-11-24T09:30:00Z');
 expireObservedPrices(); assert.equal(crossedOutRow.hidden,false); assert.equal(shippingRow.hidden,false);
