@@ -142,12 +142,12 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-12",
+      "checked_date": "2026-12-14",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
       "price_variant": "505453 · B&H #878340 · new standalone shotgun microphone",
-      "shipping": "B&H calculates shipping by address. Current shipping fees, tax and delivery to South Korea were not verified.",
+      "shipping": "B&H shows no shipping to South Korea. U.S. delivery fees and taxes depend on the address and were not rechecked.",
       "briefing": [
         "B&H lists the new Sennheiser 505453 / #878340 (Mic Only) in stock at USD 279, with a crossed-out USD 329 and USD 50 holiday savings. No coupon displayed. Calculate Shipping displayed; address-specific shipping, international delivery, tax, checkout and end time were not verified."
       ],
@@ -164,10 +164,10 @@
       },
       "link_review": {
         "status": "verified_detail",
-        "checked_at": "2026-12-12T08:06:42Z",
+        "checked_at": "2026-12-14T11:46:03Z",
         "url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
         "product_match": true,
-        "evidence": "B&H lists the new Sennheiser 505453 / #878340 (Mic Only) in stock at USD 279, with a crossed-out USD 329 and USD 50 holiday savings. No coupon displayed. Calculate Shipping displayed; address-specific shipping, international delivery, tax, checkout and end time were not verified."
+        "evidence": "B&H direct item #878340 / 505453, MKE 600 mic only, showed in stock at USD 279 with crossed-out USD 329 and a No shipping to South Korea notice. United States address-specific delivery, tax and cutoff were not rechecked."
       },
       "price_review": {
         "id": "sennheiser-mke-600-us-bh",
@@ -178,7 +178,7 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-12T08:06:42Z",
+        "review_completed_at": "2026-12-14T11:46:03Z",
         "evidence": [
           {
             "url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
@@ -194,6 +194,11 @@
             "url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
             "observed_at": "2026-12-10T02:07:08Z",
             "result": "B&H shows the exact new Sennheiser 505453 at USD 279, crossed-out USD 329, Holiday Savings USD 50, In Stock, Add to Cart and Free Delivery to Houston, Texas on its U.S. storefront. No code required for this displayed price. Destination-specific tax, international delivery, final checkout and offer cutoff unverified."
+          },
+          {
+            "url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
+            "observed_at": "2026-12-14T11:46:03Z",
+            "result": "B&H direct item #878340 / 505453, MKE 600 mic only, showed in stock at USD 279 with crossed-out USD 329 and a No shipping to South Korea notice. United States address-specific delivery, tax and cutoff were not rechecked."
           }
         ],
         "limitations": [
@@ -209,18 +214,18 @@
           "unconditional": true,
           "current_price": 279,
           "reference_price": 329,
-          "current_checked_at": "2026-12-12T08:06:42Z",
-          "reference_observed_at": "2026-12-12T08:06:42Z",
-          "evidence": "B&H lists the new Sennheiser 505453 / #878340 (Mic Only) in stock at USD 279, with a crossed-out USD 329 and USD 50 holiday savings. No coupon displayed. Calculate Shipping displayed; address-specific shipping, international delivery, tax, checkout and end time were not verified."
+          "current_checked_at": "2026-12-14T11:46:03Z",
+          "reference_observed_at": "2026-12-14T11:46:03Z",
+          "evidence": "B&H direct item #878340 / 505453, MKE 600 mic only, showed in stock at USD 279 with crossed-out USD 329 and a No shipping to South Korea notice. United States address-specific delivery, tax and cutoff were not rechecked."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-12T08:06:42Z",
+        "observed_at": "2026-12-14T11:46:03Z",
         "price": 279,
         "currency": "USD",
         "source_url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
-        "evidence": "B&H lists the new Sennheiser 505453 / #878340 (Mic Only) in stock at USD 279, with a crossed-out USD 329 and USD 50 holiday savings. No coupon displayed. Calculate Shipping displayed; address-specific shipping, international delivery, tax, checkout and end time were not verified."
+        "evidence": "B&H direct item #878340 / 505453, MKE 600 mic only, showed in stock at USD 279 with crossed-out USD 329 and a No shipping to South Korea notice. United States address-specific delivery, tax and cutoff were not rechecked."
       },
       "country_targeting": {
         "countries": [
@@ -235,13 +240,13 @@
           "US"
         ],
         "status": "retailer_delivery_statement",
-        "delivery": "Previously showed free delivery to Houston on December 10. Current rates, international delivery and address-specific eligibility were not verified.",
+        "delivery": "B&H shows no shipping to South Korea. U.S. delivery fees and taxes depend on the address and were not rechecked.",
         "activation": "Single directional XLR shotgun microphone. Runs on an AA battery or 48 V phantom power. Not the historic MKE 200 bundle.",
         "payment": "No coupon required for the advertised price. Checkout not tested.",
         "tax": "Final tax not tested.",
         "returns": "The retailer lists extended returns through February 1, 2027, subject to its policy.",
         "evidence_url": "https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html",
-        "checked_at": "2026-12-10"
+        "checked_at": "2026-12-14"
       },
       "image": {
         "kind": "official_product_photo",
@@ -664,11 +669,12 @@
         "label_kind": "retailer"
       },
       "link_review": {
-        "status": "verified_detail",
-        "checked_at": "2026-12-12T06:42:36Z",
+        "status": "held",
+        "checked_at": "2026-12-14T11:46:01Z",
         "url": "https://www.bhphotovideo.com/c/product/1835811-REG/logitech_960_001558_mx_brio_4k_webcam.html",
         "product_match": true,
-        "evidence": "B&H exact new manufacturer SKU 960-001558 shows USD 169.99, crossed-out USD 199.99, Holiday Savings USD 30, In Stock and Add to Cart. Free delivery shown to sample location Spokane, WA. No code or card needed for the displayed price. Actual tax, final checkout and offer cutoff not verified."
+        "evidence": "New black 960-001558, B&H #1835811, showed in stock at USD 199.99 without the old USD 169.99 offer or a crossed-out price. The separate USD 169.95 listing is used. B&H shows no shipping to South Korea. The time the old offer stopped is unknown; no checkout performed.",
+        "reason": "The exact product link still works, but it no longer offers the previously listed USD 169.99 promotion; hold it out of the active deal list."
       },
       "price_review": {
         "id": "logitech-mx-brio-black-us-bh",
@@ -677,7 +683,7 @@
         "recorded_price": 169.99,
         "verified_price": 169.99,
         "currency": "USD",
-        "price_status": "seller_page_display_confirmed",
+        "price_status": "historical_only",
         "deal_status": "comparison_unverified",
         "review_completed_at": "2026-12-12T06:42:36Z",
         "evidence": [
@@ -749,6 +755,13 @@
         "width": 840,
         "height": 840,
         "checked_at": "2026-12-09T15:06:59Z"
+      },
+      "availability_review": {
+        "status": "expired",
+        "basis": "seller_exact_variant_price_and_missing_previous_promotion",
+        "checked_at": "2026-12-14T11:46:01Z",
+        "source_url": "https://www.bhphotovideo.com/c/product/1835811-REG/logitech_960_001558_mx_brio_4k_webcam.html",
+        "notes": "New black 960-001558, B&H #1835811, showed in stock at USD 199.99 without the old USD 169.99 offer or a crossed-out price. The separate USD 169.95 listing is used. B&H shows no shipping to South Korea. The time the old offer stopped is unknown; no checkout performed."
       }
     },
     {
@@ -8141,7 +8154,7 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-12",
+      "checked_date": "2026-12-14",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
@@ -8165,8 +8178,8 @@
         "status": "verified_detail",
         "url": "https://www.bhphotovideo.com/c/product/1846367-REG/insta360_cinsabnb_link_2_4k_ai.html",
         "product_match": true,
-        "checked_at": "2026-12-12T22:36:26Z",
-        "evidence": "B&H shows the new black Link 2 CINSABNB, webcam only, in stock at USD 149.99 against its own USD 199.99 comparison. No code or card required for that price. Free shipping shown to Moncks Corner, SC. No exact end time or final checkout total verified. No order placed."
+        "checked_at": "2026-12-14T11:46:02Z",
+        "evidence": "B&H direct item #1846367, black Link 2 CINSABNB webcam only, showed in stock at USD 149.99 with seller comparison USD 199.99. Delivery, checkout and offer cutoff were not rechecked."
       },
       "price_review": {
         "id": "insta360-link-2-black-us-bh",
@@ -8177,12 +8190,17 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-12T22:36:26Z",
+        "review_completed_at": "2026-12-14T11:46:02Z",
         "evidence": [
           {
             "url": "https://www.bhphotovideo.com/c/product/1846367-REG/insta360_cinsabnb_link_2_4k_ai.html",
             "observed_at": "2026-12-12T22:36:26Z",
             "result": "B&H shows the new black Link 2 CINSABNB, webcam only, in stock at USD 149.99 against its own USD 199.99 comparison. No code or card required for that price. Free shipping shown to Moncks Corner, SC. No exact end time or final checkout total verified. No order placed."
+          },
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1846367-REG/insta360_cinsabnb_link_2_4k_ai.html",
+            "observed_at": "2026-12-14T11:46:02Z",
+            "result": "B&H direct item #1846367, black Link 2 CINSABNB webcam only, showed in stock at USD 149.99 with seller comparison USD 199.99. Delivery, checkout and offer cutoff were not rechecked."
           }
         ],
         "limitations": [
@@ -8198,18 +8216,18 @@
           "unconditional": true,
           "current_price": 149.99,
           "reference_price": 199.99,
-          "current_checked_at": "2026-12-12T22:36:26Z",
-          "reference_observed_at": "2026-12-12T22:36:26Z",
-          "evidence": "B&H shows the new black Link 2 CINSABNB, webcam only, in stock at USD 149.99 against its own USD 199.99 comparison. No code or card required for that price. Free shipping shown to Moncks Corner, SC. No exact end time or final checkout total verified. No order placed."
+          "current_checked_at": "2026-12-14T11:46:02Z",
+          "reference_observed_at": "2026-12-14T11:46:02Z",
+          "evidence": "B&H direct item #1846367, black Link 2 CINSABNB webcam only, showed in stock at USD 149.99 with seller comparison USD 199.99. Delivery, checkout and offer cutoff were not rechecked."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-12T22:36:26Z",
+        "observed_at": "2026-12-14T11:46:02Z",
         "price": 149.99,
         "currency": "USD",
         "source_url": "https://www.bhphotovideo.com/c/product/1846367-REG/insta360_cinsabnb_link_2_4k_ai.html",
-        "evidence": "B&H shows the new black Link 2 CINSABNB, webcam only, in stock at USD 149.99 against its own USD 199.99 comparison. No code or card required for that price. Free shipping shown to Moncks Corner, SC. No exact end time or final checkout total verified. No order placed."
+        "evidence": "B&H direct item #1846367, black Link 2 CINSABNB webcam only, showed in stock at USD 149.99 with seller comparison USD 199.99. Delivery, checkout and offer cutoff were not rechecked."
       },
       "country_targeting": {
         "countries": [

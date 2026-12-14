@@ -44,17 +44,23 @@ class EveryProductVisualTest(unittest.TestCase):
    self.assertIn('/assets/deals/queens-domain-press.webp',page)
   self.assertIn('한국어는 지원하지 않아요',site_i18n.catalogue('ko',[d],loc))
 
- def test_logitech_mx_brio_black_offer_excludes_business_version(self):
+ def test_logitech_mx_brio_expired_offer_stays_out_of_all_active_catalogs(self):
   from tools.product_links import direct_product_url
   d=next(x for x in json.loads(Path('data/deals_en.json').read_text())['feed'] if x['id']=='logitech-mx-brio-black-us-bh')
-  self.assertTrue(publishable_link(d))
-  self.assertEqual((d['price'],d['price_review']['seller_reference']['reference_price']),(169.99,199.99))
+  self.assertFalse(publishable_link(d))
+  self.assertIn('960_001558',d['link']['url'])
+  self.assertTrue(direct_product_url(d['link']['url']))
   self.assertFalse(direct_product_url(d['link']['url']+'/accessories'))
+  self.assertEqual(d['price_review']['price_status'],'historical_only')
+  self.assertEqual((d['price'],d['price_review']['seller_reference']['reference_price']),(169.99,199.99))
   loc=json.loads(Path('data/deal_localizations.json').read_text())
   for lang in site_i18n.LANGS:
-   card=site_i18n.catalogue(lang,[d],loc)
-   self.assertIn(d['image']['path'],card)
-   self.assertIn(d['link']['url'],card)
+   page=site_i18n.catalogue(lang,[d],loc)
+   self.assertIn(d['image']['path'],page)
+   card=page.split(f'id="product-{d["id"]}"',1)[1].split('</article>',1)[0]
+   self.assertIn('data-offer-expired="true"',card)
+   self.assertNotIn(d['link']['url'],card)
+   self.assertNotIn('169.99',card)
 
  def test_sennheiser_two_person_offer_uses_matching_product_and_reference(self):
   from tools.product_links import direct_product_url
