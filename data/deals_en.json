@@ -897,7 +897,7 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-12",
+      "checked_date": "2026-12-14",
       "published_at": null,
       "expires_at": null,
       "campaign_end_date": "2026-12-31",
@@ -922,10 +922,10 @@
       },
       "link_review": {
         "status": "verified_detail",
-        "checked_at": "2026-12-12T19:16:54Z",
+        "checked_at": "2026-12-14T00:46:12Z",
         "url": "https://launchultra.app/ko/#pricing",
         "product_match": true,
-        "evidence": "Official pricing displays USD 5 for two Macs, with 1.x updates, through December 31, 2026. In the public Paddle order summary South Korea was selected and the displayed total was USD 5.00 including VAT. No email or payment information entered and no purchase made. The advertised USD 10 is the post-launch price, not verified price history."
+        "evidence": "LaunchUltra lists USD 5 through December 31, 2026 for a one-time, two-Mac license including 1.x updates. Paddle showed South Korea selected, one license, USD 9.09 subtotal, USD 4.55 discount, USD 0.46 VAT and USD 5.00 due including VAT. No personal or payment details entered and no payment submitted. The USD 10 post-launch amount is not verified past pricing."
       },
       "price_review": {
         "id": "launchultra-launch-kr-paddle",
@@ -936,7 +936,7 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-12T19:16:54Z",
+        "review_completed_at": "2026-12-14T00:46:12Z",
         "evidence": [
           {
             "url": "https://launchultra.app/ko/#pricing",
@@ -957,6 +957,11 @@
             "url": "https://launchultra.app/#pricing",
             "observed_at": "2026-12-12T19:16:54Z",
             "result": "Official pricing displays USD 5 for two Macs, with 1.x updates, through December 31, 2026. In the public Paddle order summary South Korea was selected and the displayed total was USD 5.00 including VAT. No email or payment information entered and no purchase made. The advertised USD 10 is the post-launch price, not verified price history."
+          },
+          {
+            "url": "https://launchultra.app/#pricing",
+            "observed_at": "2026-12-14T00:46:12Z",
+            "result": "LaunchUltra lists USD 5 through December 31, 2026 for a one-time, two-Mac license including 1.x updates. Paddle showed South Korea selected, one license, USD 9.09 subtotal, USD 4.55 discount, USD 0.46 VAT and USD 5.00 due including VAT. No personal or payment details entered and no payment submitted. The USD 10 post-launch amount is not verified past pricing."
           }
         ],
         "limitations": [
@@ -972,11 +977,11 @@
       },
       "latest_offer_check": {
         "status": "seller_text_observed",
-        "observed_at": "2026-12-12T19:16:54Z",
+        "observed_at": "2026-12-14T00:46:12Z",
         "price": 5,
         "currency": "USD",
         "source_url": "https://launchultra.app/#pricing",
-        "evidence": "Official pricing displays USD 5 for two Macs, with 1.x updates, through December 31, 2026. In the public Paddle order summary South Korea was selected and the displayed total was USD 5.00 including VAT. No email or payment information entered and no purchase made. The advertised USD 10 is the post-launch price, not verified price history."
+        "evidence": "LaunchUltra lists USD 5 through December 31, 2026 for a one-time, two-Mac license including 1.x updates. Paddle showed South Korea selected, one license, USD 9.09 subtotal, USD 4.55 discount, USD 0.46 VAT and USD 5.00 due including VAT. No personal or payment details entered and no payment submitted. The USD 10 post-launch amount is not verified past pricing."
       },
       "purchase_eligibility": {
         "countries_confirmed": [
@@ -989,7 +994,7 @@
         "tax": "Korea: USD 5.00 including VAT was displayed. Actual charge and card conversion fees were not tested.",
         "returns": "Seller advertises a 30-day money-back guarantee. See their refund policy.",
         "evidence_url": "https://launchultra.app/ko/#pricing",
-        "checked_at": "2026-12-12"
+        "checked_at": "2026-12-14"
       },
       "image": {
         "kind": "official_product_ui",
