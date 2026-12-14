@@ -121,3 +121,50 @@ def write_osmo_guide(output, *, has_catalog_card):
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(osmo_cn_guide(has_catalog_card=has_catalog_card), encoding='utf-8')
     return OSMO_PATH
+
+JETBRAINS_CN_PATH = '/guides/zh/jetbrains-double-12-2026/'
+JETBRAINS_CN_LABEL = 'JetBrains 中国大陆双十二：个人年订阅优惠'
+JETBRAINS_CN_SOURCE = 'https://blog.jetbrains.com/zh-hans/blog/2026/11/25/1212promo/'
+JETBRAINS_CN_STORE = 'https://www.jetbrains.com.cn/store/?billing=yearly&section=personal'
+JETBRAINS_CN_PLANS = (
+    ('IntelliJ IDEA Ultimate', 'II', '825', '1,650', 'Java 和 Kotlin 开发，尤其是用到 Spring 等框架时。'),
+    ('PyCharm Pro', 'PC', '445', '890', '需要完整 Python IDE 的开发者。此价格来自大陆双十二活动，不是另一场募捐优惠。'),
+    ('All Products Pack', 'ALL', '1,250', '2,500', '同时需要多款 JetBrains IDE 时再考虑；只用 IntelliJ 或 PyCharm 不必买套包。'),
+)
+
+
+def write_jetbrains_cn_guide(output):
+    title = 'JetBrains 中国大陆双十二：IntelliJ IDEA Ultimate 年费 825 元'
+    desc = 'JetBrains 2026 年中国大陆双十二延期至 12 月 31 日。比较 IntelliJ IDEA Ultimate、PyCharm Pro 和 All Products Pack 的个人年订阅标价与购买条件。'
+    plans = ''.join(
+        f'<li><h3>{e(name)}</h3><p><strong>¥{sale} / 年</strong>（官方商城对照价 ¥{base}）</p>'
+        f'<p>{e(use)}</p><a href="https://www.jetbrains.com.cn/shop/buy?item=P:N:{sku}:Y" '
+        f'rel="noopener nofollow">官网购买：{e(name)} 个人年订阅</a></li>'
+        for name, sku, sale, base, use in JETBRAINS_CN_PLANS
+    )
+    page = f'''<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title} | DevTeardown</title><meta name="description" content="{desc}">
+<link rel="canonical" href="https://devteardown.com{JETBRAINS_CN_PATH}">
+<style>
+body{{margin:0;background:#fafafa;color:#17202a;font:17px/1.7 system-ui,sans-serif}}
+main,header{{max-width:680px;margin:auto;padding:14px 20px}}
+h1{{font-size:clamp(26px,5vw,38px);line-height:1.25}}
+a{{color:#075caf;text-underline-offset:3px;overflow-wrap:anywhere}}ul{{padding:0;list-style:none}}
+li{{padding:12px 16px;margin:12px 0;border:1px solid #c6d4e0;border-radius:8px;background:white}}
+li h3,li p{{margin:.35em 0}}
+</style></head><body><header><a href="/zh/">DevTeardown · 中文优惠</a></header>
+<main><h1>{title}</h1>
+<p>JetBrains 把这场活动延长至 <time datetime="2026-12-31">2026 年 12 月 31 日</time>，未公布具体截止时刻。仅限中国大陆个人开发者的年度许可证，新购和续费都可参加，企业或组织订阅不适用。</p>
+<h2>按开发需求选套餐</h2><p>以下是 <time datetime="2026-12-14">2026 年 12 月 14 日</time>中国大陆官方商城的个人年订阅标价，不是结算实付金额。</p>
+<ul>{plans}</ul>
+<h2>下单前确认</h2>
+<p>一年或两年可自助购买。三年加赠一年仅限同一产品、同一订单，须向 JetBrains 销售询价。活动不能叠加已有续费或其他优惠。新购授权从付款当天开始，不支持自行延后开始日期。</p>
+<p>IntelliJ IDEA Ultimate 购买链接打开后，商店先要求提供许可证邮箱或现有订阅编号。本站没有提交资料或下单，也未核实税费、续费金额或最终付款价。链接无本站返佣追踪。</p>
+<p><a href="{e(JETBRAINS_CN_SOURCE)}">JetBrains 活动规则</a> · <a href="{e(JETBRAINS_CN_STORE)}">中国大陆官方商城 · 个人年订阅</a></p>
+</main></body></html>'''
+    target = Path(output) / JETBRAINS_CN_PATH.strip('/') / 'index.html'
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(page, encoding='utf-8')
+    return JETBRAINS_CN_PATH
