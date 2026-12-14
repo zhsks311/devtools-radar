@@ -8489,11 +8489,11 @@
       "product": "TrailSift Pro · launch license",
       "store": "Itch Studio · Stripe",
       "storefront_country": null,
-      "price": 17813,
+      "price": 17739,
       "currency": "KRW",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-13",
+      "checked_date": "2026-12-14",
       "published_at": null,
       "expires_at": null,
       "campaign_end_date": "2027-01-19",
@@ -8501,7 +8501,7 @@
       "price_variant": "TrailSift Pro · all own Macs · one-time · KRW Stripe estimate",
       "shipping": "Digital license",
       "briefing": [
-        "Public Stripe order summary at Itch Studio Limited identified TrailSift Pro and selected KRW: ₩17,813 due, tax shown ₩0 before entering any details; displayed rate includes a 4% conversion fee. Korean payment methods listed, payment not tested. Official seller advertises GBP 10 launch price through January 19, 2027, for one license covering the buyer’s own Macs."
+        "Public Stripe order summary at Itch Studio Limited identified TrailSift Pro and selected KRW: ₩17,739 due, tax shown ₩0 before entering any details; displayed rate includes a 4% conversion fee. Korean payment methods listed, payment not tested. Official seller advertises GBP 10 launch price through January 19, 2027, for one license covering the buyer’s own Macs."
       ],
       "source": {
         "url": "https://trailsift.com/buy/",
@@ -8516,30 +8516,30 @@
       },
       "link_review": {
         "status": "verified_detail",
-        "checked_at": "2026-12-13T04:36:00Z",
+        "checked_at": "2026-12-14T04:26:16Z",
         "url": "https://trailsift.com/buy/",
         "product_match": true,
-        "evidence": "Public Stripe order summary at Itch Studio Limited identified TrailSift Pro and selected KRW: ₩17,813 due, tax shown ₩0 before entering any details; displayed rate includes a 4% conversion fee. Korean payment methods listed, payment not tested. Official seller advertises GBP 10 launch price through January 19, 2027, for one license covering the buyer’s own Macs."
+        "evidence": "Public Stripe order summary at Itch Studio Limited identified TrailSift Pro and selected KRW: ₩17,739 due, tax shown ₩0 before entering any details; displayed rate includes a 4% conversion fee. Korean payment methods listed, payment not tested. Official seller advertises GBP 10 launch price through January 19, 2027, for one license covering the buyer’s own Macs."
       },
       "price_review": {
         "id": "trailsift-pro-launch-kr-stripe",
         "product": "TrailSift Pro · launch license",
         "seller_url": "https://trailsift.com/buy/",
-        "recorded_price": 17813,
-        "verified_price": 17813,
+        "recorded_price": 17739,
+        "verified_price": 17739,
         "currency": "KRW",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-13T04:36:00Z",
+        "review_completed_at": "2026-12-14T04:26:16Z",
         "evidence": [
           {
             "url": "https://buy.stripe.com/28E7sL4nY9tZ0LPbS497G01",
-            "observed_at": "2026-12-13T04:36:00Z",
-            "result": "Public Stripe order summary at Itch Studio Limited identified TrailSift Pro and selected KRW: ₩17,813 due, tax shown ₩0 before entering any details; displayed rate includes a 4% conversion fee. Korean payment methods listed, payment not tested. Official seller advertises GBP 10 launch price through January 19, 2027, for one license covering the buyer’s own Macs."
+            "observed_at": "2026-12-14T04:26:16Z",
+            "result": "Public Stripe order summary at Itch Studio Limited identified TrailSift Pro and selected KRW: ₩17,739 due, tax shown ₩0 before entering any details; displayed rate includes a 4% conversion fee. Korean payment methods listed, payment not tested. Official seller advertises GBP 10 launch price through January 19, 2027, for one license covering the buyer’s own Macs."
           },
           {
             "url": "https://trailsift.com/buy/",
-            "observed_at": "2026-12-13T04:36:00Z",
+            "observed_at": "2026-12-14T04:26:16Z",
             "result": "Seller publishes GBP 10, USD 13 or EUR 11 as launch pricing through January 19, 2027. Its regular reference uses other currencies; no crossed-out KRW price was verified."
           }
         ],
@@ -8549,18 +8549,18 @@
         ],
         "billing": {
           "type": "one_time",
-          "initial_total": 17813,
+          "initial_total": 17739,
           "currency": "KRW",
           "checkout_verified": false
         }
       },
       "latest_offer_check": {
         "status": "seller_text_observed",
-        "observed_at": "2026-12-13T04:36:00Z",
-        "price": 17813,
+        "observed_at": "2026-12-14T04:26:16Z",
+        "price": 17739,
         "currency": "KRW",
         "source_url": "https://buy.stripe.com/28E7sL4nY9tZ0LPbS497G01",
-        "evidence": "Public Stripe order summary at Itch Studio Limited identified TrailSift Pro and selected KRW: ₩17,813 due, tax shown ₩0 before entering any details; displayed rate includes a 4% conversion fee. Korean payment methods listed, payment not tested. Official seller advertises GBP 10 launch price through January 19, 2027, for one license covering the buyer’s own Macs."
+        "evidence": "Public Stripe order summary at Itch Studio Limited identified TrailSift Pro and selected KRW: ₩17,739 due, tax shown ₩0 before entering any details; displayed rate includes a 4% conversion fee. Korean payment methods listed, payment not tested. Official seller advertises GBP 10 launch price through January 19, 2027, for one license covering the buyer’s own Macs."
       },
       "purchase_eligibility": {
         "countries_confirmed": [],
@@ -8569,10 +8569,10 @@
         "delivery": "Digital license.",
         "activation": "macOS 14 or later, Apple silicon or Intel. One license covers all of the buyer’s own Macs.",
         "payment": "Stripe offered KRW and Korean payment options. No details entered or payment made.",
-        "tax": "Prepayment display: tax ₩0, total ₩17,813 including a 4% conversion fee. Actual charge can change.",
+        "tax": "Prepayment display: tax ₩0, total ₩17,739 including a 4% conversion fee. Actual charge can change.",
         "returns": "Developer states a 14-day refund period.",
         "evidence_url": "https://buy.stripe.com/28E7sL4nY9tZ0LPbS497G01",
-        "checked_at": "2026-12-13"
+        "checked_at": "2026-12-14"
       },
       "image": {
         "kind": "official_product_ui",
@@ -8593,7 +8593,7 @@
         ],
         "basis": "reviewed_seller_audience",
         "fulfilment": "digital",
-        "reviewed_at": "2026-12-13T04:36:00Z"
+        "reviewed_at": "2026-12-14T04:26:16Z"
       }
     },
     {
