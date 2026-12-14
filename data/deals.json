@@ -1271,7 +1271,7 @@
       "currency": "KRW",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-13",
+      "checked_date": "2026-12-14",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
@@ -1293,10 +1293,10 @@
       },
       "link_review": {
         "status": "verified_detail",
-        "checked_at": "2026-12-13T13:25:50Z",
+        "checked_at": "2026-12-14T10:55:48Z",
         "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
         "product_match": true,
-        "evidence": "Compuzone #520160 shows KRW 79,000 for one Korean-market C920 PRO HD, retailer comparison KRW 139,000, free vendor-direct delivery, and a Buy button. The lower hidden number is excluded. No precise stock, destination-specific charges, final checkout or expiry verified."
+        "evidence": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 both as the visible sale price and one-unit total. Its crossed-out seller reference is KRW 139,000. The direct detail shows standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or offer cutoff verified."
       },
       "price_review": {
         "id": "logitech-c920-pro-hd-kr-compuzone",
@@ -1307,7 +1307,7 @@
         "currency": "KRW",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-13T13:25:50Z",
+        "review_completed_at": "2026-12-14T10:55:48Z",
         "evidence": [
           {
             "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
@@ -1323,6 +1323,11 @@
             "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
             "observed_at": "2026-12-07T11:26:56Z",
             "result": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 in the visible sale price and one-unit total, with crossed-out seller comparison KRW 139,000, standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or end date verified."
+          },
+          {
+            "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
+            "observed_at": "2026-12-14T10:55:48Z",
+            "result": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 both as the visible sale price and one-unit total. Its crossed-out seller reference is KRW 139,000. The direct detail shows standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or offer cutoff verified."
           }
         ],
         "limitations": [
@@ -1338,18 +1343,18 @@
           "unconditional": true,
           "current_price": 79000,
           "reference_price": 139000,
-          "current_checked_at": "2026-12-13T13:25:50Z",
-          "reference_observed_at": "2026-12-13T13:25:50Z",
-          "evidence": "Compuzone #520160 shows KRW 79,000 for one Korean-market C920 PRO HD, retailer comparison KRW 139,000, free vendor-direct delivery, and a Buy button. The lower hidden number is excluded. No precise stock, destination-specific charges, final checkout or expiry verified."
+          "current_checked_at": "2026-12-14T10:55:48Z",
+          "reference_observed_at": "2026-12-14T10:55:48Z",
+          "evidence": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 both as the visible sale price and one-unit total. Its crossed-out seller reference is KRW 139,000. The direct detail shows standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or offer cutoff verified."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-13T13:25:50Z",
+        "observed_at": "2026-12-14T10:55:48Z",
         "price": 79000,
         "currency": "KRW",
         "source_url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
-        "evidence": "Compuzone #520160 shows KRW 79,000 for one Korean-market C920 PRO HD, retailer comparison KRW 139,000, free vendor-direct delivery, and a Buy button. The lower hidden number is excluded. No precise stock, destination-specific charges, final checkout or expiry verified."
+        "evidence": "Compuzone item 520160 shows one Korean-market C920 PRO HD at KRW 79,000 both as the visible sale price and one-unit total. Its crossed-out seller reference is KRW 139,000. The direct detail shows standard free domestic shipping and an available Buy button. No order, precise inventory, address-specific total or offer cutoff verified."
       },
       "country_targeting": {
         "countries": [
@@ -1370,7 +1375,7 @@
         "tax": "Final checkout total not tested.",
         "returns": "Retailer lists returns within 7 days of receipt, subject to its condition and return shipping policy.",
         "evidence_url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160",
-        "checked_at": "2026-12-13"
+        "checked_at": "2026-12-14"
       },
       "image": {
         "path": "/assets/deals/logitech-c920-commons.webp",

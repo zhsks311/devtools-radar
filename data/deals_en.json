@@ -1891,7 +1891,7 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-13",
+      "checked_date": "2026-12-14",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
@@ -1915,8 +1915,8 @@
         "status": "verified_detail",
         "url": "https://www.bhphotovideo.com/c/product/1808901-REG/jbl_jblclip5blkam_clip_5_portable_waterproof.html",
         "product_match": true,
-        "checked_at": "2026-12-13T15:55:46Z",
-        "evidence": "B&H item 1808901 / JBLCLIP5BLKAM identifies the black JBL Clip 5, UPC 050036400077. It displayed USD 49.95, crossed-out seller reference USD 79.95, in stock and free delivery to Moncks Corner, South Carolina. No coupon was shown as required for this price. Taxes, South Korea shipping, checkout and the sale cutoff were not verified."
+        "checked_at": "2026-12-14T10:55:54Z",
+        "evidence": "B&H direct product 1808901 / JBLCLIP5BLKAM again shows black in stock at USD 49.95, with seller comparison USD 79.95. No promo code was shown as required. Delivery, tax and offer cutoff were not rechecked."
       },
       "price_review": {
         "id": "jbl-clip-5-black-us-bh",
@@ -1927,7 +1927,7 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-13T15:55:46Z",
+        "review_completed_at": "2026-12-14T10:55:54Z",
         "evidence": [
           {
             "url": "https://www.bhphotovideo.com/c/product/1808901-REG/jbl_jblclip5blkam_clip_5_portable_waterproof.html",
@@ -1938,6 +1938,11 @@
             "url": "https://www.bhphotovideo.com/c/product/1808901-REG/jbl_jblclip5blkam_clip_5_portable_waterproof.html",
             "observed_at": "2026-12-13T15:55:46Z",
             "result": "B&H item 1808901 / JBLCLIP5BLKAM identifies the black JBL Clip 5, UPC 050036400077. It displayed USD 49.95, crossed-out seller reference USD 79.95, in stock and free delivery to Moncks Corner, South Carolina. No coupon was shown as required for this price. Taxes, South Korea shipping, checkout and the sale cutoff were not verified."
+          },
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1808901-REG/jbl_jblclip5blkam_clip_5_portable_waterproof.html",
+            "observed_at": "2026-12-14T10:55:54Z",
+            "result": "B&H direct product 1808901 / JBLCLIP5BLKAM again shows black in stock at USD 49.95, with seller comparison USD 79.95. No promo code was shown as required. Delivery, tax and offer cutoff were not rechecked."
           }
         ],
         "limitations": [
@@ -1953,18 +1958,18 @@
           "unconditional": true,
           "current_price": 49.95,
           "reference_price": 79.95,
-          "current_checked_at": "2026-12-13T15:55:46Z",
-          "reference_observed_at": "2026-12-13T15:55:46Z",
-          "evidence": "B&H item 1808901 / JBLCLIP5BLKAM identifies the black JBL Clip 5, UPC 050036400077. It displayed USD 49.95, crossed-out seller reference USD 79.95, in stock and free delivery to Moncks Corner, South Carolina. No coupon was shown as required for this price. Taxes, South Korea shipping, checkout and the sale cutoff were not verified."
+          "current_checked_at": "2026-12-14T10:55:54Z",
+          "reference_observed_at": "2026-12-14T10:55:54Z",
+          "evidence": "B&H direct product 1808901 / JBLCLIP5BLKAM again shows black in stock at USD 49.95, with seller comparison USD 79.95. No promo code was shown as required. Delivery, tax and offer cutoff were not rechecked."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-13T15:55:46Z",
+        "observed_at": "2026-12-14T10:55:54Z",
         "price": 49.95,
         "currency": "USD",
         "source_url": "https://www.bhphotovideo.com/c/product/1808901-REG/jbl_jblclip5blkam_clip_5_portable_waterproof.html",
-        "evidence": "B&H item 1808901 / JBLCLIP5BLKAM identifies the black JBL Clip 5, UPC 050036400077. It displayed USD 49.95, crossed-out seller reference USD 79.95, in stock and free delivery to Moncks Corner, South Carolina. No coupon was shown as required for this price. Taxes, South Korea shipping, checkout and the sale cutoff were not verified."
+        "evidence": "B&H direct product 1808901 / JBLCLIP5BLKAM again shows black in stock at USD 49.95, with seller comparison USD 79.95. No promo code was shown as required. Delivery, tax and offer cutoff were not rechecked."
       },
       "country_targeting": {
         "countries": [
@@ -8756,7 +8761,7 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-13",
+      "checked_date": "2026-12-14",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
@@ -8780,8 +8785,8 @@
         "status": "verified_detail",
         "url": "https://www.bhphotovideo.com/c/product/1858480-REG/dji_cp_rn_00000433_01_mic_mini_2_person_compact.html",
         "product_match": true,
-        "checked_at": "2026-12-13T15:35:37Z",
-        "evidence": "B&H lists the original two-transmitter Mic Mini kit CP.RN.00000433.01 in stock at USD 79, with USD 99 crossed out and free delivery to Moncks Corner, SC. Price displayed without a code or card. Final tax, checkout and end date not verified."
+        "checked_at": "2026-12-14T10:55:53Z",
+        "evidence": "B&H direct product 1858480 / CP.RN.00000433.01 again shows the original two-person kit in stock at USD 79, with seller comparison USD 99. No promo code was shown as required. Delivery, final tax and offer cutoff were not rechecked."
       },
       "price_review": {
         "id": "dji-mic-mini-2tx-us-bh",
@@ -8792,12 +8797,17 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-13T15:35:37Z",
+        "review_completed_at": "2026-12-14T10:55:53Z",
         "evidence": [
           {
             "url": "https://www.bhphotovideo.com/c/product/1858480-REG/dji_cp_rn_00000433_01_mic_mini_2_person_compact.html",
             "observed_at": "2026-12-13T15:35:37Z",
             "result": "B&H lists the original two-transmitter Mic Mini kit CP.RN.00000433.01 in stock at USD 79, with USD 99 crossed out and free delivery to Moncks Corner, SC. Price displayed without a code or card. Final tax, checkout and end date not verified."
+          },
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1858480-REG/dji_cp_rn_00000433_01_mic_mini_2_person_compact.html",
+            "observed_at": "2026-12-14T10:55:53Z",
+            "result": "B&H direct product 1858480 / CP.RN.00000433.01 again shows the original two-person kit in stock at USD 79, with seller comparison USD 99. No promo code was shown as required. Delivery, final tax and offer cutoff were not rechecked."
           }
         ],
         "limitations": [
@@ -8813,18 +8823,18 @@
           "unconditional": true,
           "current_price": 79,
           "reference_price": 99,
-          "current_checked_at": "2026-12-13T15:35:37Z",
-          "reference_observed_at": "2026-12-13T15:35:37Z",
-          "evidence": "B&H lists the original two-transmitter Mic Mini kit CP.RN.00000433.01 in stock at USD 79, with USD 99 crossed out and free delivery to Moncks Corner, SC. Price displayed without a code or card. Final tax, checkout and end date not verified."
+          "current_checked_at": "2026-12-14T10:55:53Z",
+          "reference_observed_at": "2026-12-14T10:55:53Z",
+          "evidence": "B&H direct product 1858480 / CP.RN.00000433.01 again shows the original two-person kit in stock at USD 79, with seller comparison USD 99. No promo code was shown as required. Delivery, final tax and offer cutoff were not rechecked."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-13T15:35:37Z",
+        "observed_at": "2026-12-14T10:55:53Z",
         "price": 79,
         "currency": "USD",
         "source_url": "https://www.bhphotovideo.com/c/product/1858480-REG/dji_cp_rn_00000433_01_mic_mini_2_person_compact.html",
-        "evidence": "B&H lists the original two-transmitter Mic Mini kit CP.RN.00000433.01 in stock at USD 79, with USD 99 crossed out and free delivery to Moncks Corner, SC. Price displayed without a code or card. Final tax, checkout and end date not verified."
+        "evidence": "B&H direct product 1858480 / CP.RN.00000433.01 again shows the original two-person kit in stock at USD 79, with seller comparison USD 99. No promo code was shown as required. Delivery, final tax and offer cutoff were not rechecked."
       },
       "country_targeting": {
         "countries": [
