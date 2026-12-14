@@ -8225,14 +8225,14 @@
       "currency": "CNY",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-13",
+      "checked_date": "2026-12-14",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
       "price_variant": "Osmo 360 Standard Combo · DJI China variant 194091",
       "shipping": "DJI China storefront, for mainland China. Check stock, delivery and fees for your address; no cross-border delivery verified.",
       "briefing": [
-        "DJI China shows the Standard Combo (selected variant 194091) at CNY 2,599 with CNY 2,999 crossed out. The page marks the offer InStock and shows Add to Cart and Buy Now. Address-specific stock, delivery and final total were not tested."
+        "DJI China shows Osmo 360 Standard Combo, selected variant 194091, at CNY 2,599 with CNY 2,999 as the seller comparison. Limit three per buyer; address-specific stock, shipping and total were not checked."
       ],
       "source": {
         "url": "https://store.dji.com/cn/product/osmo-360-standard-combo?set_region=CN&vid=194091",
@@ -8249,8 +8249,8 @@
         "status": "verified_detail",
         "url": "https://store.dji.com/cn/product/osmo-360-standard-combo?set_region=CN&vid=194091",
         "product_match": true,
-        "checked_at": "2026-12-13T01:16:52Z",
-        "evidence": "DJI China shows the Standard Combo (selected variant 194091) at CNY 2,599 with CNY 2,999 crossed out. The page marks the offer InStock and shows Add to Cart and Buy Now. Address-specific stock, delivery and final total were not tested."
+        "checked_at": "2026-12-14T01:16:08Z",
+        "evidence": "DJI China shows Osmo 360 Standard Combo, selected variant 194091, at CNY 2,599 with CNY 2,999 as the seller comparison. Limit three per buyer; address-specific stock, shipping and total were not checked."
       },
       "price_review": {
         "id": "dji-osmo-360-standard-cn",
@@ -8261,12 +8261,17 @@
         "currency": "CNY",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-13T01:16:52Z",
+        "review_completed_at": "2026-12-14T01:16:08Z",
         "evidence": [
           {
             "url": "https://store.dji.com/cn/product/osmo-360-standard-combo?set_region=CN&vid=194091",
             "observed_at": "2026-12-13T01:16:52Z",
             "result": "DJI China shows the Standard Combo (selected variant 194091) at CNY 2,599 with CNY 2,999 crossed out. The page marks the offer InStock and shows Add to Cart and Buy Now. Address-specific stock, delivery and final total were not tested."
+          },
+          {
+            "url": "https://store.dji.com/cn/product/osmo-360-standard-combo?set_region=CN&vid=194091",
+            "observed_at": "2026-12-14T01:16:08Z",
+            "result": "DJI China shows Osmo 360 Standard Combo, selected variant 194091, at CNY 2,599 with CNY 2,999 as the seller comparison. Limit three per buyer; address-specific stock, shipping and total were not checked."
           }
         ],
         "limitations": [
@@ -8282,18 +8287,18 @@
           "unconditional": true,
           "current_price": 2599,
           "reference_price": 2999,
-          "current_checked_at": "2026-12-13T01:16:52Z",
-          "reference_observed_at": "2026-12-13T01:16:52Z",
-          "evidence": "DJI China shows the Standard Combo (selected variant 194091) at CNY 2,599 with CNY 2,999 crossed out. The page marks the offer InStock and shows Add to Cart and Buy Now. Address-specific stock, delivery and final total were not tested."
+          "current_checked_at": "2026-12-14T01:16:08Z",
+          "reference_observed_at": "2026-12-14T01:16:08Z",
+          "evidence": "DJI China shows Osmo 360 Standard Combo, selected variant 194091, at CNY 2,599 with CNY 2,999 as the seller comparison. Limit three per buyer; address-specific stock, shipping and total were not checked."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-13T01:16:52Z",
+        "observed_at": "2026-12-14T01:16:08Z",
         "price": 2599,
         "currency": "CNY",
         "source_url": "https://store.dji.com/cn/product/osmo-360-standard-combo?set_region=CN&vid=194091",
-        "evidence": "DJI China shows the Standard Combo (selected variant 194091) at CNY 2,599 with CNY 2,999 crossed out. The page marks the offer InStock and shows Add to Cart and Buy Now. Address-specific stock, delivery and final total were not tested."
+        "evidence": "DJI China shows Osmo 360 Standard Combo, selected variant 194091, at CNY 2,599 with CNY 2,999 as the seller comparison. Limit three per buyer; address-specific stock, shipping and total were not checked."
       },
       "country_targeting": {
         "countries": [
@@ -8301,7 +8306,7 @@
         ],
         "basis": "reviewed_seller_audience",
         "fulfilment": "physical",
-        "reviewed_at": "2026-12-13T01:16:52Z"
+        "reviewed_at": "2026-12-14T01:16:08Z"
       },
       "purchase_eligibility": {
         "countries_confirmed": [],
@@ -8313,7 +8318,7 @@
         "tax": "Final total and delivery charges unverified.",
         "returns": "Seller advertises seven-day returns subject to terms.",
         "evidence_url": "https://store.dji.com/cn/pages/help-center-shipping?set_region=CN",
-        "checked_at": "2026-12-13"
+        "checked_at": "2026-12-14"
       },
       "image": {
         "path": "/assets/deals/dji-osmo-360-standard-cn.webp",
@@ -8341,24 +8346,24 @@
       "product": "DJI Mic Mini · 2 transmitters + charging case",
       "store": "DJI China",
       "storefront_country": "CN",
-      "price": 399,
+      "price": 449,
       "currency": "CNY",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-13",
+      "checked_date": "2026-12-14",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
       "price_variant": "DJI Mic Mini original · 2 TX, 1 RX, charging case · DJI China 177861",
       "shipping": "DJI China storefront, for mainland China. Check stock, delivery and fees for your address; no cross-border delivery verified.",
       "briefing": [
-        "DJI China lists the original Mic Mini two-transmitter kit, selected variant 177861, at CNY 399 with CNY 449 crossed out. InStock structured data and Buy Now controls shown. Address-specific stock and final tax or delivery fees are unverified."
+        "DJI China displayed CNY 449 for original Mic Mini variant 177861 (two transmitters, one receiver and charging case). The previous CNY 399 was not displayed and no current comparison price was shown. Limit five per buyer. Address-specific stock and final charges were not checked."
       ],
       "source": {
         "url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
         "label": "DJI China official product page · 177861"
       },
-      "disclosure": "Untracked seller link. DJI’s displayed comparison is not an independent prior price.",
+      "disclosure": "Untracked seller link. No current discount verified.",
       "link": {
         "url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
         "tracked": false,
@@ -8369,51 +8374,42 @@
         "status": "verified_detail",
         "url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
         "product_match": true,
-        "checked_at": "2026-12-13T02:16:48Z",
-        "evidence": "DJI China lists the original Mic Mini two-transmitter kit, selected variant 177861, at CNY 399 with CNY 449 crossed out. InStock structured data and Buy Now controls shown. Address-specific stock and final tax or delivery fees are unverified."
+        "checked_at": "2026-12-14T01:16:16Z",
+        "evidence": "DJI China displayed CNY 449 for original Mic Mini variant 177861 (two transmitters, one receiver and charging case). The previous CNY 399 was not displayed and no current comparison price was shown. Limit five per buyer. Address-specific stock and final charges were not checked."
       },
       "price_review": {
         "id": "dji-mic-mini-2tx-cn",
         "product": "DJI Mic Mini · 2 transmitters + charging case",
         "seller_url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
-        "recorded_price": 399,
-        "verified_price": 399,
+        "recorded_price": 449,
+        "verified_price": 449,
         "currency": "CNY",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-13T02:16:48Z",
+        "review_completed_at": "2026-12-14T01:16:16Z",
         "evidence": [
           {
             "url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
             "observed_at": "2026-12-13T02:16:48Z",
             "result": "DJI China lists the original Mic Mini two-transmitter kit, selected variant 177861, at CNY 399 with CNY 449 crossed out. InStock structured data and Buy Now controls shown. Address-specific stock and final tax or delivery fees are unverified."
+          },
+          {
+            "url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
+            "observed_at": "2026-12-14T01:16:16Z",
+            "result": "DJI China displayed CNY 449 for original Mic Mini variant 177861 (two transmitters, one receiver and charging case). The previous CNY 399 was not displayed and no current comparison price was shown. Limit five per buyer. Address-specific stock and final charges were not checked."
           }
         ],
         "limitations": [
-          "The struck comparison is from DJI, not independent price history. No promotion deadline or completed order verified."
-        ],
-        "seller_reference": {
-          "kind": "seller_displayed_compare",
-          "product_id": "dji-mic-mini-2tx-cn",
-          "variant": "DJI Mic Mini original · 2 TX, 1 RX, charging case · DJI China 177861",
-          "currency": "CNY",
-          "source_url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
-          "same_terms": true,
-          "unconditional": true,
-          "current_price": 399,
-          "reference_price": 449,
-          "current_checked_at": "2026-12-13T02:16:48Z",
-          "reference_observed_at": "2026-12-13T02:16:48Z",
-          "evidence": "DJI China lists the original Mic Mini two-transmitter kit, selected variant 177861, at CNY 399 with CNY 449 crossed out. InStock structured data and Buy Now controls shown. Address-specific stock and final tax or delivery fees are unverified."
-        }
+          "No current comparison price or promotion deadline displayed. Address-specific stock and final total were not checked."
+        ]
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-13T02:16:48Z",
-        "price": 399,
+        "observed_at": "2026-12-14T01:16:16Z",
+        "price": 449,
         "currency": "CNY",
         "source_url": "https://store.dji.com/cn/product/dji-mic-mini?set_region=CN&vid=177861",
-        "evidence": "DJI China lists the original Mic Mini two-transmitter kit, selected variant 177861, at CNY 399 with CNY 449 crossed out. InStock structured data and Buy Now controls shown. Address-specific stock and final tax or delivery fees are unverified."
+        "evidence": "DJI China displayed CNY 449 for original Mic Mini variant 177861 (two transmitters, one receiver and charging case). The previous CNY 399 was not displayed and no current comparison price was shown. Limit five per buyer. Address-specific stock and final charges were not checked."
       },
       "country_targeting": {
         "countries": [
@@ -8421,7 +8417,7 @@
         ],
         "basis": "reviewed_seller_audience",
         "fulfilment": "physical",
-        "reviewed_at": "2026-12-13T02:16:48Z"
+        "reviewed_at": "2026-12-14T01:16:16Z"
       },
       "purchase_eligibility": {
         "countries_confirmed": [],
@@ -8433,7 +8429,7 @@
         "tax": "Final total and delivery charges unverified.",
         "returns": "Seller advertises seven-day returns subject to terms.",
         "evidence_url": "https://store.dji.com/cn/pages/help-center-shipping?set_region=CN",
-        "checked_at": "2026-12-13"
+        "checked_at": "2026-12-14"
       },
       "image": {
         "path": "/assets/deals/dji-mic-mini-2tx-cn.webp",

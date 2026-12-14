@@ -54,7 +54,10 @@ class RendererTests(unittest.TestCase):
                 self.assertEqual(deal['price_review']['seller_reference']['reference_price'], 2999)
                 self.assertEqual(deal['country_targeting']['countries'], ['CN'])
             elif deal['id'] == 'dji-mic-mini-2tx-cn':
-                self.assertEqual(deal['price_review']['seller_reference']['reference_price'], 449)
+                self.assertEqual(deal['price'], 449)
+                self.assertNotIn('seller_reference', deal['price_review'])
+                self.assertNotIn('<s>', card)
+                self.assertIn('<strong>CNY 449</strong>', card)
                 self.assertEqual(deal['country_targeting']['countries'], ['CN'])
             else:
                 self.assertIn('not a verified discount', card)
