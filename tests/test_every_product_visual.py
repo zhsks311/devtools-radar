@@ -140,7 +140,7 @@ class EveryProductVisualTest(unittest.TestCase):
   self.assertFalse(direct_product_url('https://www.bhphotovideo.com/c/used/49510'))
   self.assertEqual(d['price'],98)
   self.assertEqual(d['price_review']['seller_reference']['reference_price'],113)
-  self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['US'])
+  self.assertEqual(d['purchase_eligibility']['countries_confirmed'],['US','KR'])
   self.assertEqual(d['image']['license'],'CC BY-SA 4.0')
   loc=json.loads(Path('data/deal_localizations.json').read_text())
   for lang in site_i18n.LANGS:

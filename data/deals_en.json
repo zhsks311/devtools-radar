@@ -765,14 +765,14 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-13",
+      "checked_date": "2026-12-14",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
       "price_variant": "700266 · B&H #1857845 · 2 transmitters, no extra lavaliers",
-      "shipping": "Free delivery shown to Moncks Corner, South Carolina. Other addresses, South Korea delivery and final taxes not verified.",
+      "shipping": "South Korea: DHL Express quote $33.11 (3–7 business days); $233.10 with shipping, before any taxes or duties. Free delivery was previously shown to Moncks Corner, SC.",
       "briefing": [
-        "B&H #1857845 / SKU 700266, new two-person Wireless System Only, displays USD 199.99, crossed USD 329.99 and USD 130 Holiday Savings. In stock with a purchase control; no code or card required. The product page also showed free delivery to the sample address in Moncks Corner, SC. Other addresses, South Korea delivery, final tax and offer cutoff are unverified."
+        "B&H #1857845, new two-person Profile Wireless system (700266), in stock at USD 199.99 against seller-displayed USD 329.99 without a coupon. The product-page shipping calculator quoted USD 33.11 via DHL Express to South Korea for one unit (3–7 business days); item plus shipping is USD 233.10 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
       ],
       "source": {
         "url": "https://www.bhphotovideo.com/c/product/1857845-REG/sennheiser_700266_profile_2_person_clip_on_wireless.html",
@@ -787,10 +787,10 @@
       },
       "link_review": {
         "status": "verified_detail",
-        "checked_at": "2026-12-13T05:25:24Z",
+        "checked_at": "2026-12-14T03:06:15Z",
         "url": "https://www.bhphotovideo.com/c/product/1857845-REG/sennheiser_700266_profile_2_person_clip_on_wireless.html",
         "product_match": true,
-        "evidence": "B&H #1857845 / SKU 700266, new two-person Wireless System Only, displays USD 199.99, crossed USD 329.99 and USD 130 Holiday Savings. In stock with a purchase control; no code or card required. The product page also showed free delivery to the sample address in Moncks Corner, SC. Other addresses, South Korea delivery, final tax and offer cutoff are unverified."
+        "evidence": "B&H #1857845, new two-person Profile Wireless system (700266), in stock at USD 199.99 against seller-displayed USD 329.99 without a coupon. The product-page shipping calculator quoted USD 33.11 via DHL Express to South Korea for one unit (3–7 business days); item plus shipping is USD 233.10 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
       },
       "price_review": {
         "id": "sennheiser-profile-wireless-2-channel-us-bh",
@@ -801,8 +801,13 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-13T05:25:24Z",
+        "review_completed_at": "2026-12-14T03:06:15Z",
         "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1857845-REG/sennheiser_700266_profile_2_person_clip_on_wireless.html",
+            "observed_at": "2026-12-14T03:06:15Z",
+            "result": "B&H #1857845, new two-person Profile Wireless system (700266), in stock at USD 199.99 against seller-displayed USD 329.99 without a coupon. The product-page shipping calculator quoted USD 33.11 via DHL Express to South Korea for one unit (3–7 business days); item plus shipping is USD 233.10 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
+          },
           {
             "url": "https://www.bhphotovideo.com/c/product/1857845-REG/sennheiser_700266_profile_2_person_clip_on_wireless.html",
             "observed_at": "2026-12-09T13:06:44Z",
@@ -832,39 +837,41 @@
           "unconditional": true,
           "current_price": 199.99,
           "reference_price": 329.99,
-          "current_checked_at": "2026-12-13T05:25:24Z",
-          "reference_observed_at": "2026-12-13T05:25:24Z",
-          "evidence": "B&H #1857845 / SKU 700266, new two-person Wireless System Only, displays USD 199.99, crossed USD 329.99 and USD 130 Holiday Savings. In stock with a purchase control; no code or card required. The product page also showed free delivery to the sample address in Moncks Corner, SC. Other addresses, South Korea delivery, final tax and offer cutoff are unverified."
+          "current_checked_at": "2026-12-14T03:06:15Z",
+          "reference_observed_at": "2026-12-14T03:06:15Z",
+          "evidence": "B&H #1857845, new two-person Profile Wireless system (700266), in stock at USD 199.99 against seller-displayed USD 329.99 without a coupon. The product-page shipping calculator quoted USD 33.11 via DHL Express to South Korea for one unit (3–7 business days); item plus shipping is USD 233.10 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-13T05:25:24Z",
+        "observed_at": "2026-12-14T03:06:15Z",
         "price": 199.99,
         "currency": "USD",
         "source_url": "https://www.bhphotovideo.com/c/product/1857845-REG/sennheiser_700266_profile_2_person_clip_on_wireless.html",
-        "evidence": "B&H #1857845 / SKU 700266, new two-person Wireless System Only, displays USD 199.99, crossed USD 329.99 and USD 130 Holiday Savings. In stock with a purchase control; no code or card required. The product page also showed free delivery to the sample address in Moncks Corner, SC. Other addresses, South Korea delivery, final tax and offer cutoff are unverified."
+        "evidence": "B&H #1857845, new two-person Profile Wireless system (700266), in stock at USD 199.99 against seller-displayed USD 329.99 without a coupon. The product-page shipping calculator quoted USD 33.11 via DHL Express to South Korea for one unit (3–7 business days); item plus shipping is USD 233.10 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
       },
       "country_targeting": {
         "countries": [
-          "US"
+          "US",
+          "KR"
         ],
         "basis": "reviewed_seller_audience",
         "fulfilment": "physical",
-        "reviewed_at": "2026-12-13T05:25:24Z"
+        "reviewed_at": "2026-12-14T03:06:15Z"
       },
       "purchase_eligibility": {
         "countries_confirmed": [
-          "US"
+          "US",
+          "KR"
         ],
         "status": "retailer_delivery_statement",
-        "delivery": "Free delivery shown to Moncks Corner, South Carolina. Other addresses, South Korea delivery and final taxes not verified.",
+        "delivery": "South Korea: DHL Express quote $33.11 (3–7 business days); $233.10 with shipping, before any taxes or duties. Free delivery was previously shown to Moncks Corner, SC.",
         "activation": "Physical microphone kit; two clip-on transmitters and one receiver. No subscription required.",
         "payment": "No coupon required for the advertised price. Checkout not tested.",
-        "tax": "Final tax not tested.",
+        "tax": "Shipping quote excludes any duties or taxes. Final checkout not tested.",
         "returns": "The retailer lists extended returns through February 1, 2027, subject to its policy.",
         "evidence_url": "https://www.bhphotovideo.com/c/product/1857845-REG/sennheiser_700266_profile_2_person_clip_on_wireless.html",
-        "checked_at": "2026-12-13"
+        "checked_at": "2026-12-14"
       },
       "image": {
         "kind": "official_product_photo",
@@ -2137,14 +2144,14 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-13",
+      "checked_date": "2026-12-14",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
       "price_variant": "Sony MDR-7506 · black wired headphones · new retail package · B&H #49510",
-      "shipping": "Free shipping shown to Moncks Corner, South Carolina. Check other addresses; South Korea delivery unverified.",
+      "shipping": "South Korea: DHL Global Mail quote $16.26 (8–10 business days); $114.26 with shipping, before any taxes or duties. Free delivery was previously shown to Moncks Corner, SC.",
       "briefing": [
-        "B&H #49510, new black Sony MDR-7506 headphones, standard one-unit package: USD 98.00 against seller-displayed USD 113.00, no coupon required for that price, In Stock and free delivery shown to Moncks Corner, South Carolina. Final taxes, other delivery addresses, Korea shipping and cutoff not verified."
+        "B&H #49510, new black MDR-7506 standard package, in stock at USD 98.00 against seller-displayed USD 113.00 without a coupon. The product-page shipping calculator quoted USD 16.26 via DHL Global Mail to South Korea for one unit (8–10 business days); item plus shipping is USD 114.26 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
       ],
       "source": {
         "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
@@ -2161,8 +2168,8 @@
         "status": "verified_detail",
         "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
         "product_match": true,
-        "checked_at": "2026-12-13T03:26:02Z",
-        "evidence": "B&H #49510, new black Sony MDR-7506 headphones, standard one-unit package: USD 98.00 against seller-displayed USD 113.00, no coupon required for that price, In Stock and free delivery shown to Moncks Corner, South Carolina. Final taxes, other delivery addresses, Korea shipping and cutoff not verified."
+        "checked_at": "2026-12-14T03:06:10Z",
+        "evidence": "B&H #49510, new black MDR-7506 standard package, in stock at USD 98.00 against seller-displayed USD 113.00 without a coupon. The product-page shipping calculator quoted USD 16.26 via DHL Global Mail to South Korea for one unit (8–10 business days); item plus shipping is USD 114.26 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
       },
       "price_review": {
         "id": "sony-mdr-7506-us-bh",
@@ -2173,8 +2180,13 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-13T03:26:02Z",
+        "review_completed_at": "2026-12-14T03:06:10Z",
         "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
+            "observed_at": "2026-12-14T03:06:10Z",
+            "result": "B&H #49510, new black MDR-7506 standard package, in stock at USD 98.00 against seller-displayed USD 113.00 without a coupon. The product-page shipping calculator quoted USD 16.26 via DHL Global Mail to South Korea for one unit (8–10 business days); item plus shipping is USD 114.26 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
+          },
           {
             "url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
             "observed_at": "2026-12-13T03:26:02Z",
@@ -2204,39 +2216,41 @@
           "unconditional": true,
           "current_price": 98,
           "reference_price": 113,
-          "current_checked_at": "2026-12-13T03:26:02Z",
-          "reference_observed_at": "2026-12-13T03:26:02Z",
-          "evidence": "B&H #49510, new black Sony MDR-7506 headphones, standard one-unit package: USD 98.00 against seller-displayed USD 113.00, no coupon required for that price, In Stock and free delivery shown to Moncks Corner, South Carolina. Final taxes, other delivery addresses, Korea shipping and cutoff not verified."
+          "current_checked_at": "2026-12-14T03:06:10Z",
+          "reference_observed_at": "2026-12-14T03:06:10Z",
+          "evidence": "B&H #49510, new black MDR-7506 standard package, in stock at USD 98.00 against seller-displayed USD 113.00 without a coupon. The product-page shipping calculator quoted USD 16.26 via DHL Global Mail to South Korea for one unit (8–10 business days); item plus shipping is USD 114.26 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-13T03:26:02Z",
+        "observed_at": "2026-12-14T03:06:10Z",
         "price": 98,
         "currency": "USD",
         "source_url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
-        "evidence": "B&H #49510, new black Sony MDR-7506 headphones, standard one-unit package: USD 98.00 against seller-displayed USD 113.00, no coupon required for that price, In Stock and free delivery shown to Moncks Corner, South Carolina. Final taxes, other delivery addresses, Korea shipping and cutoff not verified."
+        "evidence": "B&H #49510, new black MDR-7506 standard package, in stock at USD 98.00 against seller-displayed USD 113.00 without a coupon. The product-page shipping calculator quoted USD 16.26 via DHL Global Mail to South Korea for one unit (8–10 business days); item plus shipping is USD 114.26 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
       },
       "country_targeting": {
         "countries": [
-          "US"
+          "US",
+          "KR"
         ],
         "basis": "reviewed_seller_audience",
         "fulfilment": "physical",
-        "reviewed_at": "2026-12-13T03:26:02Z"
+        "reviewed_at": "2026-12-14T03:06:10Z"
       },
       "purchase_eligibility": {
         "countries_confirmed": [
-          "US"
+          "US",
+          "KR"
         ],
         "status": "retailer_delivery_statement",
-        "delivery": "Free shipping shown to Moncks Corner, South Carolina. Check other addresses; South Korea delivery unverified.",
+        "delivery": "South Korea: DHL Global Mail quote $16.26 (8–10 business days); $114.26 with shipping, before any taxes or duties. Free delivery was previously shown to Moncks Corner, SC.",
         "activation": "Passive wired headphones. No software activation.",
         "payment": "Public sale price without a coupon. No checkout performed.",
-        "tax": "Final checkout tax and total unverified.",
+        "tax": "Shipping quote excludes any duties or taxes. Final checkout not tested.",
         "returns": "Retailer lists extended returns through February 1, 2027, subject to its terms.",
         "evidence_url": "https://www.bhphotovideo.com/c/product/49510-REG/Sony_MDR_7506_MDR_7506_Headphone.html",
-        "checked_at": "2026-12-13"
+        "checked_at": "2026-12-14"
       },
       "image": {
         "path": "/assets/deals/sony-mdr-7506-commons.webp",
@@ -8578,14 +8592,14 @@
       "currency": "USD",
       "original_price": null,
       "discount_pct": null,
-      "checked_date": "2026-12-13",
+      "checked_date": "2026-12-14",
       "published_at": null,
       "expires_at": null,
       "price_source": "retailer_product_page",
       "price_variant": "DJI Osmo Nano 64GB Standard Combo · CP.OS.00000461.01 · B&H #1913591",
-      "shipping": "Free U.S. shipping shown to Moncks Corner, South Carolina. Delivery to South Korea, import fees and final taxes not verified.",
+      "shipping": "South Korea: DHL Express quote $34.10 (3–7 business days); $383.10 with shipping, before any taxes or duties. Free delivery was previously shown to Moncks Corner, SC.",
       "briefing": [
-        "B&H shows the new 64GB Standard Combo, CP.OS.00000461.01, in stock at USD 349 with USD 389 crossed out on the same listing. No code or card required for that price. Free delivery shown to Moncks Corner, SC. End time and checkout total not verified."
+        "B&H #1913591, new Osmo Nano 64GB Standard Combo (CP.OS.00000461.01), in stock at USD 349.00 against seller-displayed USD 389.00 without a coupon. The product-page shipping calculator quoted USD 34.10 via DHL Express to South Korea for one unit (3–7 business days); item plus shipping is USD 383.10 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
       ],
       "source": {
         "url": "https://www.bhphotovideo.com/c/product/1913591-REG/dji_cp_os_00000461_01_osmo_nano_standard_combo.html",
@@ -8602,8 +8616,8 @@
         "status": "verified_detail",
         "url": "https://www.bhphotovideo.com/c/product/1913591-REG/dji_cp_os_00000461_01_osmo_nano_standard_combo.html",
         "product_match": true,
-        "checked_at": "2026-12-13T04:46:34Z",
-        "evidence": "B&H shows the new 64GB Standard Combo, CP.OS.00000461.01, in stock at USD 349 with USD 389 crossed out on the same listing. No code or card required for that price. Free delivery shown to Moncks Corner, SC. End time and checkout total not verified."
+        "checked_at": "2026-12-14T03:06:14Z",
+        "evidence": "B&H #1913591, new Osmo Nano 64GB Standard Combo (CP.OS.00000461.01), in stock at USD 349.00 against seller-displayed USD 389.00 without a coupon. The product-page shipping calculator quoted USD 34.10 via DHL Express to South Korea for one unit (3–7 business days); item plus shipping is USD 383.10 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
       },
       "price_review": {
         "id": "dji-osmo-nano-64gb-us-bh",
@@ -8614,8 +8628,13 @@
         "currency": "USD",
         "price_status": "seller_page_display_confirmed",
         "deal_status": "comparison_unverified",
-        "review_completed_at": "2026-12-13T04:46:34Z",
+        "review_completed_at": "2026-12-14T03:06:14Z",
         "evidence": [
+          {
+            "url": "https://www.bhphotovideo.com/c/product/1913591-REG/dji_cp_os_00000461_01_osmo_nano_standard_combo.html",
+            "observed_at": "2026-12-14T03:06:14Z",
+            "result": "B&H #1913591, new Osmo Nano 64GB Standard Combo (CP.OS.00000461.01), in stock at USD 349.00 against seller-displayed USD 389.00 without a coupon. The product-page shipping calculator quoted USD 34.10 via DHL Express to South Korea for one unit (3–7 business days); item plus shipping is USD 383.10 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
+          },
           {
             "url": "https://www.bhphotovideo.com/c/product/1913591-REG/dji_cp_os_00000461_01_osmo_nano_standard_combo.html",
             "observed_at": "2026-12-13T04:46:34Z",
@@ -8635,39 +8654,41 @@
           "unconditional": true,
           "current_price": 349,
           "reference_price": 389,
-          "current_checked_at": "2026-12-13T04:46:34Z",
-          "reference_observed_at": "2026-12-13T04:46:34Z",
-          "evidence": "B&H shows the new 64GB Standard Combo, CP.OS.00000461.01, in stock at USD 349 with USD 389 crossed out on the same listing. No code or card required for that price. Free delivery shown to Moncks Corner, SC. End time and checkout total not verified."
+          "current_checked_at": "2026-12-14T03:06:14Z",
+          "reference_observed_at": "2026-12-14T03:06:14Z",
+          "evidence": "B&H #1913591, new Osmo Nano 64GB Standard Combo (CP.OS.00000461.01), in stock at USD 349.00 against seller-displayed USD 389.00 without a coupon. The product-page shipping calculator quoted USD 34.10 via DHL Express to South Korea for one unit (3–7 business days); item plus shipping is USD 383.10 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
         }
       },
       "latest_offer_check": {
         "status": "purchase_ui_observed",
-        "observed_at": "2026-12-13T04:46:34Z",
+        "observed_at": "2026-12-14T03:06:14Z",
         "price": 349,
         "currency": "USD",
         "source_url": "https://www.bhphotovideo.com/c/product/1913591-REG/dji_cp_os_00000461_01_osmo_nano_standard_combo.html",
-        "evidence": "B&H shows the new 64GB Standard Combo, CP.OS.00000461.01, in stock at USD 349 with USD 389 crossed out on the same listing. No code or card required for that price. Free delivery shown to Moncks Corner, SC. End time and checkout total not verified."
+        "evidence": "B&H #1913591, new Osmo Nano 64GB Standard Combo (CP.OS.00000461.01), in stock at USD 349.00 against seller-displayed USD 389.00 without a coupon. The product-page shipping calculator quoted USD 34.10 via DHL Express to South Korea for one unit (3–7 business days); item plus shipping is USD 383.10 before any taxes or duties. Address-specific delivery, checkout and promotion cutoff not verified."
       },
       "country_targeting": {
         "countries": [
-          "US"
+          "US",
+          "KR"
         ],
         "basis": "reviewed_seller_audience",
         "fulfilment": "physical",
-        "reviewed_at": "2026-12-13T04:46:34Z"
+        "reviewed_at": "2026-12-14T03:06:14Z"
       },
       "purchase_eligibility": {
         "countries_confirmed": [
-          "US"
+          "US",
+          "KR"
         ],
         "status": "retailer_delivery_statement",
-        "delivery": "Free U.S. shipping shown to Moncks Corner, South Carolina. Delivery to South Korea, import fees and final taxes not verified.",
+        "delivery": "South Korea: DHL Express quote $34.10 (3–7 business days); $383.10 with shipping, before any taxes or duties. Free delivery was previously shown to Moncks Corner, SC.",
         "activation": "DJI Mimo is used for activation. 64GB built-in storage, about 48GB usable per DJI.",
         "payment": "Public sale price; no card or coupon required. No checkout performed.",
-        "tax": "Final checkout tax and total unverified.",
+        "tax": "Shipping quote excludes any duties or taxes. Final checkout not tested.",
         "returns": "B&H shows extended returns through February 1, 2027, subject to terms.",
         "evidence_url": "https://www.bhphotovideo.com/c/product/1913591-REG/dji_cp_os_00000461_01_osmo_nano_standard_combo.html",
-        "checked_at": "2026-12-13"
+        "checked_at": "2026-12-14"
       },
       "image": {
         "path": "/assets/deals/dji-osmo-nano-64gb-us-bh.webp",

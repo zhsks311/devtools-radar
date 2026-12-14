@@ -29,6 +29,23 @@ class TargetCountryTest(unittest.TestCase):
   rows=json.loads(Path('data/deals_en.json').read_text())['feed']
   d=next(x for x in rows if x['id']=='de0f62d0487f')
   self.assertEqual(target_countries(d),('KR',));self.assertEqual(confirmed_countries(d),())
-  self.assertEqual(sum('KR' in target_countries(x) for x in rows),7)
+  self.assertEqual(sum('KR' in target_countries(x) for x in rows if x.get('category') in {'software','cloud'}),7)
   launch=next(x for x in rows if x['id']=='launchultra-launch-kr-paddle')
   self.assertEqual(confirmed_countries(launch),('KR',))
+
+ def test_us_storefront_separate_from_korea_shipping_quote(self):
+  deals={x['id']: x for x in json.loads(Path('data/deals_en.json').read_text())['feed']}
+  loc=json.loads(Path('data/deal_localizations.json').read_text())
+  for key, fee, total in (
+   ('sony-mdr-7506-us-bh','16.26','114.26'),
+   ('sennheiser-profile-wireless-2-channel-us-bh','33.11','233.10'),
+   ('dji-osmo-nano-64gb-us-bh','34.10','383.10'),
+  ):
+   with self.subTest(key=key):
+    self.assertEqual(deals[key]['storefront_country'],'US')
+    self.assertEqual(confirmed_countries(deals[key]),('KR','US'))
+    self.assertEqual(target_countries(deals[key]),('KR','US'))
+    self.assertEqual(set(loc[key]),{'en','ko','zh','ja','es','fr'})
+    for translation in loc[key].values():
+     self.assertIn('$'+fee,translation['shipping_summary'])
+     self.assertIn('$'+total,translation['shipping_summary'])
