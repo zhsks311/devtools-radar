@@ -1531,8 +1531,8 @@ Discounts and historical-low claims are not established by this export.
 ### Sennheiser MKE 600
 Seller: B&H
 Product URL: https://www.bhphotovideo.com/c/product/878340-REG/Sennheiser_MKE_600_Shotgun.html
-Product-link review: 2026-12-12T08:06:42Z (not a stock check)
-Recorded price: 279 USD. Seller price observation dated 2026-12-12T08:06:42Z.
+Product-link review: 2026-12-14T11:46:03Z (not a stock check)
+Recorded price: 279 USD. Seller price observation dated 2026-12-14T11:46:03Z.
 Delivery / activation countries with evidence: US.
 Discounts and historical-low claims are not established by this export.
 
@@ -1558,14 +1558,6 @@ Product URL: https://aptonic.com/
 Product-link review: 2026-12-09T16:05:25Z (not a stock check)
 Recorded price: 47093 KRW. Seller price observation dated 2026-12-09T16:05:25Z.
 Delivery / activation countries with evidence: KR.
-Discounts and historical-low claims are not established by this export.
-
-### Logitech MX Brio 4K webcam · black
-Seller: B&H
-Product URL: https://www.bhphotovideo.com/c/product/1835811-REG/logitech_960_001558_mx_brio_4k_webcam.html
-Product-link review: 2026-12-12T06:42:36Z (not a stock check)
-Recorded price: 169.99 USD. Seller price observation dated 2026-12-12T06:42:36Z.
-Delivery / activation countries with evidence: US.
 Discounts and historical-low claims are not established by this export.
 
 ### Sennheiser Profile Wireless · 2-person kit
@@ -1979,8 +1971,8 @@ Discounts and historical-low claims are not established by this export.
 ### Insta360 Link 2 · Black
 Seller: B&H
 Product URL: https://www.bhphotovideo.com/c/product/1846367-REG/insta360_cinsabnb_link_2_4k_ai.html
-Product-link review: 2026-12-12T22:36:26Z (not a stock check)
-Recorded price: 149.99 USD. Seller price observation dated 2026-12-12T22:36:26Z.
+Product-link review: 2026-12-14T11:46:02Z (not a stock check)
+Recorded price: 149.99 USD. Seller price observation dated 2026-12-14T11:46:02Z.
 Delivery / activation countries with evidence: US.
 Discounts and historical-low claims are not established by this export.
 
@@ -2024,5 +2016,5 @@ Recorded price: 79 USD. Seller price observation dated 2026-12-14T10:55:53Z.
 Delivery / activation countries with evidence: US.
 Discounts and historical-low claims are not established by this export.
 
-19 held source records are omitted from this export; their purchase links are not verified.
+20 held source records are omitted from this export; their purchase links are not verified.
 9 ended offers are omitted from this export.
