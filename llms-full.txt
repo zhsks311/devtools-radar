@@ -2019,8 +2019,8 @@ Discounts and historical-low claims are not established by this export.
 ### TrailSift Pro · launch license
 Seller: Itch Studio · Stripe
 Product URL: https://trailsift.com/buy/
-Product-link review: 2026-12-13T04:36:00Z (not a stock check)
-Recorded price: 17813 KRW. Seller price observation dated 2026-12-13T04:36:00Z.
+Product-link review: 2026-12-14T04:26:16Z (not a stock check)
+Recorded price: 17739 KRW. Seller price observation dated 2026-12-14T04:26:16Z.
 Delivery / activation countries with evidence: unverified.
 Discounts and historical-low claims are not established by this export.
 
