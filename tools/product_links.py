@@ -56,8 +56,9 @@ def direct_product_url(url):
     if u.hostname == 'gift.kakao.com':
         return path == '/product/10211618' and not query and not u.fragment
     if u.hostname == 'www.compuzone.co.kr':
-        # Reviewed C920 product ID, not search, category or promo pages.
-        return path == '/product/product_detail.htm' and query_values == {'productno': ['520160']} and not u.fragment
+        # Reviewed C920 and Sony MDR-7506 detail IDs, not search or promo links.
+        return (path == '/product/product_detail.htm' and query_values in
+                ({'productno': ['520160']}, {'productno': ['858996']}) and not u.fragment)
     if u.hostname == 'www.mailerlite.com':
         # Reviewed Power plan on the official campaign, not a generic pricing or signup page.
         return url == 'https://www.mailerlite.com/black-friday-deal'

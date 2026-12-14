@@ -28,10 +28,14 @@ for (const page of pages) {
     forward(){if(historyIndex<historyEntries.length-1){url=new URL(historyEntries[++historyIndex]);events.popstate()}}
   };
   const location = {};
+  const localOffers = [Date.now()-60000, Date.now()-90000000, Date.now()+600000].map(
+    when=>({dataset:{localObservedAt:new Date(when).toISOString()}}));
+  localOffers.push({dataset:{localObservedAt:'invalid'}});
   for(const key of ['search','pathname','hash']) Object.defineProperty(location,key,{get:()=>url[key]});
   const context = vm.createContext({URLSearchParams, URL, location,
     history, setInterval(){},
     document:{querySelector:selector=>nodes[selector], querySelectorAll(selector){
+      if (selector === '.local-offer[data-local-observed-at]') return localOffers;
       if (selector.startsWith('.price-status') || selector === '.official-product-media img' || selector === '.conditional-options') return [];
       return selector==='#active-products .card, #discovery-products .card'?cards:selector==='#held-products .card'?archived:links.map(a=>({
         get href(){return new URL(a.href,url).href}, set href(v){a.href=v}
@@ -39,6 +43,7 @@ for (const page of pages) {
     window:{addEventListener(type,fn){events[type]=fn}}
   });
   vm.runInContext(js, context);
+  assert.deepEqual(localOffers.map(node=>node.hidden),[false,true,true,true]);
   assert.equal(nodes['#country'].value,'all');
   assert.equal(url.search,'?utm_source=test'); assert.equal(url.hash,'#keep');
   // Search must combine with filters, survive restoration/language changes and escape no markup.

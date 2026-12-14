@@ -2269,6 +2269,24 @@
         "width": 920,
         "height": 518,
         "checked_at": "2026-12-07T21:15:59Z"
+      },
+      "local_offer": {
+        "product_id": "sony-mdr-7506-us-bh",
+        "exact_match": true,
+        "country": "KR",
+        "currency": "KRW",
+        "seller": "Compuzone",
+        "price": 128000,
+        "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=858996",
+        "checked_at": "2026-12-14T03:20:48Z",
+        "notes": {
+          "en": "Free standard shipping shown; address and checkout not tested.",
+          "ko": "일반 무료배송 표시. 주소별 배송·최종 결제는 미확인.",
+          "zh": "显示普通配送免运费，未核实具体地址及结账。",
+          "ja": "通常配送は無料表示。住所別の配送料・決済は未確認。",
+          "es": "Envío estándar gratis indicado; dirección y pago sin comprobar.",
+          "fr": "Livraison standard affichée gratuite ; adresse et paiement non vérifiés."
+        }
       }
     },
     {
@@ -8704,6 +8722,24 @@
         "sha256": "2d27716f1f472f71eab03dc8c29f6446982b4a44cf96c4b62f302e3c2f697455",
         "width": 746,
         "height": 746
+      },
+      "local_offer": {
+        "product_id": "dji-osmo-nano-64gb-us-bh",
+        "exact_match": true,
+        "country": "KR",
+        "currency": "KRW",
+        "seller": "DJI Korea",
+        "price": 389000,
+        "url": "https://store.dji.com/kr/product/osmo-nano?set_region=KR&vid=198471",
+        "checked_at": "2026-12-14T03:20:58Z",
+        "notes": {
+          "en": "Estimated dispatch Jan 4, 2027. Delivery by address and final total not checked.",
+          "ko": "2027년 1월 4일 발송 예정 표시. 주소별 배송·최종 결제는 미확인.",
+          "zh": "预计 2027 年 1 月 4 日发货。未核实具体地址及结账总额。",
+          "ja": "2027年1月4日発送予定の表示。住所別配送・決済総額は未確認。",
+          "es": "Despacho previsto el 4 de enero de 2027; dirección y total sin comprobar.",
+          "fr": "Expédition estimée le 4 janvier 2027 ; adresse et total non vérifiés."
+        }
       }
     },
     {

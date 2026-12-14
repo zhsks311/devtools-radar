@@ -2,11 +2,11 @@ from product_visuals import illustration, product_media
 """Shared six-language navigation and one market-aware deal catalogue."""
 import html, json, re, datetime
 from pathlib import Path
-from tools.product_links import publishable_link
+from tools.product_links import publishable_link, direct_product_url
 from tools.deal_availability import publication_deadline
 from tools.deal_candidates import candidate_cards
 from tools.affiliate_links import verified_aliexpress_url
-from tools.deal_prices import checked_price, official_srp_comparison, current_price_state, validated_price_options, number, seller_price_reference
+from tools.deal_prices import checked_price, official_srp_comparison, current_price_state, validated_price_options, number, seller_price_reference, PRICE_MAX_AGE_HOURS
 from tools.evidence_dates import observed_timestamp
 from tools.deal_countries import confirmed_countries, storefront_country, target_countries
 from xml.sax.saxutils import escape
@@ -251,6 +251,10 @@ function expireConditionalOptions() {
 expireConditionalOptions();
 setInterval(expireConditionalOptions, 1000);
 function expireObservedPrices() {
+  for (const alternative of document.querySelectorAll('.local-offer[data-local-observed-at]')) {
+    const observed = Date.parse(alternative.dataset.localObservedAt);
+    alternative.hidden = !Number.isFinite(observed) || observed > Date.now() || Date.now() - observed > 24 * 60 * 60 * 1000;
+  }
   for (const node of document.querySelectorAll('.price-status[data-price-state="observed"]')) {
     const observed = Date.parse(node.dataset.observedAt);
     if (!Number.isFinite(observed) || Date.now() - observed > 24 * 60 * 60 * 1000) {
@@ -372,6 +376,37 @@ def _catalogue_price_order(deal, now):
   return (0, -seen.timestamp())
  return (1, 0)
 
+LOCAL_OFFER_LABEL = {'en':'Korean retailer', 'ko':'국내 구매', 'zh':'韩国本地购买', 'ja':'韓国国内で購入', 'es':'Tienda en Corea del Sur', 'fr':'Achat en Corée du Sud'}
+
+
+def local_offer_html(deal, lang, *, now=None):
+    """Independent local price evidence, not the primary deal's reference price."""
+    data = deal.get('local_offer')
+    if not isinstance(data, dict) or data.get('product_id') != deal.get('id') or data.get('exact_match') is not True:
+        return ''
+    if data.get('country') != 'KR' or data.get('currency') != 'KRW' or not direct_product_url(data.get('url')):
+        return ''
+    price = data.get('price')
+    if type(price) is not int or price <= 0:
+        return ''
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    stamp = data.get('checked_at')
+    checked = observed_timestamp(stamp, now=now)
+    if checked is None or now - checked > datetime.timedelta(hours=PRICE_MAX_AGE_HOURS):
+        return ''
+    notes = data.get('notes')
+    note = notes.get(lang) if isinstance(notes, dict) else None
+    seller = data.get('seller')
+    if not isinstance(note, str) or not note.strip() or not isinstance(seller, str) or not seller.strip():
+        return ''
+    kst = datetime.timezone(datetime.timedelta(hours=9))
+    pretty = checked.astimezone(kst).strftime('%Y-%m-%d %H:%M KST')
+    return (f'<p class="meta local-offer" data-local-observed-at="{e(stamp)}">'
+            f'{e(LOCAL_OFFER_LABEL[lang])}: <a href="{e(data["url"])}" rel="noopener nofollow">'
+            f'{e(seller)} · ₩{price:,}</a> · {e(note)} '
+            f'<time datetime="{e(stamp)}">({e(pretty)})</time></p>')
+
+
 def catalogue(lang,feeds,translations,discoveries=False,*,now=None):
  now=now or datetime.datetime.now(datetime.timezone.utc)
  t=LABELS[lang]; f=FILTER_TEXT[lang]; discovery_cards=candidate_cards(lang) if discoveries else []; cards=[]; held_cards=[]; discovery_count=len(discovery_cards); active_affiliates=0
@@ -441,7 +476,7 @@ def catalogue(lang,feeds,translations,discoveries=False,*,now=None):
   linked_title=f'<a class="product-title" href="{e(destination)}" rel="{link_rel}"{description}>{e(title)}</a>' if linked else e(title)
   shipping_summary=loc.get('shipping_summary')
   shipping_html=f'<p class="meta current-shipping-summary">{e(shipping_summary)}</p>' if isinstance(shipping_summary,str) and shipping_summary.strip() and current_price_state(d,now=now)=='observed' else ''
-  (cards if publishable_link(d) else held_cards).append(f'''<article class="card" id="product-{e(d['id'])}" data-id="{e(d['id'])}" data-search="{e(search_text)}" data-market="{market}" data-countries="{e(' '.join(targets))}" data-delivery-confirmed="{e(' '.join(countries))}" data-category="{e(cat)}"{deadline_attrs}>{disclosure}{image}<div class="{category_class}">{e(t[CATS.get(cat,29)])} · {e(d.get('store',''))}</div><h2>{linked_title}</h2><p class="product-summary">{e(summary)}</p>{availability_note}{visible_seller_price_reference(d,lang,now=now)}<div class="price">{e(price)}{billing_label(d,lang)}</div>{shipping_html}{visible_price_context(d,lang,now=now)}{cta}<details class="purchase-details"><summary>{t[12]}</summary><p>{e(conditions)}</p>{eligibility}{price_context}{evidence}</details><details class="price-evidence"><summary>{e(PRICE_DETAILS[lang])}</summary>{price_note}{src}</details><p class="meta"><a class="product-permalink" href="{PATHS[lang]}#product-{e(d['id'])}">{e(PRODUCT_PERMALINK[lang])}</a></p></article>''')
+  (cards if publishable_link(d) else held_cards).append(f'''<article class="card" id="product-{e(d['id'])}" data-id="{e(d['id'])}" data-search="{e(search_text)}" data-market="{market}" data-countries="{e(' '.join(targets))}" data-delivery-confirmed="{e(' '.join(countries))}" data-category="{e(cat)}"{deadline_attrs}>{disclosure}{image}<div class="{category_class}">{e(t[CATS.get(cat,29)])} · {e(d.get('store',''))}</div><h2>{linked_title}</h2><p class="product-summary">{e(summary)}</p>{availability_note}{visible_seller_price_reference(d,lang,now=now)}<div class="price">{e(price)}{billing_label(d,lang)}</div>{shipping_html}{local_offer_html(d,lang,now=now) if linked else ""}{visible_price_context(d,lang,now=now)}{cta}<details class="purchase-details"><summary>{t[12]}</summary><p>{e(conditions)}</p>{eligibility}{price_context}{evidence}</details><details class="price-evidence"><summary>{e(PRICE_DETAILS[lang])}</summary>{price_note}{src}</details><p class="meta"><a class="product-permalink" href="{PATHS[lang]}#product-{e(d['id'])}">{e(PRODUCT_PERMALINK[lang])}</a></p></article>''')
  options=lambda values:''.join(f'<option value="{key}">{e(label)}</option>' for key,label in values)
  storefronts=sorted({storefront_country(d) for d in feeds}-{"unknown"})
  destinations=list(COUNTRY_ORDER)+sorted({c for d in feeds for c in target_countries(d)}-set(COUNTRY_ORDER))
