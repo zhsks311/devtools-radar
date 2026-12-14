@@ -1304,14 +1304,6 @@ Recorded price: 6820 KRW. Seller price observation dated 2026-12-10T04:06:43Z.
 Delivery / activation countries with evidence: unverified.
 Discounts and historical-low claims are not established by this export.
 
-### Digimon Survive · Nintendo Switch download
-Seller: Nintendo Store (Korea)
-Product URL: https://store.nintendo.co.kr/70010000042188
-Product-link review: 2026-12-09T11:37:03Z (not a stock check)
-Recorded price: 5990 KRW. Seller price observation dated 2026-12-09T11:37:03Z.
-Delivery / activation countries with evidence: unverified.
-Discounts and historical-low claims are not established by this export.
-
 ### Dumpster Gang · Steam base game
 Seller: Steam (Korea)
 Product URL: https://store.steampowered.com/app/2870790/?cc=kr&l=koreana
@@ -1363,8 +1355,8 @@ Discounts and historical-low claims are not established by this export.
 ### Logitech C920 PRO HD · Korean retail unit
 Seller: Compuzone
 Product URL: https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=520160
-Product-link review: 2026-12-13T13:25:50Z (not a stock check)
-Recorded price: 79000 KRW. Seller price observation dated 2026-12-13T13:25:50Z.
+Product-link review: 2026-12-14T10:55:48Z (not a stock check)
+Recorded price: 79000 KRW. Seller price observation dated 2026-12-14T10:55:48Z.
 Delivery / activation countries with evidence: KR.
 Discounts and historical-low claims are not established by this export.
 
@@ -1640,19 +1632,11 @@ Recorded price: 49.0 USD. Seller price observation dated 2026-12-08T01:56:00Z.
 Delivery / activation countries with evidence: US.
 Discounts and historical-low claims are not established by this export.
 
-### Logitech G305 LIGHTSPEED wireless mouse · Black
-Seller: B&H
-Product URL: https://www.bhphotovideo.com/c/product/1418029-REG/logitech_910_005280_g305_lightspeed_wireless_mouse.html
-Product-link review: 2026-12-12T16:55:41Z (not a stock check)
-Recorded price: 29.99 USD. Seller price observation dated 2026-12-12T16:55:41Z.
-Delivery / activation countries with evidence: US.
-Discounts and historical-low claims are not established by this export.
-
 ### JBL Clip 5 portable Bluetooth speaker · Black
 Seller: B&H
 Product URL: https://www.bhphotovideo.com/c/product/1808901-REG/jbl_jblclip5blkam_clip_5_portable_waterproof.html
-Product-link review: 2026-12-13T15:55:46Z (not a stock check)
-Recorded price: 49.95 USD. Seller price observation dated 2026-12-13T15:55:46Z.
+Product-link review: 2026-12-14T10:55:54Z (not a stock check)
+Recorded price: 49.95 USD. Seller price observation dated 2026-12-14T10:55:54Z.
 Delivery / activation countries with evidence: US.
 Discounts and historical-low claims are not established by this export.
 
@@ -2035,10 +2019,10 @@ Discounts and historical-low claims are not established by this export.
 ### DJI Mic Mini · 2 transmitters + charging case
 Seller: B&H
 Product URL: https://www.bhphotovideo.com/c/product/1858480-REG/dji_cp_rn_00000433_01_mic_mini_2_person_compact.html
-Product-link review: 2026-12-13T15:35:37Z (not a stock check)
-Recorded price: 79 USD. Seller price observation dated 2026-12-13T15:35:37Z.
+Product-link review: 2026-12-14T10:55:53Z (not a stock check)
+Recorded price: 79 USD. Seller price observation dated 2026-12-14T10:55:53Z.
 Delivery / activation countries with evidence: US.
 Discounts and historical-low claims are not established by this export.
 
 19 held source records are omitted from this export; their purchase links are not verified.
-7 ended offers are omitted from this export.
+9 ended offers are omitted from this export.
