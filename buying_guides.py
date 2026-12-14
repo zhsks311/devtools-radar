@@ -71,11 +71,14 @@ def write_guides(output, feeds, *, now=None):
 
 OSMO_PATH = '/guides/zh/osmo-360-vs-osmo-360-ii/'
 OSMO_LABEL = 'Osmo 360 和 Osmo 360 II 怎么选？'
+OSMO_CARD_ID = 'product-dji-osmo-360-standard-cn'
 OSMO_V1 = 'https://store.dji.com/cn/product/osmo-360-standard-combo?set_region=CN&vid=194091'
 OSMO_V2 = 'https://store.dji.com/cn/product/osmo-360-2?set_region=CN&vid=261772'
 
 
-def osmo_cn_guide():
+def osmo_cn_guide(*, has_catalog_card=False):
+    catalog_url = f'/zh/#{OSMO_CARD_ID}' if has_catalog_card else '/zh/'
+    catalog_label = '查看一代的优惠卡与价格记录' if has_catalog_card else '浏览商品目录'
     title = 'DJI Osmo 360 和 Osmo 360 II 怎么选？标准套装对比'
     desc = '对比大疆中国大陆官方商城的两款标准套装：标价、原生 8K 全景帧率、外层镜片更换和 105 GB 内置存储。'
     return f'''<!doctype html>
@@ -109,12 +112,12 @@ th:first-child{{width:31%}}caption{{text-align:left;padding-bottom:8px;color:#42
 <h2>下单前确认</h2>
 <p><a href="{e(OSMO_V1)}" rel="noopener nofollow">大疆商城：Osmo 360 标准套装</a> · <a href="{e(OSMO_V2)}" rel="noopener nofollow">大疆商城：Osmo 360 II 标准套装</a></p>
 <p>请在商品页确认选中的是标准套装，再填写收货地区核对库存、运费和最终价格。上面是指定日期的页面标价，不是当前结算价、历史最低价，也不代表两代优惠幅度。本文按厂商资料整理，未做实拍对照，也未验证具体地址能否发货。以上链接不含本站返佣追踪。</p>
-<p><a href="/zh/#product-dji-osmo-360-standard-cn">查看一代的优惠卡与价格记录</a></p>
+<p><a href="{e(catalog_url)}">{e(catalog_label)}</a></p>
 </main></body></html>'''
 
 
-def write_osmo_guide(output):
+def write_osmo_guide(output, *, has_catalog_card):
     target = Path(output) / OSMO_PATH.strip('/') / 'index.html'
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(osmo_cn_guide(), encoding='utf-8')
+    target.write_text(osmo_cn_guide(has_catalog_card=has_catalog_card), encoding='utf-8')
     return OSMO_PATH

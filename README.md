@@ -78,11 +78,13 @@ GitHub schedules are best-effort, can be delayed, and may be disabled by GitHub
 on inactive public repositories. Check the Actions run history, not this document,
 for actual execution. `workflow_dispatch` also permits an authorized manual run.
 
-Only DealNews official RSS is enabled initially. Its RSS terms require preserving
-content and links unchanged. The job therefore saves the original XML as a short-lived
-Actions artifact and a status JSON; it does NOT rewrite feed links or publish source
-articles onto DevTeardown. No paid API, added secret, login, or page scraping is used.
-The token is `contents: read`; scheduled code cannot edit the website or repository.
+Only DealNews official RSS is enabled for external RSS collection. Its terms require
+preserving content and links unchanged. The workflow publishes the original feed and
+its separately attributed, unverified headlines under `/feeds/` on `gh-pages`, then
+checks the public result against the saved status. It also retains an Actions artifact.
+The workflow has `contents: write` for this feed publication; it does not promote
+headlines into curated product cards, rewrite referral links, or update seller
+verification timestamps. No paid API, added secret, login, or page scraping is used.
 
 Other discovered sources have explicit disabled/review states in
 `config/deal_sources.json`. Do not enable a source merely because it has an RSS URL.
