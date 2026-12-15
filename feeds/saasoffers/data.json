@@ -1,8 +1,8 @@
 {
   "source": "SaaSOffers",
   "policy_url": "https://saasoffers.tech/ai",
-  "collected_at": "2026-12-14T07:49:41.333575+00:00",
-  "source_generated_at": "2026-12-14T06:01:32.986Z",
+  "collected_at": "2026-12-15T10:02:44.190022+00:00",
+  "source_generated_at": "2026-12-15T06:41:34.224Z",
   "count": 138,
   "offers": [
     {
@@ -336,21 +336,6 @@
       "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
     },
     {
-      "slug": "auvik",
-      "url": "https://saasoffers.tech/offers/auvik",
-      "name": "Auvik",
-      "provider": "Auvik",
-      "category": "Developer & IT",
-      "summary": "Get a 14-day free trial of Auvik, the cloud-based network management platform that auto-discovers, maps, monitors, and backs up your entire network in under an hour.",
-      "value": "14-day free trial",
-      "who_qualifies": "New Auvik customers only. The 14-day free trial covers full platform access with no device limits. The Auvik collector runs on Windows or Linux and requires outbound HTTPS connectivity to Auvik's cloud. Available worldwide.",
-      "expiry": null,
-      "last_verified": null,
-      "official_url": null,
-      "caveats": "Source lists free access to this offer, not unconditional free software. Eligibility and current merchant terms must be checked. Country availability is not independently verified; any regional claim in the eligibility text is source-reported.",
-      "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
-    },
-    {
       "slug": "gusto",
       "url": "https://saasoffers.tech/offers/gusto",
       "name": "Gusto",
@@ -389,6 +374,21 @@
       "summary": "Run a free AEO audit at AEORank to see exactly how visible your brand is across ChatGPT, Claude, Perplexity, and Gemini. 20 signals across 4 pillars, scored in seconds.",
       "value": "Free audits",
       "who_qualifies": "Free, no signup required. Audit any public URL in seconds. Self-service tool for marketers, founders, and agencies running their own AEO programs.",
+      "expiry": null,
+      "last_verified": null,
+      "official_url": null,
+      "caveats": "Source lists free access to this offer, not unconditional free software. Eligibility and current merchant terms must be checked. Country availability is not independently verified; any regional claim in the eligibility text is source-reported.",
+      "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
+    },
+    {
+      "slug": "auvik",
+      "url": "https://saasoffers.tech/offers/auvik",
+      "name": "Auvik",
+      "provider": "Auvik",
+      "category": "Developer & IT",
+      "summary": "Get a 14-day free trial of Auvik, the cloud-based network management platform that auto-discovers, maps, monitors, and backs up your entire network in under an hour.",
+      "value": "14-day free trial",
+      "who_qualifies": "New Auvik customers only. The 14-day free trial covers full platform access with no device limits. The Auvik collector runs on Windows or Linux and requires outbound HTTPS connectivity to Auvik's cloud. Available worldwide.",
       "expiry": null,
       "last_verified": null,
       "official_url": null,
