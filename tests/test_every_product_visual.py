@@ -32,6 +32,7 @@ class EveryProductVisualTest(unittest.TestCase):
    self.assertIn('/assets/deals/deep-rock-galactic-press.webp',page)
 
  def test_queens_domain_steam_kr_same_sku_and_language_warning(self):
+  from datetime import datetime,timezone
   d=next(x for x in json.loads(Path('data/deals.json').read_text())['feed'] if x['id']=='queens-domain-steam-kr')
   self.assertTrue(publishable_link(d))
   self.assertEqual(d['price'],18000)
@@ -39,10 +40,16 @@ class EveryProductVisualTest(unittest.TestCase):
   self.assertEqual(d['campaign_end_date'],'2026-12-17')
   self.assertEqual(d['purchase_eligibility']['countries_confirmed'],[])
   loc=json.loads(Path('data/deal_localizations.json').read_text())
+  before_expiry=datetime(2026,12,18,11,59,59,tzinfo=timezone.utc)
   for lang in site_i18n.LANGS:
-   page=site_i18n.catalogue(lang,[d],loc)
+   page=site_i18n.catalogue(lang,[d],loc,now=before_expiry)
    self.assertIn('/assets/deals/queens-domain-press.webp',page)
-  self.assertIn('한국어는 지원하지 않아요',site_i18n.catalogue('ko',[d],loc))
+  self.assertIn('한국어는 지원하지 않아요',site_i18n.catalogue('ko',[d],loc,now=before_expiry))
+  ended=site_i18n.catalogue('ko',[d],loc,now=datetime(2026,12,18,12,tzinfo=timezone.utc))
+  card=ended.split(f'id="product-{d["id"]}"',1)[1].split('</article>',1)[0]
+  self.assertIn('data-offer-expired="true"',card)
+  self.assertNotIn(d['link']['url'],card)
+  self.assertNotIn('18,000',card)
 
  def test_logitech_mx_brio_expired_offer_stays_out_of_all_active_catalogs(self):
   from tools.product_links import direct_product_url
