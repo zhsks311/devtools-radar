@@ -1,8 +1,8 @@
 {
   "source": "that.promo",
   "policy_url": "https://that.promo/developers",
-  "collected_at": "2026-12-21T15:06:20.890995+00:00",
-  "source_generated_at": "2026-12-21T15:06:20Z",
+  "collected_at": "2026-12-22T00:30:21.485070+00:00",
+  "source_generated_at": "2026-12-22T00:30:21Z",
   "count": 323,
   "offers": [
     {
@@ -5342,18 +5342,18 @@
       "promo_code_needed": null,
       "card_required": null,
       "promo_code": null,
-      "value": "$15,000 in Devin credits on approval, plus up to $50,000 in 1:1 matching grants on reloads",
-      "summary": "Devin, from Cognition, is an AI software engineer that writes PRs, fixes bugs and runs refactors and migrations. Devin for Startups loads $15K in free Devin credits on approval and dollar-matches reloads up to $50K in grants on the next $100K of usage.",
-      "who_qualifies": "Early-stage VC-backed startups, or bootstrapped startups with significant market traction, that apply and are approved. Funding size and region limits are not stated.",
-      "how_to_claim": "Apply on https://devin.ai/startups. Applications are reviewed on a rolling basis and the $15K credits land in your account the day you're approved.",
+      "value": "$15,000 in Devin credits on approval, plus up to $50,000 in 1:1 matching grants on reloads; through Jan 3, a holiday add-on of $1,000 in Bot credits at work, a free month of personal Devin Max and another $1,000 in Bot credits at home",
+      "summary": "Devin, from Cognition, is an AI software engineer that writes PRs, fixes bugs and runs refactors and migrations. Devin for Startups loads $15K in free Devin credits on approval and dollar-matches reloads up to $50K in grants on the next $100K of usage; through Jan 3 a holiday add-on adds $1,000 in Bot credits at work, a free month of personal Devin Max and another $1,000 in Bot credits at home.",
+      "who_qualifies": "Early-stage VC-backed startups, or bootstrapped startups with significant market traction, that apply and are approved. Who qualifies for the holiday add-on beyond that is not stated.",
+      "how_to_claim": "Apply on https://devin.ai/startups. Applications are reviewed on a rolling basis and the $15K credits land in your account the day you're approved; the holiday promo's 'Claim now' button goes to the same application.",
       "expiry": "ongoing",
-      "caveats": "The $50K matching grant only applies to money you reload and spend, so only the $15K is free up front.",
+      "caveats": "The $50K matching grant only applies to money you reload and spend, so only the $15K is free up front. The holiday add-on runs through Jan 3 (year not stated on the page).",
       "why_it_matters": null,
       "official_url": "https://devin.ai/startups",
       "released_at": null,
       "last_verified": "2026-12-21",
       "added_at": "2026-11-04T09:05:33Z",
-      "updated_at": "2026-12-21T05:18:33Z"
+      "updated_at": "2026-12-21T19:22:41Z"
     },
     {
       "slug": "helpnest-for-startups",
