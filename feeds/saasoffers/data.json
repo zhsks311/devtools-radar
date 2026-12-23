@@ -1,8 +1,8 @@
 {
   "source": "SaaSOffers",
   "policy_url": "https://saasoffers.tech/ai",
-  "collected_at": "2026-12-23T13:41:31.198824+00:00",
-  "source_generated_at": "2026-12-23T13:41:31.087Z",
+  "collected_at": "2026-12-23T22:53:16.413002+00:00",
+  "source_generated_at": "2026-12-23T22:53:16.184Z",
   "count": 140,
   "offers": [
     {
@@ -486,21 +486,6 @@
       "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
     },
     {
-      "slug": "notion",
-      "url": "https://saasoffers.tech/offers/notion",
-      "name": "Notion",
-      "provider": "Notion",
-      "category": "Operations & Productivity",
-      "summary": "Get Notion Business free for up to 3 months. The all-in-one workspace for notes, docs, wikis, and project management that 20M+ teams love.",
-      "value": "3 months free Business",
-      "who_qualifies": null,
-      "expiry": null,
-      "last_verified": null,
-      "official_url": null,
-      "caveats": "Source lists free access to this offer, not unconditional free software. Eligibility and current merchant terms must be checked. Country availability is not independently verified; any regional claim in the eligibility text is source-reported.",
-      "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
-    },
-    {
       "slug": "userway",
       "url": "https://saasoffers.tech/offers/userway",
       "name": "UserWay",
@@ -509,6 +494,21 @@
       "summary": "Make your website ADA and WCAG compliant with an accessibility widget, automated scanning, and AI-powered remediation. Trusted on over a million sites and now part of Level Access.",
       "value": "Free accessibility audit + trial",
       "who_qualifies": "Free UserWay account. The free widget installs on any site with a single script tag or a CMS plugin (WordPress, Shopify, Wix, Squarespace). Paid plans and managed remediation are billed per domain.",
+      "expiry": null,
+      "last_verified": null,
+      "official_url": null,
+      "caveats": "Source lists free access to this offer, not unconditional free software. Eligibility and current merchant terms must be checked. Country availability is not independently verified; any regional claim in the eligibility text is source-reported.",
+      "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
+    },
+    {
+      "slug": "notion",
+      "url": "https://saasoffers.tech/offers/notion",
+      "name": "Notion",
+      "provider": "Notion",
+      "category": "Operations & Productivity",
+      "summary": "Get Notion Business free for up to 3 months. The all-in-one workspace for notes, docs, wikis, and project management that 20M+ teams love.",
+      "value": "3 months free Business",
+      "who_qualifies": null,
       "expiry": null,
       "last_verified": null,
       "official_url": null,
