@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-28T22:23:48.108819+00:00",
+  "attempted_at": "2026-12-29T07:00:16.745017+00:00",
   "published_deals_changed": false,
   "sources": [
     {
@@ -7,10 +7,10 @@
       "enabled": true,
       "mode": "unaltered_public_feed_display",
       "note": "Official RSS is automatically displayed separately at /feeds/, unchanged with DealNews attribution and original referral links. Merchant price, stock and country claims remain unverified; never auto-promoted into curated cards.",
-      "last_success_at": "2026-12-28T22:23:48.108819+00:00",
+      "last_success_at": "2026-12-29T07:00:16.745017+00:00",
       "etag": null,
-      "last_modified": "Mon, 28 Dec 2026 22:22:30 +0000",
-      "sha256": "9e7873c8a0723c1c61c56ecee31422e00779ce0c2e9bf98a6a26bedc2f8c3a30",
+      "last_modified": "Tue, 29 Dec 2026 07:00:00 +0000",
+      "sha256": "22eff157a128d9547ed72d1ba012ce982e6d9613575abac033c2710cfa3787fe",
       "items": 50,
       "status": "collected"
     },
