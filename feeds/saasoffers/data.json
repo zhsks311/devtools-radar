@@ -1,8 +1,8 @@
 {
   "source": "SaaSOffers",
   "policy_url": "https://saasoffers.tech/ai",
-  "collected_at": "2026-12-30T23:36:01.600313+00:00",
-  "source_generated_at": "2026-12-30T14:16:16.847Z",
+  "collected_at": "2026-12-31T06:12:46.028082+00:00",
+  "source_generated_at": "2026-12-31T06:12:46.011Z",
   "count": 140,
   "offers": [
     {
@@ -306,6 +306,21 @@
       "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
     },
     {
+      "slug": "vestwell",
+      "url": "https://saasoffers.tech/offers/vestwell",
+      "name": "Vestwell",
+      "provider": "Vestwell",
+      "category": "HR & People",
+      "summary": "Get a 14-day free trial of Vestwell, the modern 401(k) and retirement benefits platform that powers small business plans, IRAs, and pooled employer plans with API-first technology.",
+      "value": "14-day free trial",
+      "who_qualifies": "New Vestwell customers only. The 14-day trial covers platform evaluation. Plan setup and activation take 30-45 days after agreement signing due to regulatory requirements. SECURE 2.0 startup tax credits available for eligible new 401(k) plans (separate from this Vestwell offer; consult your tax advisor).",
+      "expiry": null,
+      "last_verified": null,
+      "official_url": null,
+      "caveats": "Source lists free access to this offer, not unconditional free software. Eligibility and current merchant terms must be checked. Country availability is not independently verified; any regional claim in the eligibility text is source-reported.",
+      "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
+    },
+    {
       "slug": "ninjaone",
       "url": "https://saasoffers.tech/offers/ninjaone",
       "name": "NinjaOne",
@@ -329,21 +344,6 @@
       "summary": "Get a 30-day money-back guarantee on 800.com, the toll-free and vanity-number platform that gives small businesses an instant national-brand phone presence with no PBX, no hardware, and no contracts.",
       "value": "30-day money-back guarantee",
       "who_qualifies": "New 800.com customers only. The 30-day money-back guarantee provides a full refund if the service does not fit your needs within the first 30 days of subscription. Available to US-based businesses; toll-free numbers route to any US or international destination depending on plan.",
-      "expiry": null,
-      "last_verified": null,
-      "official_url": null,
-      "caveats": "Source lists free access to this offer, not unconditional free software. Eligibility and current merchant terms must be checked. Country availability is not independently verified; any regional claim in the eligibility text is source-reported.",
-      "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
-    },
-    {
-      "slug": "vestwell",
-      "url": "https://saasoffers.tech/offers/vestwell",
-      "name": "Vestwell",
-      "provider": "Vestwell",
-      "category": "HR & People",
-      "summary": "Get a 14-day free trial of Vestwell, the modern 401(k) and retirement benefits platform that powers small business plans, IRAs, and pooled employer plans with API-first technology.",
-      "value": "14-day free trial",
-      "who_qualifies": "New Vestwell customers only. The 14-day trial covers platform evaluation. Plan setup and activation take 30-45 days after agreement signing due to regulatory requirements. SECURE 2.0 startup tax credits available for eligible new 401(k) plans (separate from this Vestwell offer; consult your tax advisor).",
       "expiry": null,
       "last_verified": null,
       "official_url": null,
@@ -381,21 +381,6 @@
       "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
     },
     {
-      "slug": "wistia",
-      "url": "https://saasoffers.tech/offers/wistia",
-      "name": "Wistia",
-      "provider": "Wistia",
-      "category": "Marketing & Growth",
-      "summary": "Professional video hosting for businesses, host product demos, tutorials, and marketing videos with built-in analytics.",
-      "value": "6 months free Plus",
-      "who_qualifies": "Early-stage startup, new Wistia account",
-      "expiry": null,
-      "last_verified": null,
-      "official_url": null,
-      "caveats": "Source lists free access to this offer, not unconditional free software. Eligibility and current merchant terms must be checked. Country availability is not independently verified; any regional claim in the eligibility text is source-reported.",
-      "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
-    },
-    {
       "slug": "gusto",
       "url": "https://saasoffers.tech/offers/gusto",
       "name": "Gusto",
@@ -404,6 +389,21 @@
       "summary": "Modern payroll, benefits, and HR for US-based startups, run your first payroll in minutes, not days.",
       "value": "6 months free Simple",
       "who_qualifies": "US-based startup with employees or planning to hire",
+      "expiry": null,
+      "last_verified": null,
+      "official_url": null,
+      "caveats": "Source lists free access to this offer, not unconditional free software. Eligibility and current merchant terms must be checked. Country availability is not independently verified; any regional claim in the eligibility text is source-reported.",
+      "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
+    },
+    {
+      "slug": "wistia",
+      "url": "https://saasoffers.tech/offers/wistia",
+      "name": "Wistia",
+      "provider": "Wistia",
+      "category": "Marketing & Growth",
+      "summary": "Professional video hosting for businesses, host product demos, tutorials, and marketing videos with built-in analytics.",
+      "value": "6 months free Plus",
+      "who_qualifies": "Early-stage startup, new Wistia account",
       "expiry": null,
       "last_verified": null,
       "official_url": null,
@@ -786,21 +786,6 @@
       "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
     },
     {
-      "slug": "format-magic",
-      "url": "https://saasoffers.tech/offers/format-magic",
-      "name": "Format Magic",
-      "provider": "Format Magic",
-      "category": "Operations & Productivity",
-      "summary": "AI document formatter that turns pasted text, Word files and PDFs into designed, editable Word documents or PDFs. Get 1 month of Premium free (normally $19.95/month).",
-      "value": "1 month of Premium free",
-      "who_qualifies": "New Format Magic customers only (accounts that never had a paid plan). Premium plan only. Card required at checkout, nothing charged today; renews at $19.95/month after the free month unless canceled.",
-      "expiry": null,
-      "last_verified": null,
-      "official_url": null,
-      "caveats": "Source lists free access to this offer, not unconditional free software. Eligibility and current merchant terms must be checked. Country availability is not independently verified; any regional claim in the eligibility text is source-reported.",
-      "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
-    },
-    {
       "slug": "goldie",
       "url": "https://saasoffers.tech/offers/goldie",
       "name": "Goldie",
@@ -809,6 +794,21 @@
       "summary": "Goldie is a booking and payments app for beauty and service pros. Get 50% off your first month when you sign up through the SaaSOffers link. Free Starter plan available.",
       "value": "50% off first month",
       "who_qualifies": "New Goldie accounts only, signed up through the SaaSOffers link.",
+      "expiry": null,
+      "last_verified": null,
+      "official_url": null,
+      "caveats": "Source lists free access to this offer, not unconditional free software. Eligibility and current merchant terms must be checked. Country availability is not independently verified; any regional claim in the eligibility text is source-reported.",
+      "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
+    },
+    {
+      "slug": "format-magic",
+      "url": "https://saasoffers.tech/offers/format-magic",
+      "name": "Format Magic",
+      "provider": "Format Magic",
+      "category": "Operations & Productivity",
+      "summary": "AI document formatter that turns pasted text, Word files and PDFs into designed, editable Word documents or PDFs. Get 1 month of Premium free (normally $19.95/month).",
+      "value": "1 month of Premium free",
+      "who_qualifies": "New Format Magic customers only (accounts that never had a paid plan). Premium plan only. Card required at checkout, nothing charged today; renews at $19.95/month after the free month unless canceled.",
       "expiry": null,
       "last_verified": null,
       "official_url": null,
