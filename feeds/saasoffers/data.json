@@ -1,8 +1,8 @@
 {
   "source": "SaaSOffers",
   "policy_url": "https://saasoffers.tech/ai",
-  "collected_at": "2026-12-31T14:27:17.688866+00:00",
-  "source_generated_at": "2026-12-31T14:27:17.663Z",
+  "collected_at": "2026-12-31T23:32:03.385676+00:00",
+  "source_generated_at": "2026-12-31T22:55:08.954Z",
   "count": 140,
   "offers": [
     {
@@ -486,21 +486,6 @@
       "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
     },
     {
-      "slug": "userway",
-      "url": "https://saasoffers.tech/offers/userway",
-      "name": "UserWay",
-      "provider": "UserWay",
-      "category": "Web & Design",
-      "summary": "Make your website ADA and WCAG compliant with an accessibility widget, automated scanning, and AI-powered remediation. Trusted on over a million sites and now part of Level Access.",
-      "value": "Free accessibility audit + trial",
-      "who_qualifies": "Free UserWay account. The free widget installs on any site with a single script tag or a CMS plugin (WordPress, Shopify, Wix, Squarespace). Paid plans and managed remediation are billed per domain.",
-      "expiry": null,
-      "last_verified": null,
-      "official_url": null,
-      "caveats": "Source lists free access to this offer, not unconditional free software. Eligibility and current merchant terms must be checked. Country availability is not independently verified; any regional claim in the eligibility text is source-reported.",
-      "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
-    },
-    {
       "slug": "notion",
       "url": "https://saasoffers.tech/offers/notion",
       "name": "Notion",
@@ -524,6 +509,21 @@
       "summary": "Video and podcast editing powered by AI, edit video by editing text, auto-transcribe, and generate clips.",
       "value": "6 months free Pro",
       "who_qualifies": "Startup creating video or podcast content",
+      "expiry": null,
+      "last_verified": null,
+      "official_url": null,
+      "caveats": "Source lists free access to this offer, not unconditional free software. Eligibility and current merchant terms must be checked. Country availability is not independently verified; any regional claim in the eligibility text is source-reported.",
+      "how_to_claim": "Read the SaaSOffers source detail page. This API does not provide a direct merchant URL."
+    },
+    {
+      "slug": "userway",
+      "url": "https://saasoffers.tech/offers/userway",
+      "name": "UserWay",
+      "provider": "UserWay",
+      "category": "Web & Design",
+      "summary": "Make your website ADA and WCAG compliant with an accessibility widget, automated scanning, and AI-powered remediation. Trusted on over a million sites and now part of Level Access.",
+      "value": "Free accessibility audit + trial",
+      "who_qualifies": "Free UserWay account. The free widget installs on any site with a single script tag or a CMS plugin (WordPress, Shopify, Wix, Squarespace). Paid plans and managed remediation are billed per domain.",
       "expiry": null,
       "last_verified": null,
       "official_url": null,
